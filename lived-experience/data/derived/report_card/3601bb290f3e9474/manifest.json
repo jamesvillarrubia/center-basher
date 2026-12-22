@@ -1,0 +1,21 @@
+{
+  "step": "report_card",
+  "hash": "3601bb290f3e9474",
+  "created": "2026-12-07T20:34:58+00:00",
+  "inputs": {
+    "indicators": "22d702438d021498"
+  },
+  "assumptions": {
+    "A-006": "3db944b116af3040",
+    "A-007": "c3eb16e48c1f46bf",
+    "A-008": "856890f877d55fa9",
+    "A-019": "d63408faf9f8f7c4",
+    "A-022": "078b550dc6a94c9d",
+    "A-026": "6cf18161772431f2",
+    "A-033": "197166a81d818854",
+    "A-034": "9f1953eb0bf7ddb8"
+  },
+  "params": {
+    "show_grades": false
+  }
+}

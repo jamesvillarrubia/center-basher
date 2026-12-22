@@ -1,0 +1,217 @@
+subject,window,reference,cohort,grade,rows
+Education,full,1960,1965,D,"E1 D, E3 D"
+Education,full,1960,1970,F,"E1 F, E3 F"
+Education,full,1960,1975,F,"E1 F, E3 F"
+Education,full,1960,1980,F,"E1 F, E3 F"
+Education,full,1960,1985,F,"E1 F, E3 F"
+Education,full,1960,1990,incomplete,"E1 –, E3 –"
+Education,full,1960,1995,incomplete,"E1 –, E3 –"
+Education,full,1970,1975,D,"E1 D, E3 F"
+Education,full,1970,1980,F,"E1 F, E3 F"
+Education,full,1970,1985,F,"E1 F, E3 F"
+Education,full,1970,1990,incomplete,"E1 –, E3 –"
+Education,full,1970,1995,incomplete,"E1 –, E3 –"
+Education,matched,1960,1965,D,"E1 D, E3 D"
+Education,matched,1960,1970,D,"E1 F, E3 D"
+Education,matched,1960,1975,F,"E1 F, E3 F"
+Education,matched,1960,1980,F,"E1 F, E3 F"
+Education,matched,1960,1985,F,"E1 F, E3 F"
+Education,matched,1960,1990,F,"E1 F, E3 F"
+Education,matched,1960,1995,incomplete,"E1 –, E3 –"
+Education,matched,1970,1975,D,"E1 D, E3 F"
+Education,matched,1970,1980,F,"E1 F, E3 F"
+Education,matched,1970,1985,F,"E1 F, E3 F"
+Education,matched,1970,1990,F,"E1 F, E3 F"
+Education,matched,1970,1995,incomplete,"E1 –, E3 –"
+Family formation,full,1960,1965,incomplete,F1 –
+Family formation,full,1960,1970,incomplete,F1 –
+Family formation,full,1960,1975,incomplete,F1 –
+Family formation,full,1960,1980,incomplete,F1 –
+Family formation,full,1960,1985,incomplete,F1 –
+Family formation,full,1960,1990,incomplete,F1 –
+Family formation,full,1960,1995,incomplete,F1 –
+Family formation,full,1970,1975,D,F1 D
+Family formation,full,1970,1980,D,F1 D
+Family formation,full,1970,1985,D,F1 D
+Family formation,full,1970,1990,incomplete,F1 –
+Family formation,full,1970,1995,incomplete,F1 –
+Family formation,matched,1960,1965,incomplete,F1 –
+Family formation,matched,1960,1970,incomplete,F1 –
+Family formation,matched,1960,1975,incomplete,F1 –
+Family formation,matched,1960,1980,incomplete,F1 –
+Family formation,matched,1960,1985,incomplete,F1 –
+Family formation,matched,1960,1990,incomplete,F1 –
+Family formation,matched,1960,1995,incomplete,F1 –
+Family formation,matched,1970,1975,D,F1 D
+Family formation,matched,1970,1980,D,F1 D
+Family formation,matched,1970,1985,D,F1 D
+Family formation,matched,1970,1990,D,F1 D
+Family formation,matched,1970,1995,incomplete,F1 –
+Financial security,full,1960,1965,incomplete,"S4 –, S5 C"
+Financial security,full,1960,1970,incomplete,"S4 –, S5 D"
+Financial security,full,1960,1975,incomplete,"S4 –, S5 F"
+Financial security,full,1960,1980,incomplete,"S4 –, S5 F"
+Financial security,full,1960,1985,incomplete,"S4 –, S5 D"
+Financial security,full,1960,1990,incomplete,"S4 –, S5 –"
+Financial security,full,1960,1995,incomplete,"S4 –, S5 –"
+Financial security,full,1970,1975,C,"S4 B, S5 D"
+Financial security,full,1970,1980,C,"S4 A, S5 F"
+Financial security,full,1970,1985,B,"S4 A, S5 D"
+Financial security,full,1970,1990,incomplete,"S4 –, S5 –"
+Financial security,full,1970,1995,incomplete,"S4 –, S5 –"
+Financial security,matched,1960,1965,incomplete,"S4 –, S5 C"
+Financial security,matched,1960,1970,incomplete,"S4 –, S5 C"
+Financial security,matched,1960,1975,incomplete,"S4 –, S5 D"
+Financial security,matched,1960,1980,incomplete,"S4 –, S5 F"
+Financial security,matched,1960,1985,incomplete,"S4 –, S5 F"
+Financial security,matched,1960,1990,incomplete,"S4 –, S5 C"
+Financial security,matched,1960,1995,incomplete,"S4 –, S5 –"
+Financial security,matched,1970,1975,D,"S4 D, S5 D"
+Financial security,matched,1970,1980,C,"S4 A, S5 F"
+Financial security,matched,1970,1985,C,"S4 A, S5 F"
+Financial security,matched,1970,1990,B,"S4 A, S5 C"
+Financial security,matched,1970,1995,incomplete,"S4 –, S5 –"
+Headline economy,full,1960,1965,B,"W1 C, W2 B"
+Headline economy,full,1960,1970,B,"W1 B, W2 B"
+Headline economy,full,1960,1975,B,"W1 B, W2 B"
+Headline economy,full,1960,1980,B,"W1 B, W2 B"
+Headline economy,full,1960,1985,A,"W1 B, W2 A"
+Headline economy,full,1960,1990,incomplete,"W1 –, W2 –"
+Headline economy,full,1960,1995,incomplete,"W1 –, W2 –"
+Headline economy,full,1970,1975,C,"W1 C, W2 C"
+Headline economy,full,1970,1980,C,"W1 C, W2 C"
+Headline economy,full,1970,1985,B,"W1 B, W2 B"
+Headline economy,full,1970,1990,incomplete,"W1 –, W2 –"
+Headline economy,full,1970,1995,incomplete,"W1 –, W2 –"
+Headline economy,matched,1960,1965,B,"W1 C, W2 B"
+Headline economy,matched,1960,1970,B,"W1 B, W2 B"
+Headline economy,matched,1960,1975,B,"W1 B, W2 B"
+Headline economy,matched,1960,1980,B,"W1 B, W2 B"
+Headline economy,matched,1960,1985,A,"W1 B, W2 A"
+Headline economy,matched,1960,1990,A,"W1 A, W2 A"
+Headline economy,matched,1960,1995,incomplete,"W1 –, W2 –"
+Headline economy,matched,1970,1975,C,"W1 C, W2 C"
+Headline economy,matched,1970,1980,C,"W1 C, W2 C"
+Headline economy,matched,1970,1985,B,"W1 C, W2 B"
+Headline economy,matched,1970,1990,A,"W1 B, W2 A"
+Headline economy,matched,1970,1995,incomplete,"W1 –, W2 –"
+Health,full,1960,1965,incomplete,"M1 –, M2 –"
+Health,full,1960,1970,incomplete,"M1 –, M2 –"
+Health,full,1960,1975,incomplete,"M1 –, M2 –"
+Health,full,1960,1980,incomplete,"M1 –, M2 –"
+Health,full,1960,1985,incomplete,"M1 –, M2 –"
+Health,full,1960,1990,incomplete,"M1 –, M2 –"
+Health,full,1960,1995,incomplete,"M1 –, M2 –"
+Health,full,1970,1975,D,"M1 F, M2 C"
+Health,full,1970,1980,D,"M1 F, M2 C"
+Health,full,1970,1985,incomplete,"M1 F, M2 –"
+Health,full,1970,1990,incomplete,"M1 –, M2 –"
+Health,full,1970,1995,incomplete,"M1 –, M2 –"
+Health,matched,1960,1965,incomplete,"M1 –, M2 –"
+Health,matched,1960,1970,incomplete,"M1 –, M2 –"
+Health,matched,1960,1975,incomplete,"M1 –, M2 –"
+Health,matched,1960,1980,incomplete,"M1 –, M2 –"
+Health,matched,1960,1985,incomplete,"M1 –, M2 –"
+Health,matched,1960,1990,incomplete,"M1 –, M2 –"
+Health,matched,1960,1995,incomplete,"M1 –, M2 –"
+Health,matched,1970,1975,D,"M1 F, M2 C"
+Health,matched,1970,1980,C,"M1 F, M2 B"
+Health,matched,1970,1985,D,"M1 F, M2 C"
+Health,matched,1970,1990,incomplete,"M1 F, M2 –"
+Health,matched,1970,1995,incomplete,"M1 –, M2 –"
+Housing,full,1960,1965,C,"H1 B, H2 C, H3 C"
+Housing,full,1960,1970,C,"H1 C, H2 D, H3 C"
+Housing,full,1960,1975,C,"H1 B, H2 D, H3 C"
+Housing,full,1960,1980,C,"H1 A, H2 D, H3 D"
+Housing,full,1960,1985,D,"H1 B, H2 F, H3 D"
+Housing,full,1960,1990,incomplete,"H1 –, H2 –, H3 –"
+Housing,full,1960,1995,incomplete,"H1 –, H2 –, H3 –"
+Housing,full,1970,1975,C,"H1 B, H2 C, H3 C"
+Housing,full,1970,1980,C,"H1 A, H2 D, H3 D"
+Housing,full,1970,1985,C,"H1 B, H2 D, H3 D"
+Housing,full,1970,1990,incomplete,"H1 –, H2 –, H3 –"
+Housing,full,1970,1995,incomplete,"H1 –, H2 –, H3 –"
+Housing,matched,1960,1965,C,"H1 B, H2 C, H3 C"
+Housing,matched,1960,1970,C,"H1 B, H2 D, H3 C"
+Housing,matched,1960,1975,C,"H1 B, H2 D, H3 C"
+Housing,matched,1960,1980,C,"H1 A, H2 D, H3 C"
+Housing,matched,1960,1985,C,"H1 A, H2 F, H3 D"
+Housing,matched,1960,1990,D,"H1 B, H2 F, H3 D"
+Housing,matched,1960,1995,incomplete,"H1 –, H2 –, H3 –"
+Housing,matched,1970,1975,C,"H1 C, H2 D, H3 C"
+Housing,matched,1970,1980,C,"H1 A, H2 D, H3 C"
+Housing,matched,1970,1985,C,"H1 B, H2 D, H3 D"
+Housing,matched,1970,1990,D,"H1 C, H2 D, H3 D"
+Housing,matched,1970,1995,incomplete,"H1 –, H2 –, H3 –"
+Leisure and goods,full,1960,1965,A,L1 A
+Leisure and goods,full,1960,1970,A,L1 A
+Leisure and goods,full,1960,1975,A,L1 A
+Leisure and goods,full,1960,1980,A,L1 A
+Leisure and goods,full,1960,1985,A,L1 A
+Leisure and goods,full,1960,1990,incomplete,L1 –
+Leisure and goods,full,1960,1995,incomplete,L1 –
+Leisure and goods,full,1970,1975,A,L1 A
+Leisure and goods,full,1970,1980,A,L1 A
+Leisure and goods,full,1970,1985,A,L1 A
+Leisure and goods,full,1970,1990,incomplete,L1 –
+Leisure and goods,full,1970,1995,incomplete,L1 –
+Leisure and goods,matched,1960,1965,A,L1 A
+Leisure and goods,matched,1960,1970,A,L1 A
+Leisure and goods,matched,1960,1975,A,L1 A
+Leisure and goods,matched,1960,1980,A,L1 A
+Leisure and goods,matched,1960,1985,A,L1 A
+Leisure and goods,matched,1960,1990,A,L1 A
+Leisure and goods,matched,1960,1995,incomplete,L1 –
+Leisure and goods,matched,1970,1975,A,L1 A
+Leisure and goods,matched,1970,1980,A,L1 A
+Leisure and goods,matched,1970,1985,A,L1 A
+Leisure and goods,matched,1970,1990,A,L1 A
+Leisure and goods,matched,1970,1995,incomplete,L1 –
+Mobility,full,1960,1965,C,P1 C
+Mobility,full,1960,1970,C,P1 C
+Mobility,full,1960,1975,C,P1 C
+Mobility,full,1960,1980,D,P1 D
+Mobility,full,1960,1985,incomplete,P1 –
+Mobility,full,1960,1990,incomplete,P1 –
+Mobility,full,1960,1995,incomplete,P1 –
+Mobility,full,1970,1975,D,P1 D
+Mobility,full,1970,1980,D,P1 D
+Mobility,full,1970,1985,incomplete,P1 –
+Mobility,full,1970,1990,incomplete,P1 –
+Mobility,full,1970,1995,incomplete,P1 –
+Mobility,matched,1960,1965,C,P1 C
+Mobility,matched,1960,1970,C,P1 C
+Mobility,matched,1960,1975,C,P1 C
+Mobility,matched,1960,1980,D,P1 D
+Mobility,matched,1960,1985,incomplete,P1 –
+Mobility,matched,1960,1990,incomplete,P1 –
+Mobility,matched,1960,1995,incomplete,P1 –
+Mobility,matched,1970,1975,D,P1 D
+Mobility,matched,1970,1980,D,P1 D
+Mobility,matched,1970,1985,incomplete,P1 –
+Mobility,matched,1970,1990,incomplete,P1 –
+Mobility,matched,1970,1995,incomplete,P1 –
+Time,full,1960,1965,C,T1 C
+Time,full,1960,1970,D,T1 D
+Time,full,1960,1975,D,T1 D
+Time,full,1960,1980,D,T1 D
+Time,full,1960,1985,D,T1 D
+Time,full,1960,1990,incomplete,T1 –
+Time,full,1960,1995,incomplete,T1 –
+Time,full,1970,1975,C,T1 C
+Time,full,1970,1980,C,T1 C
+Time,full,1970,1985,D,T1 D
+Time,full,1970,1990,incomplete,T1 –
+Time,full,1970,1995,incomplete,T1 –
+Time,matched,1960,1965,D,T1 D
+Time,matched,1960,1970,D,T1 D
+Time,matched,1960,1975,D,T1 D
+Time,matched,1960,1980,D,T1 D
+Time,matched,1960,1985,D,T1 D
+Time,matched,1960,1990,D,T1 D
+Time,matched,1960,1995,incomplete,T1 –
+Time,matched,1970,1975,C,T1 C
+Time,matched,1970,1980,C,T1 C
+Time,matched,1970,1985,D,T1 D
+Time,matched,1970,1990,C,T1 C
+Time,matched,1970,1995,incomplete,T1 –

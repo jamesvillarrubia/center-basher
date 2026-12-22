@@ -1,0 +1,123 @@
+year,measure,age_band,value,unit,source
+2012,dot_vsl,all,9.1,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2013,dot_vsl,all,9.2,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2014,dot_vsl,all,9.4,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2015,dot_vsl,all,9.6,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2016,dot_vsl,all,9.9,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2017,dot_vsl,all,10.2,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2018,dot_vsl,all,10.5,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2019,dot_vsl,all,10.9,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2020,dot_vsl,all,11.6,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2021,dot_vsl,all,11.8,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2022,dot_vsl,all,12.5,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2023,dot_vsl,all,13.2,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2024,dot_vsl,all,13.7,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2025,dot_vsl,all,14.2,"millions of dollars, base year = year column","DOT VSL guidance page, Current and Prior Year VSL table"
+2004,nyfed_cc_balance_per_capita,30-39,3441.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2005,nyfed_cc_balance_per_capita,30-39,3374.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2006,nyfed_cc_balance_per_capita,30-39,3537.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2007,nyfed_cc_balance_per_capita,30-39,3910.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2008,nyfed_cc_balance_per_capita,30-39,3969.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2009,nyfed_cc_balance_per_capita,30-39,3559.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2010,nyfed_cc_balance_per_capita,30-39,3093.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2011,nyfed_cc_balance_per_capita,30-39,2874.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2012,nyfed_cc_balance_per_capita,30-39,2692.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2013,nyfed_cc_balance_per_capita,30-39,2636.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2014,nyfed_cc_balance_per_capita,30-39,2710.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2015,nyfed_cc_balance_per_capita,30-39,2849.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2016,nyfed_cc_balance_per_capita,30-39,3094.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2017,nyfed_cc_balance_per_capita,30-39,3303.0,"nominal dollars per person with a credit report (all people, not borrowers)","NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2004,nyfed_cc_balance_total,30-39,142.924,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2005,nyfed_cc_balance_total,30-39,140.975,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2006,nyfed_cc_balance_total,30-39,148.019,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2007,nyfed_cc_balance_total,30-39,161.599,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2008,nyfed_cc_balance_total,30-39,159.993,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2009,nyfed_cc_balance_total,30-39,144.11,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2010,nyfed_cc_balance_total,30-39,124.06,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2011,nyfed_cc_balance_total,30-39,114.897,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2012,nyfed_cc_balance_total,30-39,107.875,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2013,nyfed_cc_balance_total,30-39,108.135,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2014,nyfed_cc_balance_total,30-39,112.743,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2015,nyfed_cc_balance_total,30-39,120.754,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2016,nyfed_cc_balance_total,30-39,133.633,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2017,nyfed_cc_balance_total,30-39,144.059,billions of nominal dollars,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2026,nyfed_cc_balance_total_2026Q3,30-39,230.4,billions of nominal dollars (2026Q3 only),"NY Fed HHDC 2026Q3 report workbook, Page 21 Data"
+2004,nyfed_cc_ccp_population,30-39,41534.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2005,nyfed_cc_ccp_population,30-39,41785.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2006,nyfed_cc_ccp_population,30-39,41851.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2007,nyfed_cc_ccp_population,30-39,41326.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2008,nyfed_cc_ccp_population,30-39,40312.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2009,nyfed_cc_ccp_population,30-39,40491.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2010,nyfed_cc_ccp_population,30-39,40112.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2011,nyfed_cc_ccp_population,30-39,39978.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2012,nyfed_cc_ccp_population,30-39,40066.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2013,nyfed_cc_ccp_population,30-39,41018.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2014,nyfed_cc_ccp_population,30-39,41601.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2015,nyfed_cc_ccp_population,30-39,42388.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2016,nyfed_cc_ccp_population,30-39,43194.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+2017,nyfed_cc_ccp_population,30-39,43619.0,thousands of people with a credit report,"NY Fed Household Debt Statistics by Age (2004-17), report_by_age.xls sheets cc/pop, Dec 31"
+1989,scf_families_30_39_weighted,30-39,20717383.0,families,SCF Summary Extract rscfp1989.dta (2025 dollars)
+1992,scf_families_30_39_weighted,30-39,22387523.0,families,SCF Summary Extract rscfp1992.dta (2025 dollars)
+1995,scf_families_30_39_weighted,30-39,21863483.0,families,SCF Summary Extract rscfp1995.dta (2025 dollars)
+1998,scf_families_30_39_weighted,30-39,21312911.0,families,SCF Summary Extract rscfp1998.dta (2025 dollars)
+2001,scf_families_30_39_weighted,30-39,20352433.0,families,SCF Summary Extract rscfp2001.dta (2025 dollars)
+2004,scf_families_30_39_weighted,30-39,20694205.0,families,SCF Summary Extract rscfp2004.dta (2025 dollars)
+2007,scf_families_30_39_weighted,30-39,20818487.0,families,SCF Summary Extract rscfp2007.dta (2025 dollars)
+2010,scf_families_30_39_weighted,30-39,20624134.0,families,SCF Summary Extract rscfp2010.dta (2025 dollars)
+2013,scf_families_30_39_weighted,30-39,20952018.0,families,SCF Summary Extract rscfp2013.dta (2025 dollars)
+2016,scf_families_30_39_weighted,30-39,20945593.0,families,SCF Summary Extract rscfp2016.dta (2025 dollars)
+2019,scf_families_30_39_weighted,30-39,22996803.0,families,SCF Summary Extract rscfp2019.dta (2025 dollars)
+2022,scf_families_30_39_weighted,30-39,23027257.0,families,SCF Summary Extract rscfp2022.dta (2025 dollars)
+2025,scf_families_30_39_weighted,30-39,24412635.0,families,SCF Summary Extract rscfp2025.dta (2025 dollars)
+1989,scf_home_equity_mean_all_families,30-39,71374.0,2025 dollars,SCF Summary Extract rscfp1989.dta (2025 dollars)
+1992,scf_home_equity_mean_all_families,30-39,54789.0,2025 dollars,SCF Summary Extract rscfp1992.dta (2025 dollars)
+1995,scf_home_equity_mean_all_families,30-39,48163.0,2025 dollars,SCF Summary Extract rscfp1995.dta (2025 dollars)
+1998,scf_home_equity_mean_all_families,30-39,58138.0,2025 dollars,SCF Summary Extract rscfp1998.dta (2025 dollars)
+2001,scf_home_equity_mean_all_families,30-39,69662.0,2025 dollars,SCF Summary Extract rscfp2001.dta (2025 dollars)
+2004,scf_home_equity_mean_all_families,30-39,85003.0,2025 dollars,SCF Summary Extract rscfp2004.dta (2025 dollars)
+2007,scf_home_equity_mean_all_families,30-39,98870.0,2025 dollars,SCF Summary Extract rscfp2007.dta (2025 dollars)
+2010,scf_home_equity_mean_all_families,30-39,40772.0,2025 dollars,SCF Summary Extract rscfp2010.dta (2025 dollars)
+2013,scf_home_equity_mean_all_families,30-39,57078.0,2025 dollars,SCF Summary Extract rscfp2013.dta (2025 dollars)
+2016,scf_home_equity_mean_all_families,30-39,60462.0,2025 dollars,SCF Summary Extract rscfp2016.dta (2025 dollars)
+2019,scf_home_equity_mean_all_families,30-39,71231.0,2025 dollars,SCF Summary Extract rscfp2019.dta (2025 dollars)
+2022,scf_home_equity_mean_all_families,30-39,105483.0,2025 dollars,SCF Summary Extract rscfp2022.dta (2025 dollars)
+2025,scf_home_equity_mean_all_families,30-39,109247.0,2025 dollars,SCF Summary Extract rscfp2025.dta (2025 dollars)
+1989,scf_home_equity_mean_owners,30-39,125606.0,2025 dollars,SCF Summary Extract rscfp1989.dta (2025 dollars)
+1992,scf_home_equity_mean_owners,30-39,99259.0,2025 dollars,SCF Summary Extract rscfp1992.dta (2025 dollars)
+1995,scf_home_equity_mean_owners,30-39,88533.0,2025 dollars,SCF Summary Extract rscfp1995.dta (2025 dollars)
+1998,scf_home_equity_mean_owners,30-39,98961.0,2025 dollars,SCF Summary Extract rscfp1998.dta (2025 dollars)
+2001,scf_home_equity_mean_owners,30-39,119174.0,2025 dollars,SCF Summary Extract rscfp2001.dta (2025 dollars)
+2004,scf_home_equity_mean_owners,30-39,141020.0,2025 dollars,SCF Summary Extract rscfp2004.dta (2025 dollars)
+2007,scf_home_equity_mean_owners,30-39,155330.0,2025 dollars,SCF Summary Extract rscfp2007.dta (2025 dollars)
+2010,scf_home_equity_mean_owners,30-39,73348.0,2025 dollars,SCF Summary Extract rscfp2010.dta (2025 dollars)
+2013,scf_home_equity_mean_owners,30-39,107330.0,2025 dollars,SCF Summary Extract rscfp2013.dta (2025 dollars)
+2016,scf_home_equity_mean_owners,30-39,122909.0,2025 dollars,SCF Summary Extract rscfp2016.dta (2025 dollars)
+2019,scf_home_equity_mean_owners,30-39,135782.0,2025 dollars,SCF Summary Extract rscfp2019.dta (2025 dollars)
+2022,scf_home_equity_mean_owners,30-39,192042.0,2025 dollars,SCF Summary Extract rscfp2022.dta (2025 dollars)
+2025,scf_home_equity_mean_owners,30-39,206383.0,2025 dollars,SCF Summary Extract rscfp2025.dta (2025 dollars)
+1989,scf_home_equity_median_owners,30-39,75695.0,2025 dollars,SCF Summary Extract rscfp1989.dta (2025 dollars)
+1992,scf_home_equity_median_owners,30-39,68026.0,2025 dollars,SCF Summary Extract rscfp1992.dta (2025 dollars)
+1995,scf_home_equity_median_owners,30-39,52952.0,2025 dollars,SCF Summary Extract rscfp1995.dta (2025 dollars)
+1998,scf_home_equity_median_owners,30-39,59862.0,2025 dollars,SCF Summary Extract rscfp1998.dta (2025 dollars)
+2001,scf_home_equity_median_owners,30-39,67786.0,2025 dollars,SCF Summary Extract rscfp2001.dta (2025 dollars)
+2004,scf_home_equity_median_owners,30-39,72222.0,2025 dollars,SCF Summary Extract rscfp2004.dta (2025 dollars)
+2007,scf_home_equity_median_owners,30-39,78303.0,2025 dollars,SCF Summary Extract rscfp2007.dta (2025 dollars)
+2010,scf_home_equity_median_owners,30-39,40357.0,2025 dollars,SCF Summary Extract rscfp2010.dta (2025 dollars)
+2013,scf_home_equity_median_owners,30-39,50147.0,2025 dollars,SCF Summary Extract rscfp2013.dta (2025 dollars)
+2016,scf_home_equity_median_owners,30-39,67489.0,2025 dollars,SCF Summary Extract rscfp2016.dta (2025 dollars)
+2019,scf_home_equity_median_owners,30-39,88803.0,2025 dollars,SCF Summary Extract rscfp2019.dta (2025 dollars)
+2022,scf_home_equity_median_owners,30-39,122570.0,2025 dollars,SCF Summary Extract rscfp2022.dta (2025 dollars)
+2025,scf_home_equity_median_owners,30-39,155000.0,2025 dollars,SCF Summary Extract rscfp2025.dta (2025 dollars)
+1989,scf_home_owner_share,30-39,56.82,percent of families,SCF Summary Extract rscfp1989.dta (2025 dollars)
+1992,scf_home_owner_share,30-39,55.2,percent of families,SCF Summary Extract rscfp1992.dta (2025 dollars)
+1995,scf_home_owner_share,30-39,54.4,percent of families,SCF Summary Extract rscfp1995.dta (2025 dollars)
+1998,scf_home_owner_share,30-39,58.75,percent of families,SCF Summary Extract rscfp1998.dta (2025 dollars)
+2001,scf_home_owner_share,30-39,58.45,percent of families,SCF Summary Extract rscfp2001.dta (2025 dollars)
+2004,scf_home_owner_share,30-39,60.28,percent of families,SCF Summary Extract rscfp2004.dta (2025 dollars)
+2007,scf_home_owner_share,30-39,63.65,percent of families,SCF Summary Extract rscfp2007.dta (2025 dollars)
+2010,scf_home_owner_share,30-39,55.59,percent of families,SCF Summary Extract rscfp2010.dta (2025 dollars)
+2013,scf_home_owner_share,30-39,53.18,percent of families,SCF Summary Extract rscfp2013.dta (2025 dollars)
+2016,scf_home_owner_share,30-39,49.19,percent of families,SCF Summary Extract rscfp2016.dta (2025 dollars)
+2019,scf_home_owner_share,30-39,52.46,percent of families,SCF Summary Extract rscfp2019.dta (2025 dollars)
+2022,scf_home_owner_share,30-39,54.93,percent of families,SCF Summary Extract rscfp2022.dta (2025 dollars)
+2025,scf_home_owner_share,30-39,52.93,percent of families,SCF Summary Extract rscfp2025.dta (2025 dollars)

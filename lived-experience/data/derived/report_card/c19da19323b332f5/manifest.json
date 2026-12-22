@@ -1,0 +1,15 @@
+{
+  "step": "report_card",
+  "hash": "c19da19323b332f5",
+  "created": "2026-12-07T18:14:56+00:00",
+  "inputs": {
+    "indicators": "c0b757abbe58e991"
+  },
+  "assumptions": {
+    "A-006": "be27e15bd3a4ca91",
+    "A-007": "c3eb16e48c1f46bf",
+    "A-008": "72b7de6cc1300418",
+    "A-019": "5eae704a7e56ff2e"
+  },
+  "params": {}
+}

@@ -1,0 +1,12 @@
+{
+  "step": "projection",
+  "hash": "38077d027f121928",
+  "created": "2026-12-07T20:35:57+00:00",
+  "inputs": {
+    "report_card": "ea554df6f4a45e84"
+  },
+  "assumptions": {
+    "A-028": "8950db55a9a50867"
+  },
+  "params": {}
+}

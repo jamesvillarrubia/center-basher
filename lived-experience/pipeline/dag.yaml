@@ -1,0 +1,182 @@
+# Pipeline graph. `python -m pipeline run` executes steps in dependency order and
+# caches each output under data/derived/<step>/<hash>/. See reqts/spec.md §6.
+#
+# Sources are raw files fetched by `python -m pipeline fetch`. Each source's hash
+# is the sha256 of its file, recorded in data/raw-manifest.json.
+
+sources:
+  # --- FRED (fredgraph.csv endpoint, no key) ---
+  fred:LES1252881500Q: {fetcher: fred, id: LES1252881500Q, note: "Median usual weekly earnings, full-time wage and salary workers 16+, nominal (BLS CPS)"}
+  fred:LES1252881600Q: {fetcher: fred, id: LES1252881600Q, note: "Same, in 1982-84 CPI-U dollars"}
+  fred:MEHOINUSA646N: {fetcher: fred, id: MEHOINUSA646N, note: "Median household income, nominal (Census CPS ASEC)"}
+  fred:MEHOINUSA672N: {fetcher: fred, id: MEHOINUSA672N, note: "Median household income, real (Census CPS ASEC)"}
+  fred:MSPUS: {fetcher: fred, id: MSPUS, note: "Median sales price of houses sold (Census/HUD)"}
+  fred:MORTGAGE30US: {fetcher: fred, id: MORTGAGE30US, note: "30-year fixed mortgage average rate (Freddie Mac PMMS)"}
+  fred:CUUR0000SEHA: {fetcher: fred, id: CUUR0000SEHA, note: "CPI-U rent of primary residence"}
+  fred:CUUR0000SAH2: {fetcher: fred, id: CUUR0000SAH2, note: "CPI-U fuels and utilities"}
+  fred:CUUR0000SAH3: {fetcher: fred, id: CUUR0000SAH3, note: "CPI-U household furnishings and operations"}
+  fred:CPIAUCSL: {fetcher: fred, id: CPIAUCSL, note: "CPI-U all items, SA"}
+  fred:TDSP: {fetcher: fred, id: TDSP, note: "Household debt service payments as % of disposable income (Fed)"}
+  fred:AWHNONAG: {fetcher: fred, id: AWHNONAG, note: "Average weekly hours, production and nonsupervisory employees, total private (BLS CES)"}
+  # --- BLS public API v2 (no key: 25 requests/day, 10-year windows) ---
+  bls:CUUR0000SEEB03: {fetcher: bls, id: CUUR0000SEEB03, start: 1990, note: "CPI-U day care and preschool"}
+  bls:CUUR0000SEEB01: {fetcher: bls, id: CUUR0000SEEB01, start: 1978, note: "CPI-U college tuition and fees"}
+  bls:CUUR0000SERA01: {fetcher: bls, id: CUUR0000SERA01, start: 1978, note: "CPI-U televisions"}
+  bls:CUUR0000SEME: {fetcher: bls, id: CUUR0000SEME, start: 1990, note: "CPI-U health insurance (retained-earnings method)"}
+  bls:CUUR0000SEEE03: {fetcher: bls, id: CUUR0000SEEE03, start: 1990, note: "CPI-U internet services and electronic information providers"}
+
+  # --- Reviewed research findings (research/findings/*.json), one measure each ---
+  findings:kff_family_worker_contribution: {fetcher: findings, task: R-01, measure: kff_worker_contribution_family, note: "KFF EHBS average worker contribution, family coverage, dollars/year"}
+  findings:kff_family_total_premium: {fetcher: findings, task: R-01, measure: kff_total_premium_family, note: "KFF EHBS average total family premium, dollars/year"}
+  findings:wonder_25_54_allcause: {fetcher: findings, task: R-07, measure: wonder_d76_aar_25_54_allcause, note: "CDC WONDER D76 age-adjusted death rate, ages 25-54, per 100,000"}
+  findings:wonder_25_54_allcause_d158: {fetcher: findings, task: R-07, measure: wonder_d158_aar_25_54_allcause, note: "CDC WONDER D158 age-adjusted death rate, ages 25-54, 2018-2024"}
+  findings:wonder_25_54_overdose: {fetcher: findings, task: R-07, measure: wonder_d76_aar_25_54_drug_overdose, note: "CDC WONDER D76 drug overdose death rate, ages 25-54, 1999-2020"}
+  findings:wonder_25_54_overdose_d158: {fetcher: findings, task: R-07, measure: wonder_d158_aar_25_54_drug_overdose, note: "CDC WONDER D158 drug overdose death rate, ages 25-54, 2018-2024"}
+  findings:census_commute_minutes: {fetcher: findings, task: R-06, measure: census_mean_travel_time, note: "Decennial census mean one-way travel time, minutes (1980-2000)"}
+  findings:acs_commute_minutes: {fetcher: findings, task: R-06, measure: acs_mean_travel_time_1yr, note: "ACS 1-year mean one-way travel time, minutes (2006 onward)"}
+  findings:abs_mobility: {fetcher: findings, task: R-08, measure: abs_mobility_cohort_mean, note: "Chetty et al. 2017 absolute mobility by birth cohort, share"}
+  findings:scf_networth_under35: {fetcher: findings, task: R-09, measure: scf_median_net_worth_under_35_real, note: "SCF median net worth, head under 35, real 2025 dollars"}
+  findings:scf_accessible_nw_30_39: {fetcher: findings, task: R-18, measure: scf_median_accessible_net_worth_30-39, note: "SCF median NETWORTH - RETQLIQ - HOMEEQ, head 30-39, 2025 dollars"}
+  findings:scf_edu_debt_share_30_39: {fetcher: findings, task: R-18, measure: scf_share_with_education_debt_30-39, note: "SCF share of families with head 30-39 holding education debt, percent"}
+  findings:cc_delinq_30_39: {fetcher: findings, task: R-09, measure: nyfed_flow_into_serious_delinq_credit_card_age_30_39, note: "NY Fed credit card flow into 90+ day delinquency, ages 30-39, Q4, percent"}
+
+  # --- Research script tables (research/findings/<task>_table.csv) ---
+  fred:CUUR0000SEEB: {fetcher: fred, id: CUUR0000SEEB, note: "CPI-U tuition, other school fees, and child care (1977 on), used only to carry day care back to 1990"}
+  fred:CPIMEDSL: {fetcher: fred, id: CPIMEDSL, note: "CPI-U medical care, SA"}
+  fred:CPITRNSL: {fetcher: fred, id: CPITRNSL, note: "CPI-U transportation, SA"}
+  tbl:ce_housing_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: housing, age_band: [25-34, 35-44]}, note: "CE housing spending, share of income before taxes, mean of 25-34 and 35-44 (percent)"}
+  tbl:ce_shelter_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: shelter, age_band: [25-34, 35-44]}, note: "CE shelter, share of income before taxes, mean of 25-34 and 35-44 (percent)"}
+  tbl:ce_utilities_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: utilities, age_band: [25-34, 35-44]}, note: "CE utilities, fuels and public services, share of income before taxes, mean of 25-34 and 35-44 (percent)"}
+  tbl:ce_hhother_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: housing_other_ex_childcare, age_band: [25-34, 35-44]}, note: "CE household operations, supplies and furnishings, less personal services (A-047), share of income before taxes, mean of 25-34 and 35-44 (percent)"}
+  tbl:ce_health_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: health_care, age_band: [25-34, 35-44]}, note: "CE health care spending share of income, 25-44 (percent)"}
+  tbl:ce_transport_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: transportation, age_band: [25-34, 35-44]}, note: "CE transportation spending share of income, 25-44 (percent)"}
+  tbl:ce_education_share: {fetcher: findings_table, task: R-19, value_col: share_of_income, scale: 100, filters: {item: education, age_band: [25-34, 35-44]}, note: "CE education spending share of income, 25-44 (percent)"}
+  tbl:acs_housing_share_30_39: {fetcher: findings_table, task: R-20, filters: {measure: median_housing_cost_share_all_tenures, age_band: 30-39}, scale: 100, note: "ACS PUMS median housing cost / income, householders 30-39, renters and owners (percent)"}
+  tbl:acs_owner_share_30_39: {fetcher: findings_table, task: R-20, filters: {measure: share_owner_occupied, age_band: 30-39}, scale: 100, note: "ACS PUMS share of householders 30-39 who own (percent)"}
+  tbl:cps_with_parents_25_34: {fetcher: findings_table, task: R-20, filters: {measure: cps_ad1_share_child_of_householder, age_band: 25-34}, scale: 100, note: "CPS AD-1 adults 25-34 living as child of householder (percent)"}
+  tbl:card_rate: {fetcher: findings_table, task: R-21, filters: {measure: g19_card_rate_accounts_assessed_interest, period: avg of 4 quarterly obs}, note: "Fed G.19 credit card rate, accounts assessed interest, annual average (percent)"}
+
+  tbl:hh_income_25_44: {fetcher: findings_table, task: R-24, value_col: median_current, filters: {age_band: [25-34, 35-44]}, note: "Census H-10 median household income, householders 25-34 and 35-44 (mean of the two), current dollars"}
+  tbl:sipp_childcare_pct: {fetcher: findings_table, task: R-02, filters: {measure: sipp_pct_monthly_family_income}, note: "SIPP: child care payments as percent of monthly family income, families with employed mothers who pay"}
+  tbl:ndcp_infant_pct: {fetcher: findings_table, task: R-02, filters: {measure: ndcp_center_infant_pct_family_income_balanced_panel}, note: "DOL NDCP: center infant care price as percent of median family income, balanced county panel"}
+
+  tbl:ahs_housing_share_30_39: {fetcher: findings_table, task: R-22, scale: 100, filters: {measure: median_housing_cost_share_all_tenures, age_band: 30-39, source: ahs}, note: "AHS median housing cost / income, householders 30-39, all tenures, biennial 1985-2023"}
+  tbl:hvs_owner_30_39: {fetcher: findings_table, task: R-22, scale: 100, filters: {measure: share_owner_occupied, age_band: 30-39, source: hvs12}, note: "CPS/HVS Table 12 homeownership, householders 30-39, annual 1982-2025"}
+
+  tbl:both_employed_u6: {fetcher: findings_table, task: R-23, filters: {measure: famee_t04_both_parents_employed_pct, group: "own children under 6 years | married_couple"}, note: "BLS Employment Characteristics of Families Table 4: married couples with own children under 6, both parents employed (percent); mean of release vintages where a year appears twice"}
+  tbl:mothers_lfpr_u6: {fetcher: findings_table, task: R-23, filters: {measure: women_lf_participation_rate, group: "With children under age 6"}, note: "BLS Women in the labor force databook: participation of women with children under 6, 1975-2021"}
+  tbl:mothers_lfpr_u6_famee: {fetcher: findings_table, task: R-23, filters: {measure: famee_t05_lf_participation_rate_pct, group: "with own children under 6 years | all marital statuses | women"}, note: "BLS famee Table 5: participation of women with own children under 6, 1998-2025"}
+
+  tbl:fam_housing_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: housing}, note: "CE married couples, oldest child under 6: housing share of income before taxes (percent)"}
+  tbl:fam_shelter_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: shelter}, note: "CE married couples, oldest child under 6: shelter share of income before taxes (percent)"}
+  tbl:fam_utilities_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: utilities}, note: "CE married couples, oldest child under 6: utilities, fuels and public services share of income before taxes (percent)"}
+  tbl:fam_hhother_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: housing_other_ex_childcare}, note: "CE married couples, oldest child under 6: household operations, supplies and furnishings, less personal services (A-047) share of income before taxes (percent)"}
+  tbl:fam_health_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: health_care}, note: "CE married couples, oldest child under 6: health_care share of income before taxes (percent)"}
+  tbl:fam_transport_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: transportation}, note: "CE married couples, oldest child under 6: transportation share of income before taxes (percent)"}
+  tbl:fam_education_share: {fetcher: findings_table, task: R-25, value_col: share_of_income, scale: 100, filters: {item: education}, note: "CE married couples, oldest child under 6: education share of income before taxes (percent)"}
+
+  tbl:edu_share_30_39: {fetcher: findings_table, task: R-18, value_col: pct_with_edu_debt, filters: {age_band: 30-39}, note: "SCF: share of families with head 30-39 holding education debt (percent)"}
+  tbl:edu_balance_30_39: {fetcher: findings_table, task: R-18, value_col: median_edu_debt_holders_2025usd, filters: {age_band: 30-39}, note: "SCF: median education debt among holders, head 30-39, 2025 dollars"}
+  tbl:hh_income_25_44_real: {fetcher: findings_table, task: R-24, value_col: median_2025, filters: {age_band: [25-34, 35-44]}, note: "Census H-10 median household income, householders 25-44, 2025 dollars"}
+
+  tbl:hh_30_39_p20: {fetcher: findings_table, task: R-33, filters: {measure: hh_30_39_p20}, note: "CPS ASEC household income, 20th percentile, householders 30-39, 2025 dollars, by income year"}
+  tbl:hh_30_39_p80: {fetcher: findings_table, task: R-33, filters: {measure: hh_30_39_p80}, note: "CPS ASEC household income, 80th percentile, householders 30-39, 2025 dollars"}
+  tbl:good_jobs_30_39: {fetcher: findings_table, task: R-33, filters: {measure: share_good_line_1990s_median}, note: "CPS ASEC: workers 30-39 in a family-supporting job, percent (A-048)"}
+  tbl:scf_negative_networth_30_39: {fetcher: findings_table, task: R-33, filters: {measure: scf_negative_networth_30_39}, note: "SCF: families with head 30-39 and negative net worth, percent"}
+  tbl:first_marriage_age_women: {fetcher: findings_table, task: R-33, filters: {measure: first_marriage_age_women}, note: "Census MS-2 median age at first marriage, women"}
+  tbl:first_birth_age_mother: {fetcher: findings_table, task: R-33, filters: {measure: first_birth_age_mother}, note: "NCHS mean age of mother at first birth"}
+  tbl:home_work_couple_u6: {fetcher: findings_table, task: R-27, filters: {measure: household_plus_childcare_couple_sum_hours_per_week, group: "partnered_parents_25_44_youngest_u6|mother_mean_plus_father_mean"}, note: "ATUS: unpaid housework plus childcare, hours per week, mother mean plus father mean, partnered parents 25-44 with youngest child under 6"}
+
+steps:
+  annual:
+    module: pipeline/steps/annual.py
+    inputs:
+      - fred:LES1252881500Q
+      - fred:LES1252881600Q
+      - fred:MEHOINUSA646N
+      - fred:MEHOINUSA672N
+      - fred:MSPUS
+      - fred:MORTGAGE30US
+      - fred:CUUR0000SEHA
+      - fred:CUUR0000SAH2
+      - fred:CUUR0000SAH3
+      - fred:CPIAUCSL
+      - fred:TDSP
+      - fred:AWHNONAG
+      - bls:CUUR0000SEEB03
+      - bls:CUUR0000SEEB01
+      - bls:CUUR0000SERA01
+      - bls:CUUR0000SEME
+      - bls:CUUR0000SEEE03
+      - findings:kff_family_worker_contribution
+      - findings:kff_family_total_premium
+      - findings:wonder_25_54_allcause
+      - findings:wonder_25_54_allcause_d158
+      - findings:wonder_25_54_overdose
+      - findings:wonder_25_54_overdose_d158
+      - findings:census_commute_minutes
+      - findings:acs_commute_minutes
+      - findings:abs_mobility
+      - findings:scf_networth_under35
+      - findings:cc_delinq_30_39
+      - findings:scf_accessible_nw_30_39
+      - findings:scf_edu_debt_share_30_39
+      - fred:CPIMEDSL
+      - fred:CUUR0000SEEB
+      - fred:CPITRNSL
+      - tbl:ce_housing_share
+      - tbl:ce_shelter_share
+      - tbl:ce_utilities_share
+      - tbl:ce_hhother_share
+      - tbl:ce_health_share
+      - tbl:ce_transport_share
+      - tbl:ce_education_share
+      - tbl:acs_housing_share_30_39
+      - tbl:acs_owner_share_30_39
+      - tbl:cps_with_parents_25_34
+      - tbl:card_rate
+      - tbl:hh_income_25_44
+      - tbl:sipp_childcare_pct
+      - tbl:ndcp_infant_pct
+      - tbl:ahs_housing_share_30_39
+      - tbl:hvs_owner_30_39
+      - tbl:both_employed_u6
+      - tbl:mothers_lfpr_u6
+      - tbl:mothers_lfpr_u6_famee
+      - tbl:fam_housing_share
+      - tbl:fam_shelter_share
+      - tbl:fam_utilities_share
+      - tbl:fam_hhother_share
+      - tbl:fam_health_share
+      - tbl:fam_transport_share
+      - tbl:fam_education_share
+      - tbl:edu_share_30_39
+      - tbl:edu_balance_30_39
+      - tbl:hh_income_25_44_real
+      - tbl:home_work_couple_u6
+      - tbl:hh_30_39_p20
+      - tbl:hh_30_39_p80
+      - tbl:good_jobs_30_39
+      - tbl:scf_negative_networth_30_39
+      - tbl:first_marriage_age_women
+      - tbl:first_birth_age_mother
+    assumptions: [A-005]
+
+  indicators:
+    module: pipeline/steps/indicators.py
+    inputs: [annual]
+    files: [config/indicators.yaml]
+    assumptions: [A-002, A-003, A-004, A-009, A-010, A-011, A-012, A-013, A-014, A-015, A-016, A-017, A-021, A-022, A-023, A-024, A-025, A-026, A-027, A-029, A-030, A-031, A-032, A-034, A-035, A-036, A-037, A-038, A-040, A-041, A-042, A-044, A-045, A-046, A-047, A-048, A-049]
+
+  report_card:
+    module: pipeline/steps/report_card.py
+    inputs: [indicators]
+    files: [config/indicators.yaml]
+    params: {show_grades: false}  # the author, 2026-12-07: numbers before letters
+    assumptions: [A-006, A-007, A-008, A-019, A-022, A-026, A-033, A-034]
+
+  projection:
+    module: pipeline/steps/projection.py
+    inputs: [indicators]
+    files: [config/indicators.yaml]
+    assumptions: [A-028]

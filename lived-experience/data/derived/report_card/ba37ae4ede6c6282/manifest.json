@@ -1,0 +1,19 @@
+{
+  "step": "report_card",
+  "hash": "ba37ae4ede6c6282",
+  "created": "2026-12-07T19:59:07+00:00",
+  "inputs": {
+    "indicators": "cf60e28a76c14f3c"
+  },
+  "assumptions": {
+    "A-006": "3db944b116af3040",
+    "A-007": "c3eb16e48c1f46bf",
+    "A-008": "856890f877d55fa9",
+    "A-019": "d63408faf9f8f7c4",
+    "A-022": "078b550dc6a94c9d",
+    "A-026": "6cf18161772431f2"
+  },
+  "params": {
+    "show_grades": false
+  }
+}

@@ -1,0 +1,13 @@
+item,window,realized_share_pct,price_vs_income_idx,quantity_idx
+housing,born 1960 (1990-99),28.11,100.0,100.0
+housing,born 1970 (2000-09),27.49,93.7,104.4
+housing,born 1985 (2015-24),25.82,97.8,93.9
+health_care,born 1960 (1990-99),3.27,100.0,100.0
+health_care,born 1970 (2000-09),3.06,102.2,91.2
+health_care,born 1985 (2015-24),4.37,108.5,123.1
+transportation,born 1960 (1990-99),15.84,100.0,100.0
+transportation,born 1970 (2000-09),14.8,85.5,109.0
+transportation,born 1985 (2015-24),12.94,74.8,109.3
+education,born 1960 (1990-99),1.09,100.0,100.0
+education,born 1970 (2000-09),1.2,123.5,88.8
+education,born 1985 (2015-24),1.31,156.1,76.0

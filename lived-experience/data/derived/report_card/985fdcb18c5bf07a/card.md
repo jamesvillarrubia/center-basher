@@ -1,0 +1,211 @@
+# Report card: Americans in their 30s, by birth cohort (DRAFT)
+
+Generated 2026-12-07 by `python -m pipeline run`; do not edit by hand. Method:
+[reqts/spec.md](../reqts/spec.md). Assumptions: [assumptions/REGISTER.md](../assumptions/REGISTER.md).
+
+Each value is the average over the years a birth cohort was 30 to 39 (or 30 to 34
+for cohorts whose 30s are not finished). Each cohort is compared with people born
+in 1960 (30s in 1990-1999) and in 1970 (30s in 2000-2009). "12% worse" means the
+row moved 12% in the direction that is worse for a family: a higher cost or a lower
+income. Subject cells count how many rows got worse and list each row's change.
+A window counts only when every year has data (A-019). Letter grades (A-007,
+A-008) are computed in grades.csv and subjects.csv but hidden from this card.
+Context rows are shown with their values and no comparison.
+
+**Draft.** Most rows use national series for all ages (A-017); rows built on
+age-specific data say so in their label.
+
+## Change by subject vs people born in 1960
+
+### Ages 30-39
+
+| Subject | born 1965 | born 1970 | born 1975 | born 1980 | born 1985 |
+|---|---|---|---|---|---|
+| Required basket | **0 of 1 worse**<br>B1 about the same (2% better) | **0 of 1 worse**<br>B1 no change | **1 of 1 worse**<br>B1 8% worse | **1 of 1 worse**<br>B1 8% worse | **0 of 1 worse**<br>B1 about the same (1% worse) |
+| Pay | – | – | – | – | – |
+| Housing | **0 of 3 worse**<br>H1 6% better<br>H2 about the same (4% worse)<br>H3 about the same (1% better) | **1 of 3 worse**<br>H1 about the same (4% better)<br>H2 15% worse<br>H3 no change | **1 of 3 worse**<br>H1 12% better<br>H2 21% worse<br>H3 about the same (2% worse) | **2 of 3 worse**<br>H1 19% better<br>H2 25% worse<br>H3 6% worse | **2 of 3 worse**<br>H1 11% better<br>H2 30% worse<br>H3 8% worse |
+| Family formation | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data |
+| Education | **1 of 1 worse**<br>E1 14% worse | **1 of 1 worse**<br>E1 32% worse | **1 of 1 worse**<br>E1 60% worse | **1 of 1 worse**<br>E1 77% worse | **1 of 1 worse**<br>E1 72% worse |
+| Health | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data |
+| Time | **0 of 1 worse**<br>T1 about the same (5% worse) | **1 of 1 worse**<br>T1 6% worse | **1 of 1 worse**<br>T1 7% worse | **1 of 1 worse**<br>T1 10% worse | **1 of 1 worse**<br>T1 12% worse |
+| Credit and savings | **0 of 1 worse** (1 without data)<br>C1 no data<br>S5 no change | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 9% worse | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 26% worse | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 39% worse | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 19% worse |
+| Mobility | **0 of 1 worse**<br>P1 no change | **0 of 1 worse**<br>P1 about the same (2% better) | **0 of 1 worse**<br>P1 about the same (5% worse) | **1 of 1 worse**<br>P1 12% worse | **no data** (1 without data)<br>P1 no data |
+| Leisure and goods | **0 of 1 worse**<br>L1 34% better | **0 of 1 worse**<br>L1 68% better | **0 of 1 worse**<br>L1 88% better | **0 of 1 worse**<br>L1 96% better | **0 of 1 worse**<br>L1 99% better |
+
+### Ages 30-34
+
+| Subject | born 1965 | born 1970 | born 1975 | born 1980 | born 1985 | born 1990 |
+|---|---|---|---|---|---|---|
+| Required basket | **0 of 1 worse**<br>B1 about the same (3% better) | **0 of 1 worse**<br>B1 about the same (4% better) | **0 of 1 worse**<br>B1 about the same (2% worse) | **1 of 1 worse**<br>B1 11% worse | **0 of 1 worse**<br>B1 about the same (1% worse) | **0 of 1 worse**<br>B1 about the same (2% better) |
+| Pay | – | – | – | – | – | – |
+| Housing | **0 of 3 worse**<br>H1 13% better<br>H2 about the same (2% better)<br>H3 about the same (1% better) | **1 of 3 worse**<br>H1 12% better<br>H2 9% worse<br>H3 about the same (2% better) | **1 of 3 worse**<br>H1 9% better<br>H2 19% worse<br>H3 about the same (1% worse) | **1 of 3 worse**<br>H1 25% better<br>H2 20% worse<br>H3 about the same (2% worse) | **2 of 3 worse**<br>H1 23% better<br>H2 27% worse<br>H3 8% worse | **2 of 3 worse**<br>H1 9% better<br>H2 31% worse<br>H3 6% worse |
+| Family formation | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data | **no data** (1 without data)<br>F2 no data |
+| Education | **1 of 1 worse**<br>E1 19% worse | **1 of 1 worse**<br>E1 30% worse | **1 of 1 worse**<br>E1 61% worse | **1 of 1 worse**<br>E1 90% worse | **1 of 1 worse**<br>E1 99% worse | **1 of 1 worse**<br>E1 77% worse |
+| Health | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data | **no data** (2 without data)<br>M1 no data<br>M2 no data |
+| Time | **1 of 1 worse**<br>T1 7% worse | **1 of 1 worse**<br>T1 10% worse | **1 of 1 worse**<br>T1 9% worse | **1 of 1 worse**<br>T1 11% worse | **1 of 1 worse**<br>T1 17% worse | **1 of 1 worse**<br>T1 15% worse |
+| Credit and savings | **0 of 1 worse** (1 without data)<br>C1 no data<br>S5 about the same (4% better) | **0 of 1 worse** (1 without data)<br>C1 no data<br>S5 about the same (1% better) | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 14% worse | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 36% worse | **1 of 1 worse** (1 without data)<br>C1 no data<br>S5 40% worse | **0 of 1 worse** (1 without data)<br>C1 no data<br>S5 about the same (4% better) |
+| Mobility | **0 of 1 worse**<br>P1 no change | **0 of 1 worse**<br>P1 about the same (2% better) | **0 of 1 worse**<br>P1 about the same (5% worse) | **1 of 1 worse**<br>P1 12% worse | **no data** (1 without data)<br>P1 no data | **no data** (1 without data)<br>P1 no data |
+| Leisure and goods | **0 of 1 worse**<br>L1 26% better | **0 of 1 worse**<br>L1 60% better | **0 of 1 worse**<br>L1 84% better | **0 of 1 worse**<br>L1 95% better | **0 of 1 worse**<br>L1 98% better | **0 of 1 worse**<br>L1 99% better |
+
+## Change by subject vs people born in 1970
+
+### Ages 30-39
+
+| Subject | born 1975 | born 1980 | born 1985 |
+|---|---|---|---|
+| Required basket | **1 of 1 worse**<br>B1 8% worse | **1 of 1 worse**<br>B1 7% worse | **0 of 1 worse**<br>B1 about the same (1% worse) |
+| Pay | – | – | – |
+| Housing | **0 of 3 worse**<br>H1 8% better<br>H2 about the same (5% worse)<br>H3 about the same (2% worse) | **2 of 3 worse**<br>H1 15% better<br>H2 8% worse<br>H3 5% worse | **2 of 3 worse**<br>H1 6% better<br>H2 13% worse<br>H3 7% worse |
+| Family formation | **1 of 1 worse**<br>F2 12% worse | **1 of 1 worse**<br>F2 15% worse | **1 of 1 worse**<br>F2 8% worse |
+| Education | **1 of 1 worse**<br>E1 21% worse | **1 of 1 worse**<br>E1 34% worse | **1 of 1 worse**<br>E1 29% worse |
+| Health | **1 of 2 worse**<br>M1 28% worse<br>M2 about the same (4% better) | **1 of 2 worse**<br>M1 51% worse<br>M2 about the same (3% better) | **1 of 2 worse**<br>M1 51% worse<br>M2 about the same (1% worse) |
+| Time | **0 of 1 worse**<br>T1 about the same (1% worse) | **0 of 1 worse**<br>T1 about the same (4% worse) | **1 of 1 worse**<br>T1 6% worse |
+| Credit and savings | **1 of 2 worse**<br>C1 about the same (1% better)<br>S5 19% worse | **1 of 2 worse**<br>C1 about the same (1% worse)<br>S5 33% worse | **2 of 2 worse**<br>C1 21% worse<br>S5 12% worse |
+| Mobility | **1 of 1 worse**<br>P1 7% worse | **1 of 1 worse**<br>P1 13% worse | **no data** (1 without data)<br>P1 no data |
+| Leisure and goods | **0 of 1 worse**<br>L1 63% better | **0 of 1 worse**<br>L1 89% better | **0 of 1 worse**<br>L1 96% better |
+
+### Ages 30-34
+
+| Subject | born 1975 | born 1980 | born 1985 | born 1990 |
+|---|---|---|---|---|
+| Required basket | **1 of 1 worse**<br>B1 7% worse | **1 of 1 worse**<br>B1 16% worse | **1 of 1 worse**<br>B1 5% worse | **0 of 1 worse**<br>B1 about the same (2% worse) |
+| Pay | – | – | – | – |
+| Housing | **1 of 3 worse**<br>H1 about the same (2% worse)<br>H2 10% worse<br>H3 about the same (3% worse) | **1 of 3 worse**<br>H1 16% better<br>H2 10% worse<br>H3 about the same (4% worse) | **2 of 3 worse**<br>H1 13% better<br>H2 17% worse<br>H3 10% worse | **2 of 3 worse**<br>H1 about the same (2% worse)<br>H2 21% worse<br>H3 8% worse |
+| Family formation | **1 of 1 worse**<br>F2 12% worse | **1 of 1 worse**<br>F2 26% worse | **1 of 1 worse**<br>F2 18% worse | **1 of 1 worse**<br>F2 10% worse |
+| Education | **1 of 1 worse**<br>E1 24% worse | **1 of 1 worse**<br>E1 46% worse | **1 of 1 worse**<br>E1 54% worse | **1 of 1 worse**<br>E1 37% worse |
+| Health | **1 of 2 worse**<br>M1 30% worse<br>M2 about the same (3% better) | **1 of 2 worse**<br>M1 64% worse<br>M2 7% better | **1 of 2 worse**<br>M1 83% worse<br>M2 about the same (2% better) | **1 of 2 worse**<br>M1 64% worse<br>M2 about the same (4% worse) |
+| Time | **0 of 1 worse**<br>T1 about the same (1% better) | **0 of 1 worse**<br>T1 about the same (1% worse) | **1 of 1 worse**<br>T1 6% worse | **0 of 1 worse**<br>T1 about the same (5% worse) |
+| Credit and savings | **1 of 2 worse**<br>C1 about the same (5% worse)<br>S5 15% worse | **1 of 2 worse**<br>C1 about the same (3% better)<br>S5 36% worse | **2 of 2 worse**<br>C1 9% worse<br>S5 40% worse | **1 of 2 worse**<br>C1 40% worse<br>S5 about the same (3% better) |
+| Mobility | **1 of 1 worse**<br>P1 7% worse | **1 of 1 worse**<br>P1 13% worse | **no data** (1 without data)<br>P1 no data | **no data** (1 without data)<br>P1 no data |
+| Leisure and goods | **0 of 1 worse**<br>L1 60% better | **0 of 1 worse**<br>L1 89% better | **0 of 1 worse**<br>L1 96% better | **0 of 1 worse**<br>L1 98% better |
+
+## Rows
+
+Values are 30-39 averages for cohorts born 1960-1985 and 30-34
+averages for 1990, 1995. `k/n` marks a window with k of n years of data.
+Change columns: born 1985 (30-39) and born 1990 (30-34), each vs 1960 and 1970.
+
+### Required basket
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B1 | The 1990s basket of housing, health care, transportation and education, share of householder income (percent of income) | 48.6 | 47.6 | 48.8 | 52.6 | 52.3 | 49.1 | 48.3 | – | about the same (1% worse) | about the same (1% worse) | about the same (2% better) | about the same (2% worse) |
+| B2 | What households actually spent on the same four items, share of income (percent of income) | 48.5 | 48.1 | 46.8 | 46.3 | 46.1 | 44.7 | 43.7 | 40.3 (1/5) | context | context | context | context |
+
+- B1: Fixed quantities: the amounts households headed by 25-44-year-olds bought in 1990-1999 (CE), priced with each item's CPI and divided by median income of householders 25-44 (Census H-10), both relative to 1990-1999. It answers 'what would the 1990s basket cost now'; B2 shows what families actually spent. Leaves out childcare, food and the employer share of premiums; the CPIs adjust for quality (A-029).
+- B2: BLS CE, households headed by 25-44-year-olds. Falls when families buy less (less housing, less education) or prices fall (cars).
+
+### Pay
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| W1 | Real median weekly earnings, full-time workers (1982-84 dollars per week) | 316.7 | 327.6 | 336.4 | 336.2 | 343.1 | 359.5 | 369.0 | – | context | context | context | context |
+| W2 | Real median household income (current-year dollars, CPI-U-RS adjusted (Census)) | 67,593 | 71,124 | 72,648 | 71,597 | 74,604 | 81,362 | 83,652 | 87,460 (1/5) | context | context | context | context |
+
+- W1: Pay is the denominator for the cost rows, so it is shown but not counted as better or worse (A-032).
+- W2: Pay is the denominator for the cost rows, so it is shown but not counted as better or worse (A-032).
+
+### Housing
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| H1 | Mortgage payment on the median house, share of median household income (percent of gross income) | 31.9 | 30.0 | 30.5 | 28.1 | 25.8 | 28.5 | 30.8 | 32.7 (1/5) | 11% better | 6% better | 9% better | about the same (2% worse) |
+| H2 | Down payment on the median house, in months of median household income (months of gross income) | 4.8 | 5.0 | 5.5 | 5.8 | 5.9 | 6.2 | 6.3 | 5.7 (1/5) | 30% worse | 13% worse | 31% worse | 21% worse |
+| H3 | Rent price relative to median full-time earnings (index, 1990 = 100) | 98.5 | 97.6 | 98.7 | 100.8 | 104.0 | 106.0 | 105.3 | – | 8% worse | 7% worse | 6% worse | 8% worse |
+| H6 | Housing cost actually paid, share of income, householders 30-39 (renters and owners) (percent of income) | 21.4 | 21.3 | 22.8 | 24.2 | 23.5 | 22.9 | 22.9 | – | context | context | context | context |
+| H7 | Housing spending, share of income, households headed by 25-44-year-olds (percent of income) | 28.2 | 27.8 | 27.6 | 27.7 | 26.9 | 26.0 | 25.4 | 24.4 (1/5) | context | context | context | context |
+| R1 | Adults 25-34 living in a parent's home (percent of adults) | 11.8 | 11.2 | 11.3 | 12.8 (9/10) | 15.1 (9/10) | 16.3 | 16.4 | – | context | context | context | context |
+| R2 | Householders 30-39 who own their home (percent of householders) | 57.4 | 59.6 | 60.5 | 56.8 | 52.4 | 52.6 | 53.8 | 52.1 (1/5) | context | context | context | context |
+| H4 | Homeownership rate, householders under 35 | *pending R-04* | | | | | | | | | | | |
+| H5 | Median gross rent at fixed unit size, share of renter income | *pending R-03* | | | | | | | | | | | |
+
+- H1: Graded like H2: both describe what a buyer faces, and both leave out people who could not buy (A-030).
+- H6: American Housing Survey, every other year 1985-2023, filled between surveys (A-026) and extended to 2024 by the ACS change (A-036). Realized spending: it falls when families double up or buy less house, so it is shown, not graded (A-030). Renters alone rose from 24.3% (1985) to 28.8% (2023) of income; owners fell (R-22).
+- H7: BLS Consumer Expenditure Survey, back to 1984. Realized spending, shown beside the crowding rows (A-030).
+- R1: Census CPS table AD-1. Census flags population-control breaks in some years (R-20).
+- R2: Census CPS/HVS Table 12, annual from 1982 (R-22). Runs 0-3 points above the ACS owner share in 2005-2024.
+
+### Family formation
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F1 | Day care and preschool price relative to median full-time earnings (index, 1990 = 100) | 106.6 (9/10) | 113.5 | 122.3 | 131.8 | 137.6 | 134.7 | 130.4 | – | context | context | context | context |
+| F2 | Childcare payments, share of family income, anchored to the 1990s survey level (percent of family income) | 7.0 (9/10) | 7.4 | 8.1 | 9.1 | 9.4 | 8.8 | 8.5 | – | – | 8% worse | – | 10% worse |
+| X5 | Center infant care price, share of median family income (DOL county data) (percent of family income) | – | – | 11.6 (2/10) | 12.0 (7/10) | 12.4 | 12.6 (8/10) | 12.4 (3/5) | – | context | context | context | context |
+| F3 | Gap between ideal and actual number of children | *pending R-16* | | | | | | | | | | | |
+
+- F1: Not graded: F2 uses the same day care price index, so grading both would count childcare twice (A-032).
+- F2: Starts from what paying families with employed mothers spent in the 1990s (SIPP, about 7% of income) and moves it with the CPI day care index relative to median income of householders 25-44. A modeled series (A-035). It runs above the survey's own later readings: 8.2% modeled vs 6.4% measured in 2005, 9.7% vs 7.2% in 2011, so paying families appear to have bought less or cheaper care. DOL infant center prices were 11.4% (2008) and 12.0% (2022) of median family income (X5).
+- X5: Balanced panel of counties, 2008-2022 (R-02). A check on F2, not graded.
+
+### Education
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| E1 | College tuition and fees (sticker) relative to median full-time earnings (index, 1990 = 100) | 124.4 | 141.2 | 164.8 | 198.7 | 220.3 | 213.4 | 201.1 | – | 72% worse | 29% worse | 77% worse | 37% worse |
+| E2 | Net price of a public four-year college, in weeks of median earnings | *pending R-05* | | | | | | | | | | | |
+| E3 | Families headed by someone 30-39 holding education debt (percent of families) | 16.5 | 18.4 | 23.1 | 31.2 | 37.8 | 39.2 | 38.4 | 35.7 (1/5) | context | context | context | context |
+
+- E3: Not graded: holding education debt is a response to tuition (E1) and to access to grants and loans.
+
+### Health
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M1 | Worker premium contribution for family coverage, share of median full-time earnings (percent of earnings) | 5.5 (1/10) | 6.5 (6/10) | 7.7 | 9.9 | 11.7 | 11.7 | 11.0 | – | – | 51% worse | – | 64% worse |
+| X3 | Total family premium (employer plus worker), share of median full-time earnings (percent of earnings) | 20.4 (1/10) | 24.7 (6/10) | 29.6 | 36.3 | 40.8 | 42.1 | 41.8 | – | context | context | context | context |
+| M2 | Death rate, ages 25-54, age-adjusted, excluding 2020-2022 (deaths per 100,000) | 236.6 (1/10) | 240.7 (6/10) | 238.4 | 229.8 | 230.4 | 240.9 | 251.7 | – | – | about the same (1% worse) | – | about the same (4% worse) |
+| X4 | Drug overdose death rate, ages 25-54, age-adjusted (deaths per 100,000) | 11.2 (1/10) | 13.9 (6/10) | 17.4 | 21.9 | 29.2 | 43.1 | 51.1 | – | context | context | context | context |
+| X1 | CPI health insurance index relative to earnings (index, 1990 = 100) | – | – | 101.7 (4/10) | 99.4 (9/10) | 100.1 | 103.4 | 104.0 | – | context | context | context | context |
+
+- M1: KFF series starts 1999, so there is no 1990 grade. Deductibles (single coverage, 2006 onward) are in the R-01 findings and not yet added to this row.
+- X3: Not graded. Employers pay most of the premium, and economists generally find workers bear it through lower wages; this row shows how much compensation health coverage absorbs.
+- M2: CDC WONDER 1999-2024. Graded without the pandemic years 2020-2022 (A-034); with them, the 1985 cohort's decade is 9% worse than Gen X's, without them about the same. Overdose deaths at these ages roughly tripled (X4).
+- X4: Not graded; a cause within M2. CDC WONDER D76 and D158 (R-07).
+- X1: Not graded. BLS prices health insurance by the retained-earnings method, which tracks insurer margins rather than premiums (A-013).
+
+### Time
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T1 | Commute hours per year, on-site worker (hours per year) | 190.4 | 199.6 | 202.1 | 203.4 | 210.3 | 213.8 | 212.2 | 219.2 (1/5) | 12% worse | 6% worse | 15% worse | about the same (5% worse) |
+| T2 | Average weekly hours, production and nonsupervisory workers (hours per week) | 34.3 | 34.1 | 33.8 | 33.6 | 33.6 | 33.8 | 34.0 | 33.7 (1/5) | context | context | context | context |
+
+- T1: Decennial census means for 1990 and 2000, ACS 1-year means from 2006, filled linearly between (A-021, A-026). Both exclude people who work from home (A-015).
+- T2: Not graded. Fewer hours can mean more free time or lost income; the series alone cannot tell which.
+
+### Credit and savings
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| S1 | Household debt payments, share of disposable income (percent) | – | – | 15.3 (5/10) | 13.9 | 12.1 | 11.1 | 10.5 | 11.2 (1/5) | context | context | context | context |
+| S2 | Adults 30-39 who could cover a $400 emergency with cash or equivalent | *pending R-09* | | | | | | | | | | | |
+| S3 | Median net worth, families headed by someone under 35 (thousands of 2025 dollars) | 21,555 | 21,848 | 20,541 | 16,494 | 15,158 | 25,872 | 35,748 | 32,820 (1/5) | context | context | context | context |
+| C1 | Credit-card interest rate on accounts paying interest (percent per year) | 15.5 (5/10) | 14.6 | 14.0 | 13.8 | 14.1 | 17.0 | 19.1 | 22.3 (1/5) | – | 21% worse | – | 40% worse |
+| S4 | Credit card balances flowing into serious delinquency, ages 30-39 (percent of balances, Q4) | – | 8.4 (5/10) | 8.8 | 7.7 | 5.9 | 6.1 | 6.5 | 8.6 (1/5) | context | context | context | context |
+| S5 | Accessible net worth (excluding retirement accounts and home equity), families headed by someone 30-39 (2025 dollars) | 20,472 | 20,539 | 18,678 | 15,053 | 12,518 | 16,484 | 20,851 | 17,900 (1/5) | 19% worse | 12% worse | about the same (4% better) | about the same (3% better) |
+
+- S1: Not graded. Covers all households, dominated by older owners with locked-in rates (A-014).
+- S3: Not graded. Includes retirement accounts and home equity, which young families cannot spend; S5 is the graded version (A-024, A-027).
+- C1: Fed G.19, from 1994. Rates were flat from 2000 to 2019 and rose after 2022 (R-21).
+- S4: Not graded: a household response, not a condition (A-031). Lower delinquency can reflect tighter lending after the 2009 CARD Act, stimulus in 2020-2021, or more careful borrowing; the data cannot tell these apart.
+- S5: SCF triennial microdata, filled linearly between surveys (A-026). Education and other debts are subtracted (A-027). Computed by tools/research/r18_scf_accessible.py.
+
+### Mobility
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P1 | Children earning more than their parents at about age 30 (percent of birth cohort) | 59.0 | 58.8 | 60.2 | 56.0 | 52.1 | – | – | – | – | – | – | – |
+
+- P1: Indexed by birth year; a cohort is the mean of its five birth years (A-022). Data end with the 1984 birth cohort. Chetty et al. (2017).
+
+### Leisure and goods
+
+| ID | Row | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 (30-34) | 1995 (30-34) | 1985 vs 1960 | 1985 vs 1970 | 1990 (30-34) vs 1960 | 1990 (30-34) vs 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| L1 | Television price relative to median full-time earnings (index, 1990 = 100) | 79.0 | 52.0 | 25.6 | 9.4 | 2.8 | 1.1 | 0.7 | – | 99% better | 96% better | 99% better | 98% better |
+| X2 | CPI internet services index relative to earnings (index, 1990 = 100) | 93.0 (2/10) | 85.7 (7/10) | 71.9 | 56.2 | 48.6 | 42.6 | 39.3 | – | context | context | context | context |
+| L2 | Discretionary income left after the required basket, in goods-price dollars | *pending R-17* | | | | | | | | | | | |
+
+- X2: Not graded. BLS adjusts internet prices for speed, so a flat bill for a faster plan reads as a price drop (A-003). Actual bills are research task R-13.
+

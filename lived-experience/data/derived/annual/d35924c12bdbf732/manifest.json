@@ -1,0 +1,34 @@
+{
+  "step": "annual",
+  "hash": "d35924c12bdbf732",
+  "created": "2026-12-07T18:14:40+00:00",
+  "inputs": {
+    "fred:LES1252881500Q": "719776e5978b3cf0a302832c7eab4dc96e85fa8d15503f710a8b9ec040fc017e",
+    "fred:LES1252881600Q": "42d64d2c0495011b4a309ae70462796f5e045df65806937c624b6d2d1fed33b2",
+    "fred:MEHOINUSA646N": "4c0daf394471d0bc46c4175b071da7011a5848a9138197bd9cdb7eadeafbd4cb",
+    "fred:MEHOINUSA672N": "a4175d9680a3e8900691d7caec934b138a419cdc2aa907b00f87082661cefe2e",
+    "fred:MSPUS": "ccc3c3a3a599b4e55cccb706ba2de90bdf90810273edcae9b49c16167d505c96",
+    "fred:MORTGAGE30US": "01ebf69bc324198136500ce87bcb894d71829ee43acfeb1c06a5e1dce506dbb2",
+    "fred:CUUR0000SEHA": "6bf269a006887fa98affc2fa8d4c6b34772087bd2ba2c3249cdd2d4c69e03b58",
+    "fred:CPIAUCSL": "807e58e898281d37aa4042cce5f9a92bde5ebb2d2a9a01ff3d5edaad915b40f7",
+    "fred:TDSP": "0995498581e70e2f9ca53d54f58b9cd4d6bed558687afac834fb7364c8001f26",
+    "fred:AWHNONAG": "ae05ebad14aab8e7d5095c3ab48ae923830a5ce3960241eb5410d016148d7cd2",
+    "bls:CUUR0000SEEB03": "3ae04b1a20de25d525c76871592bf04914ac29cf0a016d7e2075d43fafb56b20",
+    "bls:CUUR0000SEEB01": "95fee0eb7738829fabcdec465ceed1ae31dd24dcce4e87f7c6e34dc3e38d9122",
+    "bls:CUUR0000SERA01": "5f45dfd89e063b3b5beadaf5a15a1ff4c28f49532af3a81326d3ffebaaa8d410",
+    "bls:CUUR0000SEME": "f5cdbb6eda8dc77a66f5d32363b79bc5b9774cd679f31f8032c0cc2a6ff0d66e",
+    "bls:CUUR0000SEEE03": "a36456b3264dca1ed39705d4cc25f8fcd6723c12231ae25296ff61ecce0d46b7",
+    "findings:kff_family_worker_contribution": "2efd1412efcf3a740ac6441c776f3eb209e9d5afc4811077250bd227d385a2b2",
+    "findings:kff_family_total_premium": "328d707387b2b3c6a5f45730885a7bea93a6eb0b0652ef7eb69d30d1121dc803",
+    "findings:wonder_25_54_allcause": "f75cce3e03de156304c1091d826deb674766eb5a1d20a8ef38c390bc5fadfc4f",
+    "findings:census_commute_minutes": "fdf423599af010e5d1568b406290ffd4fe5b6e1612195ab5127a638aa20c230e",
+    "findings:acs_commute_minutes": "3baff3aac182cf1734c485cd308e8d59c446d4d7c25a1a6bfc4850fd38fbc878",
+    "findings:abs_mobility": "e79fe797ff2d12001eb36f8ddb1ee29ca10ff90f6dbe207a1e8512d3b3f35ca7",
+    "findings:scf_networth_under35": "c61af2efcd55d74be54883bbc2d418b3cfcb887eba272cfdf249eda78eca07e3",
+    "findings:cc_delinq_30_39": "07a36ee1090d6659053e5e158209c0f42456101b0c8b1c2d411d7c339a082f40"
+  },
+  "assumptions": {
+    "A-005": "d2ee5126c9b88724"
+  },
+  "params": {}
+}

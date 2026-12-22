@@ -1,0 +1,421 @@
+# Research tasks. `python tools/build_prompt.py R-01` prints a complete agent prompt
+# (shared preamble + this task). Status is tracked in research/checklist.md.
+
+tasks:
+- id: R-01
+  title: Family health coverage cost to the worker
+  question: For each year from 1999 to the latest available, what did a worker with employer family coverage pay in premium contribution, and what was the average deductible?
+  indicators:
+  - M1
+  assumptions:
+  - A-013
+  targets:
+  - Average annual worker contribution, family coverage, by year
+  - Average total family premium (employer + worker), by year
+  - Average general annual deductible for single coverage (and family, if published), by year
+  start_with:
+  - KFF Employer Health Benefits Survey (annual report and its downloadable exhibits)
+  - AHRQ MEPS Insurance Component tables (private-sector family premiums and employee contributions, 1996 onward)
+  deliverable: One table per measure, one row per year, with the KFF exhibit number or MEPS-IC table ID for every value.
+- id: R-02
+  title: Childcare price levels
+  question: What did families with young children pay for childcare, as dollars and as a share of family income, from the earliest year available (1985 if possible) to the latest, and what did full-time center-based infant and toddler care cost?
+  indicators:
+  - F2
+  - F1
+  assumptions:
+  - A-011
+  targets:
+  - 'Census SIPP ''Who''s Minding the Kids'' historical table: average weekly child care expenditures of families with employed mothers who make payments, and payments as a percent of monthly family income, every year published (1985 onward), in nominal and constant dollars as published'
+  - Same table split by poverty status or family income where published
+  - 'DOL Women''s Bureau National Database of Childcare Prices: national median annual price for center-based infant, toddler and preschool care, and as a percent of median family income, every year 2008-2022 (download the data file)'
+  - Child Care Aware of America national average infant center price, each annual report, as a cross-check
+  start_with:
+  - dol.gov Women's Bureau NDCP download page
+  - Census SIPP childcare tables
+  deliverable: A rerunnable script tools/research/r02_childcare.py that reads downloads from data/raw/research/R-02/ and writes research/findings/R-02_table.csv (year, measure, value, unit, source). Record exact table names and years; note any break in the SIPP series (panel redesigns).
+- id: R-03
+  title: Rent at fixed unit size
+  question: How did rent for a unit of fixed size and quality change from 1990 to the latest year, and what share of renter income did it take?
+  indicators:
+  - H5
+  - H3
+  assumptions:
+  - A-010
+  targets:
+  - ACS median gross rent and median gross rent as a share of household income, 2005 onward (table B25064, B25071); bedrooms breakdown (B25031)
+  - Decennial census 1990 and 2000 median gross rent
+  - American Housing Survey rent and unit square footage, national tables, every survey year
+  - New-tenant rent indexes (BLS/Cleveland Fed new tenant rent index; Zillow ZORI)
+  start_with:
+  - data.census.gov and the Census API (needs a free key; see spec §6.4)
+  - census.gov/programs-surveys/ahs
+  deliverable: A table of rent by bedrooms and by year, plus rent per square foot where AHS publishes it.
+- id: R-04
+  title: Homeownership and first purchase
+  question: What share of householders under 35 owned their home in each year since 1990, and how old were first-time buyers?
+  indicators:
+  - H4
+  - H1
+  - H2
+  assumptions:
+  - A-004
+  targets:
+  - Census Housing Vacancies and Homeownership (CPS/HVS) Table 19, homeownership rate by age, annual
+  - NAR Profile of Home Buyers and Sellers, median first-time buyer age and down payment share, by year
+  - Existing-home median sales price, annual (NAR), to compare with MSPUS (new homes)
+  - Typical property tax and homeowner insurance cost, by year, if a national series exists
+  start_with:
+  - census.gov/housing/hvs
+  deliverable: Annual table for each target with the table number and release.
+- id: R-05
+  title: College net price and student debt
+  question: How did the net price of a public four-year college and debt at graduation change since 1990?
+  indicators:
+  - E2
+  - E1
+  assumptions:
+  - A-012
+  targets:
+  - College Board Trends in College Pricing, published and net tuition-fees-room-board, public four-year in-state, in constant dollars, by year
+  - Average cumulative federal debt per borrower at graduation (College Board Trends in Student Aid, NCES)
+  - Share of bachelor's recipients with debt, by year
+  start_with:
+  - research.collegeboard.org trends reports and their Excel data files
+  deliverable: Annual tables with the Excel file and sheet name for each series.
+- id: R-06
+  title: Commute and remote work
+  question: How much time does an on-site worker spend commuting per year, how far do they travel, and who works remotely?
+  indicators:
+  - T1
+  assumptions:
+  - A-015
+  targets:
+  - ACS mean travel time to work (aggregate B08013 divided by workers B08012, or the published mean), 2005 onward
+  - Decennial 1990 and 2000 mean travel time
+  - National Household Travel Survey average commute distance and time, every survey year
+  - ACS share who worked from home (B08301), 2005 onward
+  - BLS CPS telework rate by educational attainment and earnings, 2022 onward
+  start_with:
+  - Census "Commuting in the United States" reports
+  - nhts.ornl.gov
+  - bls.gov telework tables
+  deliverable: Annual table; state for each series whether remote workers are inside or outside the sample.
+- id: R-07
+  title: Working-age mortality
+  question: What was the age-adjusted death rate for ages 25 to 54 each year from 1990, and which causes drove the change?
+  indicators:
+  - M2
+  assumptions:
+  - A-016
+  targets:
+  - CDC WONDER underlying cause of death, ages 25-54, age-adjusted rate per 100,000, 1999 onward (and compressed mortality file for 1990-1998)
+  - Rates by cause group (drug overdose, suicide, alcohol, cardiometabolic, external)
+  - Peer-country comparison for ages 25-54 (Human Mortality Database)
+  start_with:
+  - wonder.cdc.gov
+  - NASEM 2021 report on working-age mortality
+  deliverable: The WONDER query parameters (saved query URL or full settings) and the exported file.
+- id: R-08
+  title: Absolute mobility
+  question: What share of children in each birth cohort earned more than their parents at age 30?
+  indicators:
+  - P1
+  assumptions: []
+  targets:
+  - Chetty, Grusky, Hell, Hendren, Manduca, Narang (2017) absolute mobility by birth cohort, 1940 onward
+  - Any update extending cohorts past 1984
+  start_with:
+  - opportunityinsights.org data library
+  deliverable: The downloaded data file and the paper citation with DOI.
+- id: R-09
+  title: Financial security of young households
+  question: How many adults could cover a $400 emergency, and how did debt stress for adults under 40 change?
+  indicators:
+  - S2
+  - S1
+  assumptions:
+  - A-014
+  targets:
+  - Fed SHED share able to cover a $400 expense with cash or equivalent, 2013 onward, overall and by age
+  - NY Fed Household Debt and Credit Report, flow into serious delinquency by age group (credit card, auto, student loan)
+  - Fed Survey of Consumer Finances median net worth for households headed by ages 35 or under, every survey year since 1989
+  start_with:
+  - federalreserve.gov SHED reports
+  - newyorkfed.org microeconomics HHDC
+  deliverable: Annual or triennial tables with table numbers.
+- id: R-10
+  title: Existing indexes and their methods
+  question: How do existing cost-of-living-burden indexes define their basket, denominator, and years, and what did they find?
+  indicators:
+  - L2
+  assumptions:
+  - A-009
+  - A-002
+  targets:
+  - American Compass, Cost of Thriving Index (2023 and any update)
+  - LISEP True Living Cost and Minimal Quality of Life index
+  - Bolhuis, Cramer, Schulz, Summers (2024), The Cost of Money is Part of the Cost of Living, NBER working paper
+  - Cato Institute / Superabundance time-price method
+  - MIT Living Wage Calculator methodology
+  start_with:
+  - Each organization's own methods page or paper PDF
+  deliverable: One comparison table (basket items, denominator, years, headline result), and a list of choices this project should copy or avoid.
+- id: R-11
+  title: Strongest counterarguments
+  question: What are the strongest published arguments that the typical working family is better off than in 1990 or 2005, and what data support them?
+  indicators:
+  - W1
+  - W2
+  assumptions:
+  - A-002
+  - A-003
+  - A-012
+  targets:
+  - Scott Winship and Michael Strain work on median income and compensation
+  - CBO Distribution of Household Income series (income after transfers and taxes, by quintile)
+  - Total compensation vs wages (BLS ECI, BEA employer contributions for health insurance)
+  - Household-size and composition adjustments
+  start_with:
+  - cbo.gov distribution of household income reports
+  - aei.org
+  deliverable: Each counterargument as a sources_against entry for the assumption it challenges, with the figure it rests on.
+- id: R-12
+  title: Sentiment by age
+  question: How did economic sentiment and life satisfaction change for adults under 45 since 1990?
+  indicators: []
+  assumptions: []
+  targets:
+  - University of Michigan consumer sentiment by age group
+  - Gallup satisfaction with the way things are going; Gallup personal life satisfaction by age
+  - Pew surveys on whether children will be better off than their parents
+  start_with:
+  - sca.isr.umich.edu data tables
+  deliverable: Annual series for context charts. These rows are context and are not graded.
+- id: R-13
+  title: Actual broadband and phone bills
+  question: What did a household pay per month for home internet and mobile phone service, unadjusted for quality, each year?
+  indicators:
+  - X2
+  assumptions:
+  - A-003
+  targets:
+  - FCC Urban Rate Survey (fixed broadband, voice) and FCC broadband pricing reports
+  - BLS Consumer Expenditure Survey spending on internet and telephone services per household, annual
+  start_with:
+  - fcc.gov urban rate survey
+  - bls.gov/cex tables
+  deliverable: Annual dollars per household; note what plan tier each figure represents.
+- id: R-14
+  title: Cost of car ownership
+  question: What does owning and operating a typical car cost per year, and what share of income does a new car loan payment take?
+  indicators: []
+  assumptions:
+  - A-009
+  targets:
+  - AAA Your Driving Costs, annual cost of ownership, every edition
+  - Average new-vehicle transaction price (Kelley Blue Book / Cox Automotive), annual
+  - Average new car loan rate and term (Fed G.19)
+  - CPI motor vehicle insurance
+  start_with:
+  - newsroom.aaa.com Your Driving Costs releases
+  - federalreserve.gov G.19
+  deliverable: Annual table; a proposed new indicator definition for the Time or Housing subject.
+- id: R-15
+  title: Food at home for a family of four
+  question: What did the USDA moderate-cost food plan cost for a family of four with young children each year?
+  indicators: []
+  assumptions:
+  - A-009
+  targets:
+  - USDA Official Food Plans monthly cost reports (Thrifty, Low, Moderate, Liberal), annual average, family of four with children 2-5 and 6-8 (or the nearest published family type)
+  start_with:
+  - fns.usda.gov/cnpp/usda-food-plans-cost-food-reports
+  deliverable: Annual table and the report file for each year.
+- id: R-16
+  title: Fertility gap
+  question: How did the gap between the number of children people want and the number they have change?
+  indicators:
+  - F3
+  assumptions: []
+  targets:
+  - Gallup ideal family size question, every year asked
+  - NSFG intended vs completed fertility
+  - Total fertility rate (CDC NVSS), annual
+  - Survey reasons for having fewer children than wanted (cost of childcare, housing)
+  start_with:
+  - news.gallup.com
+  - cdc.gov/nchs/nsfg
+  deliverable: Annual or survey-year table with question wording quoted.
+- id: R-17
+  title: Microdata plan for the reference household
+  question: Which IPUMS ACS and CPS variables let the project compute each household's own burden ratio for the A-001 reference household, and how large are the samples?
+  indicators:
+  - L2
+  - H5
+  - T1
+  assumptions:
+  - A-001
+  - A-008
+  - A-017
+  targets:
+  - IPUMS USA (ACS) and IPUMS CPS variable list for household income, rent, owner costs, travel time, work-from-home, children's ages
+  - Sample sizes for the A-001 profile per year
+  - Method to attach county childcare prices (R-02) and KFF premiums (R-01) to each household
+  start_with:
+  - usa.ipums.org and cps.ipums.org variable search
+  deliverable: An extract specification (variables, samples, filters) the author can submit to IPUMS, plus expected sample sizes.
+- id: R-18
+  title: Accessible net worth of young families (SCF microdata)
+  question: For each SCF survey from 1989 to 2025, what was the median net worth of families by age of head, both in total and excluding retirement accounts and home equity, and how much education debt did they carry?
+  indicators:
+  - S5
+  assumptions:
+  - A-024
+  targets:
+  - 'Per survey year and age band of the family head (under 35, 30-39, 35-44): weighted median NETWORTH; weighted median accessible net worth = NETWORTH - RETQLIQ - HOMEEQ; share of families with accessible net worth <= 0; share holding education debt (EDN_INST > 0) and median EDN_INST among holders'
+  - 'Validation: computed median NETWORTH for heads under 35 must match SCF 2025 historical Table 4 (thousands of 2025 dollars; e.g. 1992 = 21.07, 2007 = 18.34, 2025 = 32.82) within 3%; report every year''s comparison'
+  - 'Real dollars: convert every year to 2025 dollars using the same deflator the Fed uses for the historical tables (CPI-U-RS / R-CPI-U-RS, per the SCF documentation); record the factors'
+  start_with:
+  - federalreserve.gov/econres/scfindex.htm (Summary Extract Public Data, SAS/Stata/CSV, per survey year) and the summary-extract macro documentation (bulletin.macro.txt) that defines NETWORTH, RETQLIQ, HOMEEQ, EDN_INST
+  - SCF documentation on the five implicates and weights (WGT); follow the Fed's method for medians across implicates
+  deliverable: A rerunnable script at tools/research/r18_scf_accessible.py (pandas; reads downloads from data/raw/research/R-18/, writes research/findings/R-18_table.csv), plus the findings JSON and summary. Every figure's file field points to the downloaded extract with its sha256. The script must run end to end with `/opt/homebrew/anaconda3/bin/python tools/research/r18_scf_accessible.py`.
+- id: R-19
+  title: Household spending shares by age (BLS Consumer Expenditure Survey)
+  question: For each year from 1984 to the latest, what share of income before taxes did households with a reference person aged 25-34 and 35-44 spend on housing (shelter and utilities separately), health care (and health insurance), transportation (and vehicle purchases, gasoline, insurance), education, food at home, and child care where published?
+  indicators:
+  - B1
+  assumptions:
+  - A-029
+  targets:
+  - 'CE annual tables cross-tabulated by age of reference person (calendar-year, all consumer units): income before taxes; average annual expenditures; housing; shelter; utilities; health care; health insurance; transportation; vehicle purchases; gasoline and motor oil; vehicle insurance; education; food at home; personal insurance and pensions. 1984 to latest'
+  - Any CE line for child care / day care by age (e.g. 'babysitting and child care', 'day care centers, nursery, and preschools') in the detailed tables
+  start_with:
+  - 'bls.gov/cex/tables.htm: ''Age of reference person'' calendar-year tables (current and historical xlsx). BLS often returns HTTP 403 to curl; use a browser user agent or the Chrome tool if available, and record how each file was obtained'
+  deliverable: A rerunnable script tools/research/r19_ce_by_age.py that reads the downloaded workbooks from data/raw/research/R-19/ and writes research/findings/R-19_table.csv (year, age_band, item, dollars, share_of_income). Findings JSON lists each measure per year with the workbook name and sheet.
+- id: R-20
+  title: Housing cost and crowding for households headed by 30-39-year-olds
+  question: What share of income did households headed by 30-39-year-olds (renters and owners together) spend on housing, how crowded were they, and how many young adults lived with their parents, from 1990 to the latest year?
+  indicators:
+  - H6
+  - R1
+  - R2
+  - R3
+  assumptions:
+  - A-030
+  targets:
+  - 'Median housing cost as a share of household income, all tenures, householder 30-39 (also 25-34 and 35-44 if easier): owner costs (SMOCP) and gross rent (GRNTP) over household income, from ACS 1-year PUMS for 2005-latest (download national PUMS CSV files directly from www2.census.gov/programs-surveys/acs/data/pums/ which needs no key; sample every year if feasible, else 2005, 2008, 2010, 2013, 2016, 2019, 2021, 2023, 2024) and, for 1990 and 2000, a published table or IPUMS-free source if one exists (say if not found)'
+  - Share of those households cost-burdened (housing over 30% of income) and severely burdened (over 50%)
+  - Persons per room (NP over RMSP) and persons per bedroom, median and share over 1 person per room, same households
+  - Share of adults 25-34 living in their parents' home, Census CPS historical living arrangements table AD-1 (or its successor), every year published
+  - Median unit size (square feet) by age of householder or for recent movers, American Housing Survey national tables, every survey year (1985 onward if available)
+  start_with:
+  - 'Census ACS PUMS documentation for household variables: HINCP, SMOCP, GRNTP, TEN, NP, RMSP, BDSP, WGTP, AGEP of the householder (person record with RELSHIPP/RELP = reference person)'
+  - census.gov/data/tables/time-series/demo/families/adults.html
+  - census.gov/programs-surveys/ahs
+  deliverable: A rerunnable script tools/research/r20_housing_age.py (pandas; reads raw downloads from data/raw/research/R-20/, may download PUMS files itself with /usr/bin/curl) writing research/findings/R-20_table.csv (year, measure, age_band, value, n_households). Weighted with WGTP. Validate one value against a published Census or JCHS table and report it.
+- id: R-21
+  title: Credit conditions and credit access for young adults
+  question: What interest rate did credit-card borrowers pay, how often were credit applications from younger adults rejected or discouraged, and what did the 2009 CARD Act change for young borrowers?
+  indicators:
+  - C1
+  - C2
+  assumptions:
+  - A-031
+  targets:
+  - Fed G.19 interest rate on credit card plans, all accounts and accounts assessed interest, annual average, 1994 or earliest to latest (FRED TERMCBCCALLNS, TERMCBCCINTNS)
+  - 'NY Fed SCE Credit Access Survey: rejection rate and discouraged-borrower rate by age group (under 40 or the bands published), every wave from 2013'
+  - 'Fed SHED: share of adults who applied for credit and were denied or approved for less, by age, 2013 onward (computed from public microdata with a saved script if not published)'
+  - Primary-source summary of CARD Act 2009 provisions affecting borrowers under 21, and any published study (CFPB, Fed) of its effect on young adults' card holding
+  start_with:
+  - fred.stlouisfed.org (fredgraph.csv endpoint needs no key)
+  - newyorkfed.org/microeconomics/sce/credit-access
+  deliverable: A rerunnable script tools/research/r21_credit.py writing research/findings/R-21_table.csv (year, measure, age_band, value). Note in the summary which series show conditions (prices, approvals) and which show household responses.
+- id: R-22
+  title: Housing cost paid and homeownership by age before 2005
+  question: What share of income did householders aged 30-39 (or the nearest published age band) pay for housing, and what share owned their home, for every available year from 1985 to 2005, so the series reach the late-boomer (1990-1999) and Gen X (2000-2009) decades?
+  indicators:
+  - H6
+  - R2
+  assumptions:
+  - A-030
+  targets:
+  - 'Census Housing Vacancies and Homeownership (CPS/HVS) historical Table 19 (homeownership rate by age of householder): under 35, 35-44 and finer bands if published, annual 1982 to latest (download the xlsx)'
+  - 'American Housing Survey national public-use files 1985-2013 (and 2015+ for overlap): median monthly housing cost (ZSMHC or equivalent) times 12 over household income (ZINC2/ZINC or equivalent), and owner share, for householders aged 30-39, weighted; report the variable names used per year'
+  - 'Census 2000 decennial 5% PUMS (www2.census.gov, no key): same measures for householders 30-39, as a bridge to the ACS series that starts in 2005'
+  - 'Overlap check: AHS 2005-2013 and ACS 2005-2013 values for the same measure, to show whether the two can be spliced'
+  start_with:
+  - census.gov/housing/hvs/data/histtabs.html
+  - census.gov/programs-surveys/ahs/data (public use files by year)
+  - www2.census.gov/census_2000/datasets/PUMS/FivePercent/
+  deliverable: A rerunnable script tools/research/r22_housing_history.py (pandas; caches compact extracts under data/raw/research/R-22/ and skips downloads that exist) writing research/findings/R-22_table.csv (year, measure, age_band, value, source, n). State for each source whether its housing-cost definition matches ACS SMOCP/GRNTP.
+- id: R-23
+  title: Earners and work hours in families with young children
+  question: How did the number of earners and total paid work hours in families with young children change from the 1970s or 1980s to today, so childcare need and the two-earner share of household income growth can be measured?
+  indicators:
+  - F2
+  - W2
+  - B1
+  assumptions:
+  - A-002
+  - A-029
+  targets:
+  - 'Share of married-couple families with own children under 18 (and under 6 if published) where both spouses are employed: BLS ''Employment Characteristics of Families'' annual release tables, every year published (1994 onward), plus any earlier CPS-based series'
+  - 'Labor force participation (or employment-population) rate of mothers with youngest child under 6 (and under 3), annual, from the earliest year published (BLS ''Women in the labor force: a databook'', table on mothers by age of youngest child, 1975 onward)'
+  - Annual hours worked by married couples (husband plus wife) with children, or by householders 25-44, from a published source (e.g. BLS, Census, Fed research using CPS ASEC); if none is published, compute from CPS ASEC via a public extract only if it needs no account
+  - Median income of married-couple families with children, one earner vs two earners, if published (Census historical income tables F-series)
+  start_with:
+  - bls.gov/news.release/famee.toc.htm and its archived releases
+  - bls.gov/opub/reports/womens-databook/
+  - census.gov/data/tables/time-series/demo/income-poverty/historical-income-families.html
+  deliverable: A rerunnable script tools/research/r23_earners.py that reads downloads from data/raw/research/R-23/ and writes research/findings/R-23_table.csv (year, measure, group, value, unit, source).
+- id: R-25
+  title: Spending of young families (BLS CE by composition of consumer unit)
+  question: For each year from 1984 to the latest, what share of income before taxes did married couples whose oldest child is under 6 spend on housing (shelter, utilities), health care (health insurance), transportation, education, and food at home, and what was their income before taxes?
+  indicators:
+  - B3
+  assumptions:
+  - A-038
+  targets:
+  - 'CE annual calendar-year tables by composition of consumer unit: column ''Husband and wife with children, oldest child under 6'' (or the current label, e.g. ''Married couple with children, oldest child under 6''): income before taxes; average annual expenditures; housing; shelter; utilities; health care; health insurance; transportation; education; food at home; personal insurance and pensions. 1984 to latest'
+  - Number of persons, earners and children per consumer unit in that column, each year
+  start_with:
+  - 'bls.gov/cex/tables.htm: ''Composition of consumer unit'' calendar-year tables (current and historical; xlsx for recent years, older years as text or xls). BLS returns 403 to curl; the R-19 agent fetched files inside a Claude-in-Chrome tab and passed bytes to a local receiver it started and stopped'
+  deliverable: A rerunnable script tools/research/r25_ce_composition.py that reads the downloads in data/raw/research/R-25/ and writes research/findings/R-25_table.csv (year, item, dollars, share_of_income, source_file, sheet). Validate one printed share-of-expenditures cell against your computed value for 2023.
+- id: R-26
+  title: Dollar values for non-spending measures
+  question: What official parameters and data are needed to express commute time, credit-card interest, working-age deaths and forgone home equity in dollars per household per year, for each generation's 30s?
+  indicators:
+  - T1
+  - C1
+  - M2
+  - R2
+  assumptions:
+  - A-043
+  targets:
+  - 'U.S. DOT ''Revised Departmental Guidance on Valuation of Travel Time in Economic Analysis'' (latest revision): recommended value of commuting/personal travel time as a percent of median hourly household income and the dollar value, with the year'
+  - 'U.S. DOT ''Guidance on Treatment of the Economic Value of a Statistical Life'' (latest annual update): VSL in dollars and its base year; EPA''s current VSL for comparison'
+  - NY Fed Household Debt and Credit (or CCP) credit card balance per borrower or per capita for ages 30-39, by year from 2000 (already downloaded at data/raw/research/R-09/HHD_C_Report_2026Q3.xlsx; check its sheets first)
+  - 'SCF summary extract (already downloaded for R-18 at data/raw/research/R-18/, read the R-18 script tools/research/r18_scf_accessible.py first): for families headed by someone 30-39, share owning a home (HOUSES>0) and median home equity HOMEEQ among owners, 2025 dollars, every survey 1989-2025'
+  start_with:
+  - transportation.gov/office-policy/transportation-policy/revised-departmental-guidance-valuation-travel-time-economic
+  - transportation.gov/office-policy/transportation-policy/revised-departmental-guidance-on-valuation-of-a-statistical-life-in-economic-analysis
+  deliverable: A rerunnable script tools/research/r26_dollar_values.py writing research/findings/R-26_table.csv (year, measure, age_band, value, unit, source) for the time series; the official parameters (value of time, VSL) as figures in R-26.json with document title, page and year.
+- id: R-27
+  title: Unpaid household work of young parents
+  question: How many hours per week did parents aged roughly 25-44 with a child under 6 (or under 18 if needed) spend on unpaid household work and childcare, per household, from the 1980s or 1990s to the latest year, and what is it worth at replacement cost?
+  indicators:
+  - T3
+  - L3
+  assumptions:
+  - A-044
+  targets:
+  - 'American Time Use Survey (BLS ATUS, 2003 onward): average hours per day on household activities and on caring for household children, for married/partnered parents with youngest child under 6, by sex (ATUS published tables, e.g. ''Time spent in primary activities by ... age of youngest household child''); annual'
+  - 'Earlier years (1985, 1992-94, 1998 or similar): American Heritage Time Use Study (AHTUS) or published summaries of it (e.g. Aguiar & Hurst 2007; Bianchi et al.), same groups as close as possible, with exact definitions'
+  - 'BEA Household Production Satellite Account: value of unpaid household production, total and per household, and the replacement wage used, every year published'
+  - 'Replacement wages: BLS OES/OEWS median hourly wage for childcare workers and for maids and housekeeping cleaners, annual'
+  start_with:
+  - bls.gov/tus/tables.htm (ATUS tables; bls.gov returns 403 to curl, earlier agents used a Claude-in-Chrome tab or Wayback Machine raw captures)
+  - bea.gov household production satellite account
+  - ahtusdata.org / IPUMS time use summaries
+  deliverable: A rerunnable script tools/research/r27_home_production.py writing research/findings/R-27_table.csv (year, measure, group, value, unit, source). Record exact group definitions per source; note any break between AHTUS and ATUS.
