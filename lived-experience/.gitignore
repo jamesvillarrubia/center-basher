@@ -1,0 +1,6 @@
+data/raw/research/
+__pycache__/
+.pytest_cache/
+
+# Unpublished social drafts and images stay local until posted
+report/social/

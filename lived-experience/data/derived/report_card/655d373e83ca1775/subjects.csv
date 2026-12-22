@@ -1,0 +1,217 @@
+subject,window,reference,cohort,grade,rows,rows_num,n_worse,n_better,n_rows,n_total
+Credit and savings,full,1960,1965,incomplete,"C1 –, S5 C",C1 no data<br>S5 no change,0,0,1,2
+Credit and savings,full,1960,1970,incomplete,"C1 –, S5 D",C1 no data<br>S5 9% worse,1,0,1,2
+Credit and savings,full,1960,1975,incomplete,"C1 –, S5 F",C1 no data<br>S5 26% worse,1,0,1,2
+Credit and savings,full,1960,1980,incomplete,"C1 –, S5 F",C1 no data<br>S5 39% worse,1,0,1,2
+Credit and savings,full,1960,1985,incomplete,"C1 –, S5 D",C1 no data<br>S5 19% worse,1,0,1,2
+Credit and savings,full,1960,1990,incomplete,"C1 –, S5 –",C1 no data<br>S5 no data,0,0,0,2
+Credit and savings,full,1960,1995,incomplete,"C1 –, S5 –",C1 no data<br>S5 no data,0,0,0,2
+Credit and savings,full,1970,1975,D,"C1 C, S5 D",C1 about the same (1% better)<br>S5 19% worse,1,0,2,2
+Credit and savings,full,1970,1980,D,"C1 C, S5 F",C1 about the same (1% worse)<br>S5 33% worse,1,0,2,2
+Credit and savings,full,1970,1985,D,"C1 D, S5 D",C1 21% worse<br>S5 12% worse,2,0,2,2
+Credit and savings,full,1970,1990,incomplete,"C1 –, S5 –",C1 no data<br>S5 no data,0,0,0,2
+Credit and savings,full,1970,1995,incomplete,"C1 –, S5 –",C1 no data<br>S5 no data,0,0,0,2
+Credit and savings,matched,1960,1965,incomplete,"C1 –, S5 C",C1 no data<br>S5 about the same (4% better),0,0,1,2
+Credit and savings,matched,1960,1970,incomplete,"C1 –, S5 C",C1 no data<br>S5 about the same (1% better),0,0,1,2
+Credit and savings,matched,1960,1975,incomplete,"C1 –, S5 D",C1 no data<br>S5 14% worse,1,0,1,2
+Credit and savings,matched,1960,1980,incomplete,"C1 –, S5 F",C1 no data<br>S5 36% worse,1,0,1,2
+Credit and savings,matched,1960,1985,incomplete,"C1 –, S5 F",C1 no data<br>S5 40% worse,1,0,1,2
+Credit and savings,matched,1960,1990,incomplete,"C1 –, S5 C",C1 no data<br>S5 about the same (4% better),0,0,1,2
+Credit and savings,matched,1960,1995,incomplete,"C1 –, S5 –",C1 no data<br>S5 no data,0,0,0,2
+Credit and savings,matched,1970,1975,D,"C1 C, S5 D",C1 about the same (5% worse)<br>S5 15% worse,1,0,2,2
+Credit and savings,matched,1970,1980,D,"C1 C, S5 F",C1 about the same (3% better)<br>S5 36% worse,1,0,2,2
+Credit and savings,matched,1970,1985,F,"C1 D, S5 F",C1 9% worse<br>S5 40% worse,2,0,2,2
+Credit and savings,matched,1970,1990,D,"C1 F, S5 C",C1 40% worse<br>S5 about the same (3% better),1,0,2,2
+Credit and savings,matched,1970,1995,incomplete,"C1 –, S5 –",C1 no data<br>S5 no data,0,0,0,2
+Education,full,1960,1965,D,E1 D,E1 14% worse,1,0,1,1
+Education,full,1960,1970,F,E1 F,E1 32% worse,1,0,1,1
+Education,full,1960,1975,F,E1 F,E1 60% worse,1,0,1,1
+Education,full,1960,1980,F,E1 F,E1 77% worse,1,0,1,1
+Education,full,1960,1985,F,E1 F,E1 72% worse,1,0,1,1
+Education,full,1960,1990,incomplete,E1 –,E1 no data,0,0,0,1
+Education,full,1960,1995,incomplete,E1 –,E1 no data,0,0,0,1
+Education,full,1970,1975,D,E1 D,E1 21% worse,1,0,1,1
+Education,full,1970,1980,F,E1 F,E1 34% worse,1,0,1,1
+Education,full,1970,1985,F,E1 F,E1 29% worse,1,0,1,1
+Education,full,1970,1990,incomplete,E1 –,E1 no data,0,0,0,1
+Education,full,1970,1995,incomplete,E1 –,E1 no data,0,0,0,1
+Education,matched,1960,1965,D,E1 D,E1 19% worse,1,0,1,1
+Education,matched,1960,1970,F,E1 F,E1 30% worse,1,0,1,1
+Education,matched,1960,1975,F,E1 F,E1 61% worse,1,0,1,1
+Education,matched,1960,1980,F,E1 F,E1 90% worse,1,0,1,1
+Education,matched,1960,1985,F,E1 F,E1 99% worse,1,0,1,1
+Education,matched,1960,1990,F,E1 F,E1 77% worse,1,0,1,1
+Education,matched,1960,1995,incomplete,E1 –,E1 no data,0,0,0,1
+Education,matched,1970,1975,D,E1 D,E1 24% worse,1,0,1,1
+Education,matched,1970,1980,F,E1 F,E1 46% worse,1,0,1,1
+Education,matched,1970,1985,F,E1 F,E1 54% worse,1,0,1,1
+Education,matched,1970,1990,F,E1 F,E1 37% worse,1,0,1,1
+Education,matched,1970,1995,incomplete,E1 –,E1 no data,0,0,0,1
+Family formation,full,1960,1965,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1960,1970,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1960,1975,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1960,1980,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1960,1985,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1960,1990,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1960,1995,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1970,1975,D,F2 D,F2 12% worse,1,0,1,1
+Family formation,full,1970,1980,D,F2 D,F2 15% worse,1,0,1,1
+Family formation,full,1970,1985,D,F2 D,F2 8% worse,1,0,1,1
+Family formation,full,1970,1990,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,full,1970,1995,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1965,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1970,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1975,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1980,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1985,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1990,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1960,1995,incomplete,F2 –,F2 no data,0,0,0,1
+Family formation,matched,1970,1975,D,F2 D,F2 12% worse,1,0,1,1
+Family formation,matched,1970,1980,F,F2 F,F2 26% worse,1,0,1,1
+Family formation,matched,1970,1985,D,F2 D,F2 18% worse,1,0,1,1
+Family formation,matched,1970,1990,D,F2 D,F2 10% worse,1,0,1,1
+Family formation,matched,1970,1995,incomplete,F2 –,F2 no data,0,0,0,1
+Health,full,1960,1965,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1960,1970,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1960,1975,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1960,1980,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1960,1985,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1960,1990,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1960,1995,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1970,1975,D,"M1 F, M2 C",M1 28% worse<br>M2 about the same (4% better),1,0,2,2
+Health,full,1970,1980,D,"M1 F, M2 C",M1 51% worse<br>M2 about the same (3% better),1,0,2,2
+Health,full,1970,1985,D,"M1 F, M2 C",M1 51% worse<br>M2 about the same (1% worse),1,0,2,2
+Health,full,1970,1990,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,full,1970,1995,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1965,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1970,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1975,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1980,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1985,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1990,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1960,1995,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Health,matched,1970,1975,D,"M1 F, M2 C",M1 30% worse<br>M2 about the same (3% better),1,0,2,2
+Health,matched,1970,1980,D,"M1 F, M2 B",M1 64% worse<br>M2 7% better,1,1,2,2
+Health,matched,1970,1985,D,"M1 F, M2 C",M1 83% worse<br>M2 about the same (2% better),1,0,2,2
+Health,matched,1970,1990,D,"M1 F, M2 C",M1 64% worse<br>M2 about the same (4% worse),1,0,2,2
+Health,matched,1970,1995,incomplete,"M1 –, M2 –",M1 no data<br>M2 no data,0,0,0,2
+Housing,full,1960,1965,C,"H1 B, H2 C, H3 C",H1 6% better<br>H2 about the same (4% worse)<br>H3 about the same (1% better),0,1,3,3
+Housing,full,1960,1970,C,"H1 C, H2 D, H3 C",H1 about the same (4% better)<br>H2 15% worse<br>H3 no change,1,0,3,3
+Housing,full,1960,1975,C,"H1 B, H2 D, H3 C",H1 12% better<br>H2 21% worse<br>H3 about the same (2% worse),1,1,3,3
+Housing,full,1960,1980,C,"H1 A, H2 D, H3 D",H1 19% better<br>H2 25% worse<br>H3 6% worse,2,1,3,3
+Housing,full,1960,1985,D,"H1 B, H2 F, H3 D",H1 11% better<br>H2 30% worse<br>H3 8% worse,2,1,3,3
+Housing,full,1960,1990,incomplete,"H1 –, H2 –, H3 –",H1 no data<br>H2 no data<br>H3 no data,0,0,0,3
+Housing,full,1960,1995,incomplete,"H1 –, H2 –, H3 –",H1 no data<br>H2 no data<br>H3 no data,0,0,0,3
+Housing,full,1970,1975,C,"H1 B, H2 C, H3 C",H1 8% better<br>H2 about the same (5% worse)<br>H3 about the same (2% worse),0,1,3,3
+Housing,full,1970,1980,C,"H1 A, H2 D, H3 D",H1 15% better<br>H2 8% worse<br>H3 5% worse,2,1,3,3
+Housing,full,1970,1985,C,"H1 B, H2 D, H3 D",H1 6% better<br>H2 13% worse<br>H3 7% worse,2,1,3,3
+Housing,full,1970,1990,incomplete,"H1 –, H2 –, H3 –",H1 no data<br>H2 no data<br>H3 no data,0,0,0,3
+Housing,full,1970,1995,incomplete,"H1 –, H2 –, H3 –",H1 no data<br>H2 no data<br>H3 no data,0,0,0,3
+Housing,matched,1960,1965,C,"H1 B, H2 C, H3 C",H1 13% better<br>H2 about the same (2% better)<br>H3 about the same (1% better),0,1,3,3
+Housing,matched,1960,1970,C,"H1 B, H2 D, H3 C",H1 12% better<br>H2 9% worse<br>H3 about the same (2% better),1,1,3,3
+Housing,matched,1960,1975,C,"H1 B, H2 D, H3 C",H1 9% better<br>H2 19% worse<br>H3 about the same (1% worse),1,1,3,3
+Housing,matched,1960,1980,C,"H1 A, H2 D, H3 C",H1 25% better<br>H2 20% worse<br>H3 about the same (2% worse),1,1,3,3
+Housing,matched,1960,1985,C,"H1 A, H2 F, H3 D",H1 23% better<br>H2 27% worse<br>H3 8% worse,2,1,3,3
+Housing,matched,1960,1990,D,"H1 B, H2 F, H3 D",H1 9% better<br>H2 31% worse<br>H3 6% worse,2,1,3,3
+Housing,matched,1960,1995,incomplete,"H1 –, H2 –, H3 –",H1 no data<br>H2 no data<br>H3 no data,0,0,0,3
+Housing,matched,1970,1975,C,"H1 C, H2 D, H3 C",H1 about the same (2% worse)<br>H2 10% worse<br>H3 about the same (3% worse),1,0,3,3
+Housing,matched,1970,1980,C,"H1 A, H2 D, H3 C",H1 16% better<br>H2 10% worse<br>H3 about the same (4% worse),1,1,3,3
+Housing,matched,1970,1985,C,"H1 B, H2 D, H3 D",H1 13% better<br>H2 17% worse<br>H3 10% worse,2,1,3,3
+Housing,matched,1970,1990,D,"H1 C, H2 D, H3 D",H1 about the same (2% worse)<br>H2 21% worse<br>H3 8% worse,2,0,3,3
+Housing,matched,1970,1995,incomplete,"H1 –, H2 –, H3 –",H1 no data<br>H2 no data<br>H3 no data,0,0,0,3
+Leisure and goods,full,1960,1965,A,L1 A,L1 34% better,0,1,1,1
+Leisure and goods,full,1960,1970,A,L1 A,L1 68% better,0,1,1,1
+Leisure and goods,full,1960,1975,A,L1 A,L1 88% better,0,1,1,1
+Leisure and goods,full,1960,1980,A,L1 A,L1 96% better,0,1,1,1
+Leisure and goods,full,1960,1985,A,L1 A,L1 99% better,0,1,1,1
+Leisure and goods,full,1960,1990,incomplete,L1 –,L1 no data,0,0,0,1
+Leisure and goods,full,1960,1995,incomplete,L1 –,L1 no data,0,0,0,1
+Leisure and goods,full,1970,1975,A,L1 A,L1 63% better,0,1,1,1
+Leisure and goods,full,1970,1980,A,L1 A,L1 89% better,0,1,1,1
+Leisure and goods,full,1970,1985,A,L1 A,L1 96% better,0,1,1,1
+Leisure and goods,full,1970,1990,incomplete,L1 –,L1 no data,0,0,0,1
+Leisure and goods,full,1970,1995,incomplete,L1 –,L1 no data,0,0,0,1
+Leisure and goods,matched,1960,1965,A,L1 A,L1 26% better,0,1,1,1
+Leisure and goods,matched,1960,1970,A,L1 A,L1 60% better,0,1,1,1
+Leisure and goods,matched,1960,1975,A,L1 A,L1 84% better,0,1,1,1
+Leisure and goods,matched,1960,1980,A,L1 A,L1 95% better,0,1,1,1
+Leisure and goods,matched,1960,1985,A,L1 A,L1 98% better,0,1,1,1
+Leisure and goods,matched,1960,1990,A,L1 A,L1 99% better,0,1,1,1
+Leisure and goods,matched,1960,1995,incomplete,L1 –,L1 no data,0,0,0,1
+Leisure and goods,matched,1970,1975,A,L1 A,L1 60% better,0,1,1,1
+Leisure and goods,matched,1970,1980,A,L1 A,L1 89% better,0,1,1,1
+Leisure and goods,matched,1970,1985,A,L1 A,L1 96% better,0,1,1,1
+Leisure and goods,matched,1970,1990,A,L1 A,L1 98% better,0,1,1,1
+Leisure and goods,matched,1970,1995,incomplete,L1 –,L1 no data,0,0,0,1
+Mobility,full,1960,1965,C,P1 C,P1 no change,0,0,1,1
+Mobility,full,1960,1970,C,P1 C,P1 about the same (2% better),0,0,1,1
+Mobility,full,1960,1975,C,P1 C,P1 about the same (5% worse),0,0,1,1
+Mobility,full,1960,1980,D,P1 D,P1 12% worse,1,0,1,1
+Mobility,full,1960,1985,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,full,1960,1990,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,full,1960,1995,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,full,1970,1975,D,P1 D,P1 7% worse,1,0,1,1
+Mobility,full,1970,1980,D,P1 D,P1 13% worse,1,0,1,1
+Mobility,full,1970,1985,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,full,1970,1990,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,full,1970,1995,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,matched,1960,1965,C,P1 C,P1 no change,0,0,1,1
+Mobility,matched,1960,1970,C,P1 C,P1 about the same (2% better),0,0,1,1
+Mobility,matched,1960,1975,C,P1 C,P1 about the same (5% worse),0,0,1,1
+Mobility,matched,1960,1980,D,P1 D,P1 12% worse,1,0,1,1
+Mobility,matched,1960,1985,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,matched,1960,1990,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,matched,1960,1995,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,matched,1970,1975,D,P1 D,P1 7% worse,1,0,1,1
+Mobility,matched,1970,1980,D,P1 D,P1 13% worse,1,0,1,1
+Mobility,matched,1970,1985,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,matched,1970,1990,incomplete,P1 –,P1 no data,0,0,0,1
+Mobility,matched,1970,1995,incomplete,P1 –,P1 no data,0,0,0,1
+Required basket,full,1960,1965,incomplete,"B1 C, B3 –",B1 about the same (2% better)<br>B3 no data,0,0,1,2
+Required basket,full,1960,1970,incomplete,"B1 C, B3 –",B1 no change<br>B3 no data,0,0,1,2
+Required basket,full,1960,1975,incomplete,"B1 D, B3 –",B1 8% worse<br>B3 no data,1,0,1,2
+Required basket,full,1960,1980,incomplete,"B1 D, B3 –",B1 8% worse<br>B3 no data,1,0,1,2
+Required basket,full,1960,1985,incomplete,"B1 C, B3 –",B1 about the same (1% worse)<br>B3 no data,0,0,1,2
+Required basket,full,1960,1990,incomplete,"B1 –, B3 –",B1 no data<br>B3 no data,0,0,0,2
+Required basket,full,1960,1995,incomplete,"B1 –, B3 –",B1 no data<br>B3 no data,0,0,0,2
+Required basket,full,1970,1975,D,"B1 D, B3 D",B1 8% worse<br>B3 10% worse,2,0,2,2
+Required basket,full,1970,1980,D,"B1 D, B3 D",B1 7% worse<br>B3 12% worse,2,0,2,2
+Required basket,full,1970,1985,D,"B1 C, B3 D",B1 about the same (1% worse)<br>B3 5% worse,1,0,2,2
+Required basket,full,1970,1990,incomplete,"B1 –, B3 –",B1 no data<br>B3 no data,0,0,0,2
+Required basket,full,1970,1995,incomplete,"B1 –, B3 –",B1 no data<br>B3 no data,0,0,0,2
+Required basket,matched,1960,1965,incomplete,"B1 C, B3 –",B1 about the same (3% better)<br>B3 no data,0,0,1,2
+Required basket,matched,1960,1970,incomplete,"B1 C, B3 –",B1 about the same (4% better)<br>B3 no data,0,0,1,2
+Required basket,matched,1960,1975,incomplete,"B1 C, B3 –",B1 about the same (2% worse)<br>B3 no data,0,0,1,2
+Required basket,matched,1960,1980,incomplete,"B1 D, B3 –",B1 11% worse<br>B3 no data,1,0,1,2
+Required basket,matched,1960,1985,incomplete,"B1 C, B3 –",B1 about the same (1% worse)<br>B3 no data,0,0,1,2
+Required basket,matched,1960,1990,incomplete,"B1 C, B3 –",B1 about the same (2% better)<br>B3 no data,0,0,1,2
+Required basket,matched,1960,1995,incomplete,"B1 –, B3 –",B1 no data<br>B3 no data,0,0,0,2
+Required basket,matched,1970,1975,D,"B1 D, B3 D",B1 7% worse<br>B3 9% worse,2,0,2,2
+Required basket,matched,1970,1980,D,"B1 D, B3 D",B1 16% worse<br>B3 21% worse,2,0,2,2
+Required basket,matched,1970,1985,D,"B1 D, B3 D",B1 5% worse<br>B3 12% worse,2,0,2,2
+Required basket,matched,1970,1990,D,"B1 C, B3 D",B1 about the same (2% worse)<br>B3 7% worse,1,0,2,2
+Required basket,matched,1970,1995,incomplete,"B1 –, B3 –",B1 no data<br>B3 no data,0,0,0,2
+Time,full,1960,1965,C,T1 C,T1 about the same (5% worse),0,0,1,1
+Time,full,1960,1970,D,T1 D,T1 6% worse,1,0,1,1
+Time,full,1960,1975,D,T1 D,T1 7% worse,1,0,1,1
+Time,full,1960,1980,D,T1 D,T1 10% worse,1,0,1,1
+Time,full,1960,1985,D,T1 D,T1 12% worse,1,0,1,1
+Time,full,1960,1990,incomplete,T1 –,T1 no data,0,0,0,1
+Time,full,1960,1995,incomplete,T1 –,T1 no data,0,0,0,1
+Time,full,1970,1975,C,T1 C,T1 about the same (1% worse),0,0,1,1
+Time,full,1970,1980,C,T1 C,T1 about the same (4% worse),0,0,1,1
+Time,full,1970,1985,D,T1 D,T1 6% worse,1,0,1,1
+Time,full,1970,1990,incomplete,T1 –,T1 no data,0,0,0,1
+Time,full,1970,1995,incomplete,T1 –,T1 no data,0,0,0,1
+Time,matched,1960,1965,D,T1 D,T1 7% worse,1,0,1,1
+Time,matched,1960,1970,D,T1 D,T1 10% worse,1,0,1,1
+Time,matched,1960,1975,D,T1 D,T1 9% worse,1,0,1,1
+Time,matched,1960,1980,D,T1 D,T1 11% worse,1,0,1,1
+Time,matched,1960,1985,D,T1 D,T1 17% worse,1,0,1,1
+Time,matched,1960,1990,D,T1 D,T1 15% worse,1,0,1,1
+Time,matched,1960,1995,incomplete,T1 –,T1 no data,0,0,0,1
+Time,matched,1970,1975,C,T1 C,T1 about the same (1% better),0,0,1,1
+Time,matched,1970,1980,C,T1 C,T1 about the same (1% worse),0,0,1,1
+Time,matched,1970,1985,D,T1 D,T1 6% worse,1,0,1,1
+Time,matched,1970,1990,C,T1 C,T1 about the same (5% worse),0,0,1,1
+Time,matched,1970,1995,incomplete,T1 –,T1 no data,0,0,0,1

@@ -1,0 +1,10 @@
+year,msp_new_home_avg_of_quarters,median_hh_income,price_to_income,years_at_5pct_saving,years_at_10pct_saving,years_at_15pct_saving,source_url
+1985,84275,23620,3.57,14.3,7.1,4.8,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+1990,122300,29940,4.08,16.3,8.2,5.4,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+1995,133475,34080,3.92,15.7,7.8,5.2,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+2000,167550,41990,3.99,16.0,8.0,5.3,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+2005,236550,46330,5.11,20.4,10.2,6.8,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+2010,222700,49280,4.52,18.1,9.0,6.0,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+2015,294150,56520,5.2,20.8,10.4,6.9,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+2020,328150,68010,4.83,19.3,9.7,6.4,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N
+2024,418975,83160,5.04,20.2,10.1,6.7,https://fred.stlouisfed.org/series/MSPUS; https://fred.stlouisfed.org/series/MEHOINUSA646N

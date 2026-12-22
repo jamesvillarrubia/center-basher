@@ -1,0 +1,1675 @@
+year,age_band,item,dollars,share_of_income,share_of_expenditures,bls_printed_share_of_exp,source_label,source_file,sheet
+1984,25-34,education,217.0,0.00895,0.00973,,Education....................................,age_1984.txt,
+1984,25-34,food_at_home,1830.0,0.07545,0.08208,,Food at home..............................,age_1984.txt,
+1984,25-34,gasoline_and_motor_oil,1031.0,0.0425,0.04625,,Gasoline and motor oil....................,age_1984.txt,
+1984,25-34,health_care,746.0,0.03076,0.03346,,Health care..................................,age_1984.txt,
+1984,25-34,health_insurance,248.0,0.01022,0.01112,,Health insurance..........................,age_1984.txt,
+1984,25-34,household_operations,412.0,0.01699,0.01848,,Household operations......................,age_1984.txt,
+1984,25-34,housekeeping_supplies,286.0,0.01179,0.01283,,Housekeeping supplies.....................,age_1984.txt,
+1984,25-34,housing,7167.0,0.29547,0.32148,,Housing......................................,age_1984.txt,
+1984,25-34,housing_other_ex_childcare,1296.0,0.05343,0.05813,,Housing - shelter - utilities - personal services,age_1984.txt,
+1984,25-34,income_before_taxes,24256.0,1.0,1.08801,,Income before taxes 1/..........................,age_1984.txt,
+1984,25-34,pensions_and_social_security,1786.0,0.07363,0.08011,,Pensions and Social Security..............,age_1984.txt,
+1984,25-34,personal_insurance_and_pensions,2022.0,0.08336,0.0907,,Personal insurance and pensions..............,age_1984.txt,
+1984,25-34,personal_services,300.0,0.01237,0.01346,,Personal services......................,age_1984.txt,
+1984,25-34,shelter,4093.0,0.16874,0.18359,,Shelter...................................,age_1984.txt,
+1984,25-34,total_expenditures,22294.0,0.91911,1.0,,Average annual expenditures.....................,age_1984.txt,
+1984,25-34,transportation,4587.0,0.18911,0.20575,,Transportation...............................,age_1984.txt,
+1984,25-34,utilities,1478.0,0.06093,0.0663,,"Utilities, fuels, and public services.....",age_1984.txt,
+1984,25-34,vehicle_insurance,308.0,0.0127,0.01382,,Vehicle insurance......................,age_1984.txt,
+1984,25-34,vehicle_purchases,2138.0,0.08814,0.0959,,Vehicle purchases.........................,age_1984.txt,
+1984,35-44,education,395.0,0.01294,0.014,,Education....................................,age_1984.txt,
+1984,35-44,food_at_home,2516.0,0.08245,0.08918,,Food at home..............................,age_1984.txt,
+1984,35-44,gasoline_and_motor_oil,1303.0,0.0427,0.04618,,Gasoline and motor oil....................,age_1984.txt,
+1984,35-44,health_care,976.0,0.03198,0.03459,,Health care..................................,age_1984.txt,
+1984,35-44,health_insurance,303.0,0.00993,0.01074,,Health insurance..........................,age_1984.txt,
+1984,35-44,household_operations,390.0,0.01278,0.01382,,Household operations......................,age_1984.txt,
+1984,35-44,housekeeping_supplies,386.0,0.01265,0.01368,,Housekeeping supplies.....................,age_1984.txt,
+1984,35-44,housing,8770.0,0.28739,0.31084,,Housing......................................,age_1984.txt,
+1984,35-44,housing_other_ex_childcare,1832.0,0.06003,0.06493,,Housing - shelter - utilities - personal services,age_1984.txt,
+1984,35-44,income_before_taxes,30516.0,1.0,1.08159,,Income before taxes 1/..........................,age_1984.txt,
+1984,35-44,pensions_and_social_security,2233.0,0.07317,0.07915,,Pensions and Social Security..............,age_1984.txt,
+1984,35-44,personal_insurance_and_pensions,2591.0,0.08491,0.09183,,Personal insurance and pensions..............,age_1984.txt,
+1984,35-44,personal_services,185.0,0.00606,0.00656,,Personal services......................,age_1984.txt,
+1984,35-44,shelter,4814.0,0.15775,0.17062,,Shelter...................................,age_1984.txt,
+1984,35-44,total_expenditures,28214.0,0.92456,1.0,,Average annual expenditures.....................,age_1984.txt,
+1984,35-44,transportation,5119.0,0.16775,0.18143,,Transportation...............................,age_1984.txt,
+1984,35-44,utilities,1939.0,0.06354,0.06872,,"Utilities, fuels, and public services.....",age_1984.txt,
+1984,35-44,vehicle_insurance,424.0,0.01389,0.01503,,Vehicle insurance......................,age_1984.txt,
+1984,35-44,vehicle_purchases,2007.0,0.06577,0.07113,,Vehicle purchases.........................,age_1984.txt,
+1985,25-34,education,221.0,0.00865,0.00947,,Education....................................,age_1985.txt,
+1985,25-34,food_at_home,1980.0,0.07754,0.0848,,Food at home..............................,age_1985.txt,
+1985,25-34,gasoline_and_motor_oil,1019.0,0.03991,0.04364,,Gasoline and motor oil....................,age_1985.txt,
+1985,25-34,health_care,763.0,0.02988,0.03268,,Health care..................................,age_1985.txt,
+1985,25-34,health_insurance,235.0,0.0092,0.01006,,Health insurance..........................,age_1985.txt,
+1985,25-34,household_furnishings,1023.0,0.04006,0.04381,,Household furnishings and equipment.......,age_1985.txt,
+1985,25-34,household_operations,439.0,0.01719,0.0188,,Household operations......................,age_1985.txt,
+1985,25-34,housekeeping_supplies,308.0,0.01206,0.01319,,Housekeeping supplies.....................,age_1985.txt,
+1985,25-34,housing,7648.0,0.29951,0.32755,,Housing......................................,age_1985.txt,
+1985,25-34,housing_other_ex_childcare,1442.0,0.05647,0.06176,,Housing - shelter - utilities - personal services,age_1985.txt,
+1985,25-34,income_before_taxes,25535.0,1.0,1.09362,,Income before taxes 1/..........................,age_1985.txt,
+1985,25-34,pensions_and_social_security,1866.0,0.07308,0.07992,,Pensions and Social Security..............,age_1985.txt,
+1985,25-34,personal_insurance_and_pensions,2082.0,0.08154,0.08917,,Personal insurance and pensions..............,age_1985.txt,
+1985,25-34,personal_services,327.0,0.01281,0.014,,Personal services......................,age_1985.txt,
+1985,25-34,shelter,4455.0,0.17447,0.1908,,Shelter...................................,age_1985.txt,
+1985,25-34,total_expenditures,23349.0,0.91439,1.0,,Average annual expenditures.....................,age_1985.txt,
+1985,25-34,transportation,4797.0,0.18786,0.20545,,Transportation...............................,age_1985.txt,
+1985,25-34,utilities,1424.0,0.05577,0.06099,,"Utilities, fuels, and public services.....",age_1985.txt,
+1985,25-34,vehicle_insurance,351.0,0.01375,0.01503,,Vehicle insurance......................,age_1985.txt,
+1985,25-34,vehicle_purchases,2214.0,0.0867,0.09482,,Vehicle purchases.........................,age_1985.txt,
+1985,35-44,education,395.0,0.01207,0.01334,,Education....................................,age_1985.txt,
+1985,35-44,food_at_home,2486.0,0.07598,0.08398,,Food at home..............................,age_1985.txt,
+1985,35-44,gasoline_and_motor_oil,1287.0,0.03934,0.04347,,Gasoline and motor oil....................,age_1985.txt,
+1985,35-44,health_care,976.0,0.02983,0.03297,,Health care..................................,age_1985.txt,
+1985,35-44,health_insurance,296.0,0.00905,0.01,,Health insurance..........................,age_1985.txt,
+1985,35-44,household_furnishings,1155.0,0.0353,0.03901,,Household furnishings and equipment.......,age_1985.txt,
+1985,35-44,household_operations,449.0,0.01372,0.01517,,Household operations......................,age_1985.txt,
+1985,35-44,housekeeping_supplies,381.0,0.01164,0.01287,,Housekeeping supplies.....................,age_1985.txt,
+1985,35-44,housing,9099.0,0.2781,0.30736,,Housing......................................,age_1985.txt,
+1985,35-44,housing_other_ex_childcare,1753.0,0.05358,0.05921,,Housing - shelter - utilities - personal services,age_1985.txt,
+1985,35-44,income_before_taxes,32718.0,1.0,1.10519,,Income before taxes 1/..........................,age_1985.txt,
+1985,35-44,pensions_and_social_security,2469.0,0.07546,0.0834,,Pensions and Social Security..............,age_1985.txt,
+1985,35-44,personal_insurance_and_pensions,2836.0,0.08668,0.0958,,Personal insurance and pensions..............,age_1985.txt,
+1985,35-44,personal_services,233.0,0.00712,0.00787,,Personal services......................,age_1985.txt,
+1985,35-44,shelter,5183.0,0.15841,0.17508,,Shelter...................................,age_1985.txt,
+1985,35-44,total_expenditures,29604.0,0.90482,1.0,,Average annual expenditures.....................,age_1985.txt,
+1985,35-44,transportation,5732.0,0.17519,0.19362,,Transportation...............................,age_1985.txt,
+1985,35-44,utilities,1930.0,0.05899,0.06519,,"Utilities, fuels, and public services.....",age_1985.txt,
+1985,35-44,vehicle_insurance,437.0,0.01336,0.01476,,Vehicle insurance......................,age_1985.txt,
+1985,35-44,vehicle_purchases,2684.0,0.08203,0.09066,,Vehicle purchases.........................,age_1985.txt,
+1986,25-34,education,202.0,0.00782,0.00844,,Education....................................,age_1986.txt,
+1986,25-34,food_at_home,1881.0,0.07278,0.0786,,Food at home..............................,age_1986.txt,
+1986,25-34,gasoline_and_motor_oil,919.0,0.03556,0.0384,,Gasoline and motor oil....................,age_1986.txt,
+1986,25-34,health_care,739.0,0.02859,0.03088,,Health care..................................,age_1986.txt,
+1986,25-34,health_insurance,230.0,0.0089,0.00961,,Health insurance..........................,age_1986.txt,
+1986,25-34,household_furnishings,1016.0,0.03931,0.04246,,Household furnishings and equipment.......,age_1986.txt,
+1986,25-34,household_operations,456.0,0.01764,0.01905,,Household operations......................,age_1986.txt,
+1986,25-34,housekeeping_supplies,289.0,0.01118,0.01208,,Housekeeping supplies.....................,age_1986.txt,
+1986,25-34,housing,7859.0,0.30409,0.3284,,Housing......................................,age_1986.txt,
+1986,25-34,housing_other_ex_childcare,1420.0,0.05495,0.05934,,Housing - shelter - utilities - personal services,age_1986.txt,
+1986,25-34,income_before_taxes,25844.0,1.0,1.07994,,Income before taxes 1/..........................,age_1986.txt,
+1986,25-34,pensions_and_social_security,1968.0,0.07615,0.08224,,Pensions and Social Security..............,age_1986.txt,
+1986,25-34,personal_insurance_and_pensions,2191.0,0.08478,0.09155,,Personal insurance and pensions..............,age_1986.txt,
+1986,25-34,personal_services,342.0,0.01323,0.01429,,Personal services......................,age_1986.txt,
+1986,25-34,shelter,4586.0,0.17745,0.19163,,Shelter...................................,age_1986.txt,
+1986,25-34,total_expenditures,23931.0,0.92598,1.0,,Average annual expenditures.....................,age_1986.txt,
+1986,25-34,transportation,5104.0,0.19749,0.21328,,Transportation...............................,age_1986.txt,
+1986,25-34,utilities,1511.0,0.05847,0.06314,,"Utilities, fuels, and public services.....",age_1986.txt,
+1986,25-34,vehicle_insurance,388.0,0.01501,0.01621,,Vehicle insurance......................,age_1986.txt,
+1986,25-34,vehicle_purchases,2585.0,0.10002,0.10802,,Vehicle purchases.........................,age_1986.txt,
+1986,35-44,education,426.0,0.01245,0.01365,,Education....................................,age_1986.txt,
+1986,35-44,food_at_home,2541.0,0.07425,0.08139,,Food at home..............................,age_1986.txt,
+1986,35-44,gasoline_and_motor_oil,1144.0,0.03343,0.03664,,Gasoline and motor oil....................,age_1986.txt,
+1986,35-44,health_care,1077.0,0.03147,0.0345,,Health care..................................,age_1986.txt,
+1986,35-44,health_insurance,313.0,0.00915,0.01003,,Health insurance..........................,age_1986.txt,
+1986,35-44,household_furnishings,1365.0,0.03989,0.04372,,Household furnishings and equipment.......,age_1986.txt,
+1986,35-44,household_operations,483.0,0.01411,0.01547,,Household operations......................,age_1986.txt,
+1986,35-44,housekeeping_supplies,411.0,0.01201,0.01317,,Housekeeping supplies.....................,age_1986.txt,
+1986,35-44,housing,9637.0,0.28161,0.30869,,Housing......................................,age_1986.txt,
+1986,35-44,housing_other_ex_childcare,2009.0,0.05871,0.06435,,Housing - shelter - utilities - personal services,age_1986.txt,
+1986,35-44,income_before_taxes,34221.0,1.0,1.09616,,Income before taxes 1/..........................,age_1986.txt,
+1986,35-44,pensions_and_social_security,2697.0,0.07881,0.08639,,Pensions and Social Security..............,age_1986.txt,
+1986,35-44,personal_insurance_and_pensions,3066.0,0.08959,0.09821,,Personal insurance and pensions..............,age_1986.txt,
+1986,35-44,personal_services,249.0,0.00728,0.00798,,Personal services......................,age_1986.txt,
+1986,35-44,shelter,5443.0,0.15905,0.17435,,Shelter...................................,age_1986.txt,
+1986,35-44,total_expenditures,31219.0,0.91228,1.0,,Average annual expenditures.....................,age_1986.txt,
+1986,35-44,transportation,6194.0,0.181,0.1984,,Transportation...............................,age_1986.txt,
+1986,35-44,utilities,1936.0,0.05657,0.06201,,"Utilities, fuels, and public services.....",age_1986.txt,
+1986,35-44,vehicle_insurance,516.0,0.01508,0.01653,,Vehicle insurance......................,age_1986.txt,
+1986,35-44,vehicle_purchases,3020.0,0.08825,0.09674,,Vehicle purchases.........................,age_1986.txt,
+1987,25-34,education,229.0,0.00823,0.00947,,Education....................................,age_1987.txt,
+1987,25-34,food_at_home,1989.0,0.07146,0.08227,,Food at home..............................,age_1987.txt,
+1987,25-34,gasoline_and_motor_oil,894.0,0.03212,0.03698,,Gasoline and motor oil....................,age_1987.txt,
+1987,25-34,health_care,766.0,0.02752,0.03168,,Health care..................................,age_1987.txt,
+1987,25-34,health_insurance,247.0,0.00887,0.01022,,Health insurance..........................,age_1987.txt,
+1987,25-34,household_furnishings,1017.0,0.03654,0.04206,,Household furnishings and equipment.......,age_1987.txt,
+1987,25-34,household_operations,467.0,0.01678,0.01932,,Household operations......................,age_1987.txt,
+1987,25-34,housekeeping_supplies,312.0,0.01121,0.0129,,Housekeeping supplies.....................,age_1987.txt,
+1987,25-34,housing,8099.0,0.29096,0.33499,,Housing......................................,age_1987.txt,
+1987,25-34,housing_other_ex_childcare,1440.0,0.05173,0.05956,,Housing - shelter - utilities - personal services,age_1987.txt,
+1987,25-34,income_before_taxes,27835.0,1.0,1.1513,,Income before taxes 1/..........................,age_1987.txt,
+1987,25-34,pensions_and_social_security,2037.0,0.07318,0.08425,,Pensions and Social Security..............,age_1987.txt,
+1987,25-34,personal_insurance_and_pensions,2261.0,0.08123,0.09352,,Personal insurance and pensions..............,age_1987.txt,
+1987,25-34,personal_services,356.0,0.01279,0.01472,,Personal services......................,age_1987.txt,
+1987,25-34,shelter,4803.0,0.17255,0.19866,,Shelter...................................,age_1987.txt,
+1987,25-34,total_expenditures,24177.0,0.86858,1.0,,Average annual expenditures.....................,age_1987.txt,
+1987,25-34,transportation,4543.0,0.16321,0.18791,,Transportation...............................,age_1987.txt,
+1987,25-34,utilities,1500.0,0.05389,0.06204,,"Utilities, fuels, and public services.....",age_1987.txt,
+1987,25-34,vehicle_insurance,416.0,0.01495,0.01721,,Vehicle insurance......................,age_1987.txt,
+1987,25-34,vehicle_purchases,2019.0,0.07253,0.08351,,Vehicle purchases.........................,age_1987.txt,
+1987,35-44,education,463.0,0.01278,0.01471,,Education....................................,age_1987.txt,
+1987,35-44,food_at_home,2538.0,0.07003,0.08064,,Food at home..............................,age_1987.txt,
+1987,35-44,gasoline_and_motor_oil,1108.0,0.03057,0.0352,,Gasoline and motor oil....................,age_1987.txt,
+1987,35-44,health_care,1085.0,0.02994,0.03447,,Health care..................................,age_1987.txt,
+1987,35-44,health_insurance,323.0,0.00891,0.01026,,Health insurance..........................,age_1987.txt,
+1987,35-44,household_furnishings,1409.0,0.03888,0.04477,,Household furnishings and equipment.......,age_1987.txt,
+1987,35-44,household_operations,543.0,0.01498,0.01725,,Household operations......................,age_1987.txt,
+1987,35-44,housekeeping_supplies,391.0,0.01079,0.01242,,Housekeeping supplies.....................,age_1987.txt,
+1987,35-44,housing,9835.0,0.27139,0.31249,,Housing......................................,age_1987.txt,
+1987,35-44,housing_other_ex_childcare,2045.0,0.05643,0.06498,,Housing - shelter - utilities - personal services,age_1987.txt,
+1987,35-44,income_before_taxes,36240.0,1.0,1.15146,,Income before taxes 1/..........................,age_1987.txt,
+1987,35-44,pensions_and_social_security,2710.0,0.07478,0.08611,,Pensions and Social Security..............,age_1987.txt,
+1987,35-44,personal_insurance_and_pensions,3122.0,0.08615,0.0992,,Personal insurance and pensions..............,age_1987.txt,
+1987,35-44,personal_services,298.0,0.00822,0.00947,,Personal services......................,age_1987.txt,
+1987,35-44,shelter,5517.0,0.15224,0.17529,,Shelter...................................,age_1987.txt,
+1987,35-44,total_expenditures,31473.0,0.86846,1.0,,Average annual expenditures.....................,age_1987.txt,
+1987,35-44,transportation,5942.0,0.16396,0.1888,,Transportation...............................,age_1987.txt,
+1987,35-44,utilities,1975.0,0.0545,0.06275,,"Utilities, fuels, and public services.....",age_1987.txt,
+1987,35-44,vehicle_insurance,556.0,0.01534,0.01767,,Vehicle insurance......................,age_1987.txt,
+1987,35-44,vehicle_purchases,2698.0,0.07445,0.08572,,Vehicle purchases.........................,age_1987.txt,
+1988,25-34,education,247.0,0.00872,0.00958,,Education.....................................,age_1988.txt,
+1988,25-34,food_at_home,2046.0,0.07225,0.07939,,Food at home...............................,age_1988.txt,
+1988,25-34,gasoline_and_motor_oil,923.0,0.03259,0.03582,,Gasoline and motor oil.....................,age_1988.txt,
+1988,25-34,health_care,777.0,0.02744,0.03015,,Health care...................................,age_1988.txt,
+1988,25-34,health_insurance,279.0,0.00985,0.01083,,Health insurance...........................,age_1988.txt,
+1988,25-34,household_furnishings,1152.0,0.04068,0.0447,,Household furnishings and equipment........,age_1988.txt,
+1988,25-34,household_operations,483.0,0.01706,0.01874,,Household operations.......................,age_1988.txt,
+1988,25-34,housekeeping_supplies,347.0,0.01225,0.01347,,Housekeeping supplies......................,age_1988.txt,
+1988,25-34,housing,8469.0,0.29907,0.32864,,Housing.......................................,age_1988.txt,
+1988,25-34,housing_other_ex_childcare,1620.0,0.05721,0.06286,,Housing - shelter - utilities - personal services,age_1988.txt,
+1988,25-34,income_before_taxes,28318.0,1.0,1.09887,,Income before taxes 1/..........................,age_1988.txt,
+1988,25-34,pensions_and_social_security,2052.0,0.07246,0.07963,,Pensions and Social Security...............,age_1988.txt,
+1988,25-34,personal_insurance_and_pensions,2293.0,0.08097,0.08898,,Personal insurance and pensions...............,age_1988.txt,
+1988,25-34,personal_services,362.0,0.01278,0.01405,,Personal services.......................,age_1988.txt,
+1988,25-34,shelter,4942.0,0.17452,0.19177,,Shelter....................................,age_1988.txt,
+1988,25-34,total_expenditures,25770.0,0.91002,1.0,,Average annual expenditures......................,age_1988.txt,
+1988,25-34,transportation,5479.0,0.19348,0.21261,,Transportation................................,age_1988.txt,
+1988,25-34,utilities,1545.0,0.05456,0.05995,,"Utilities, fuels, and public services......",age_1988.txt,
+1988,25-34,vehicle_insurance,454.0,0.01603,0.01762,,Vehicle insurance.......................,age_1988.txt,
+1988,25-34,vehicle_purchases,2794.0,0.09867,0.10842,,Vehicle purchases (net outlay).............,age_1988.txt,
+1988,35-44,education,454.0,0.01246,0.01373,,Education.....................................,age_1988.txt,
+1988,35-44,food_at_home,2599.0,0.07135,0.07857,,Food at home...............................,age_1988.txt,
+1988,35-44,gasoline_and_motor_oil,1152.0,0.03162,0.03483,,Gasoline and motor oil.....................,age_1988.txt,
+1988,35-44,health_care,1253.0,0.0344,0.03788,,Health care...................................,age_1988.txt,
+1988,35-44,health_insurance,405.0,0.01112,0.01224,,Health insurance...........................,age_1988.txt,
+1988,35-44,household_furnishings,1357.0,0.03725,0.04102,,Household furnishings and equipment........,age_1988.txt,
+1988,35-44,household_operations,528.0,0.01449,0.01596,,Household operations.......................,age_1988.txt,
+1988,35-44,housekeeping_supplies,411.0,0.01128,0.01243,,Housekeeping supplies......................,age_1988.txt,
+1988,35-44,housing,10467.0,0.28733,0.31643,,Housing.......................................,age_1988.txt,
+1988,35-44,housing_other_ex_childcare,2028.0,0.05567,0.06131,,Housing - shelter - utilities - personal services,age_1988.txt,
+1988,35-44,income_before_taxes,36428.0,1.0,1.10128,,Income before taxes 1/..........................,age_1988.txt,
+1988,35-44,pensions_and_social_security,2756.0,0.07566,0.08332,,Pensions and Social Security...............,age_1988.txt,
+1988,35-44,personal_insurance_and_pensions,3150.0,0.08647,0.09523,,Personal insurance and pensions...............,age_1988.txt,
+1988,35-44,personal_services,269.0,0.00738,0.00813,,Personal services.......................,age_1988.txt,
+1988,35-44,shelter,6147.0,0.16874,0.18583,,Shelter....................................,age_1988.txt,
+1988,35-44,total_expenditures,33078.0,0.90804,1.0,,Average annual expenditures......................,age_1988.txt,
+1988,35-44,transportation,6369.0,0.17484,0.19254,,Transportation................................,age_1988.txt,
+1988,35-44,utilities,2023.0,0.05553,0.06116,,"Utilities, fuels, and public services......",age_1988.txt,
+1988,35-44,vehicle_insurance,607.0,0.01666,0.01835,,Vehicle insurance.......................,age_1988.txt,
+1988,35-44,vehicle_purchases,2931.0,0.08046,0.08861,,Vehicle purchases (net outlay).............,age_1988.txt,
+1989,25-34,education,229.0,0.00747,0.00858,,Education................................,age_1989.txt,
+1989,25-34,food_at_home,2156.0,0.07033,0.0808,,Food at home............................,age_1989.txt,
+1989,25-34,gasoline_and_motor_oil,956.0,0.03119,0.03583,,Gasoline and motor oil..................,age_1989.txt,
+1989,25-34,health_care,913.0,0.02978,0.03422,,Health care..............................,age_1989.txt,
+1989,25-34,health_insurance,320.0,0.01044,0.01199,,Health insurance........................,age_1989.txt,
+1989,25-34,household_furnishings,1108.0,0.03614,0.04152,,Household furnishings and equipment.....,age_1989.txt,
+1989,25-34,household_operations,601.0,0.01961,0.02252,,Household operations....................,age_1989.txt,
+1989,25-34,housekeeping_supplies,346.0,0.01129,0.01297,,Housekeeping supplies...................,age_1989.txt,
+1989,25-34,housing,8923.0,0.29108,0.33441,,Housing..................................,age_1989.txt,
+1989,25-34,housing_other_ex_childcare,1590.0,0.05187,0.05959,,Housing - shelter - utilities - personal services,age_1989.txt,
+1989,25-34,income_before_taxes,30655.0,1.0,1.14886,,Income before taxes 1/....................,age_1989.txt,
+1989,25-34,pensions_and_social_security,2281.0,0.07441,0.08549,,Pensions and Social Security............,age_1989.txt,
+1989,25-34,personal_insurance_and_pensions,2527.0,0.08243,0.0947,,Personal insurance and pensions..........,age_1989.txt,
+1989,25-34,personal_services,466.0,0.0152,0.01746,,Personal services......................,age_1989.txt,
+1989,25-34,shelter,5232.0,0.17067,0.19608,,Shelter.................................,age_1989.txt,
+1989,25-34,total_expenditures,26683.0,0.87043,1.0,,Average annual expenditures...............,age_1989.txt,
+1989,25-34,transportation,5063.0,0.16516,0.18975,,Transportation...........................,age_1989.txt,
+1989,25-34,utilities,1635.0,0.05334,0.06127,,"Utilities, fuels, and public services...",age_1989.txt,
+1989,25-34,vehicle_insurance,523.0,0.01706,0.0196,,Vehicle insurance......................,age_1989.txt,
+1989,25-34,vehicle_purchases,2233.0,0.07284,0.08369,,Vehicle purchases (net outlay)..........,age_1989.txt,
+1989,35-44,education,494.0,0.01207,0.01388,,Education................................,age_1989.txt,
+1989,35-44,food_at_home,2978.0,0.07279,0.08368,,Food at home............................,age_1989.txt,
+1989,35-44,gasoline_and_motor_oil,1207.0,0.0295,0.03391,,Gasoline and motor oil..................,age_1989.txt,
+1989,35-44,health_care,1356.0,0.03314,0.0381,,Health care..............................,age_1989.txt,
+1989,35-44,health_insurance,462.0,0.01129,0.01298,,Health insurance........................,age_1989.txt,
+1989,35-44,household_furnishings,1341.0,0.03278,0.03768,,Household furnishings and equipment.....,age_1989.txt,
+1989,35-44,household_operations,592.0,0.01447,0.01663,,Household operations....................,age_1989.txt,
+1989,35-44,housekeeping_supplies,495.0,0.0121,0.01391,,Housekeeping supplies...................,age_1989.txt,
+1989,35-44,housing,10932.0,0.26719,0.30717,,Housing..................................,age_1989.txt,
+1989,35-44,housing_other_ex_childcare,2107.0,0.0515,0.0592,,Housing - shelter - utilities - personal services,age_1989.txt,
+1989,35-44,income_before_taxes,40915.0,1.0,1.14965,,Income before taxes 1/....................,age_1989.txt,
+1989,35-44,pensions_and_social_security,3196.0,0.07811,0.0898,,Pensions and Social Security............,age_1989.txt,
+1989,35-44,personal_insurance_and_pensions,3692.0,0.09024,0.10374,,Personal insurance and pensions..........,age_1989.txt,
+1989,35-44,personal_services,322.0,0.00787,0.00905,,Personal services......................,age_1989.txt,
+1989,35-44,shelter,6376.0,0.15584,0.17916,,Shelter.................................,age_1989.txt,
+1989,35-44,total_expenditures,35589.0,0.86983,1.0,,Average annual expenditures...............,age_1989.txt,
+1989,35-44,transportation,6595.0,0.16119,0.18531,,Transportation...........................,age_1989.txt,
+1989,35-44,utilities,2127.0,0.05199,0.05977,,"Utilities, fuels, and public services...",age_1989.txt,
+1989,35-44,vehicle_insurance,664.0,0.01623,0.01866,,Vehicle insurance......................,age_1989.txt,
+1989,35-44,vehicle_purchases,3020.0,0.07381,0.08486,,Vehicle purchases (net outlay)..........,age_1989.txt,
+1990,25-34,education,325.0,0.01005,0.01156,,Education................................,age_1990.txt,
+1990,25-34,food_at_home,2340.0,0.07239,0.08322,,Food at home............................,age_1990.txt,
+1990,25-34,gasoline_and_motor_oil,1080.0,0.03341,0.03841,,Gasoline and motor oil..................,age_1990.txt,
+1990,25-34,health_care,981.0,0.03035,0.03489,,Health care..............................,age_1990.txt,
+1990,25-34,health_insurance,391.0,0.0121,0.01391,,Health insurance........................,age_1990.txt,
+1990,25-34,household_furnishings,1075.0,0.03326,0.03823,,Household furnishings and equipment.....,age_1990.txt,
+1990,25-34,household_operations,568.0,0.01757,0.0202,,Household operations....................,age_1990.txt,
+1990,25-34,housekeeping_supplies,368.0,0.01138,0.01309,,Housekeeping supplies...................,age_1990.txt,
+1990,25-34,housing,9209.0,0.28489,0.32752,,Housing..................................,age_1990.txt,
+1990,25-34,housing_other_ex_childcare,1561.0,0.04829,0.05552,,Housing - shelter - utilities - personal services,age_1990.txt,
+1990,25-34,income_before_taxes,32325.0,1.0,1.14966,,Income before taxes 1/....................,age_1990.txt,
+1990,25-34,pensions_and_social_security,2536.0,0.07845,0.09019,,Pensions and Social Security............,age_1990.txt,
+1990,25-34,personal_insurance_and_pensions,2761.0,0.08541,0.0982,,Personal insurance and pensions..........,age_1990.txt,
+1990,25-34,personal_services,449.0,0.01389,0.01597,,Personal services......................,age_1990.txt,
+1990,25-34,shelter,5515.0,0.17061,0.19614,,Shelter.................................,age_1990.txt,
+1990,25-34,total_expenditures,28117.0,0.86982,1.0,,Average annual expenditures...............,age_1990.txt,
+1990,25-34,transportation,5412.0,0.16742,0.19248,,Transportation...........................,age_1990.txt,
+1990,25-34,utilities,1684.0,0.0521,0.05989,,"Utilities, fuels, and public services...",age_1990.txt,
+1990,25-34,vehicle_insurance,521.0,0.01612,0.01853,,Vehicle insurance......................,age_1990.txt,
+1990,25-34,vehicle_purchases,2421.0,0.0749,0.0861,,Vehicle purchases (net outlay)..........,age_1990.txt,
+1990,35-44,education,465.0,0.01128,0.01306,,Education................................,age_1990.txt,
+1990,35-44,food_at_home,3134.0,0.07605,0.08805,,Food at home............................,age_1990.txt,
+1990,35-44,gasoline_and_motor_oil,1245.0,0.03021,0.03498,,Gasoline and motor oil..................,age_1990.txt,
+1990,35-44,health_care,1415.0,0.03434,0.03975,,Health care..............................,age_1990.txt,
+1990,35-44,health_insurance,485.0,0.01177,0.01363,,Health insurance........................,age_1990.txt,
+1990,35-44,household_furnishings,1586.0,0.03849,0.04456,,Household furnishings and equipment.....,age_1990.txt,
+1990,35-44,household_operations,610.0,0.0148,0.01714,,Household operations....................,age_1990.txt,
+1990,35-44,housekeeping_supplies,494.0,0.01199,0.01388,,Housekeeping supplies...................,age_1990.txt,
+1990,35-44,housing,11050.0,0.26815,0.31045,,Housing..................................,age_1990.txt,
+1990,35-44,housing_other_ex_childcare,2336.0,0.05669,0.06563,,Housing - shelter - utilities - personal services,age_1990.txt,
+1990,35-44,income_before_taxes,41208.0,1.0,1.15772,,Income before taxes 1/....................,age_1990.txt,
+1990,35-44,pensions_and_social_security,3256.0,0.07901,0.09148,,Pensions and Social Security............,age_1990.txt,
+1990,35-44,personal_insurance_and_pensions,3700.0,0.08979,0.10395,,Personal insurance and pensions..........,age_1990.txt,
+1990,35-44,personal_services,354.0,0.00859,0.00995,,Personal services......................,age_1990.txt,
+1990,35-44,shelter,6207.0,0.15063,0.17438,,Shelter.................................,age_1990.txt,
+1990,35-44,total_expenditures,35594.0,0.86376,1.0,,Average annual expenditures...............,age_1990.txt,
+1990,35-44,transportation,6079.0,0.14752,0.17079,,Transportation...........................,age_1990.txt,
+1990,35-44,utilities,2153.0,0.05225,0.06049,,"Utilities, fuels, and public services...",age_1990.txt,
+1990,35-44,vehicle_insurance,651.0,0.0158,0.01829,,Vehicle insurance......................,age_1990.txt,
+1990,35-44,vehicle_purchases,2523.0,0.06123,0.07088,,Vehicle purchases (net outlay)..........,age_1990.txt,
+1991,25-34,education,323.0,0.00949,0.01103,,Education................................,age_1991.txt,
+1991,25-34,food_at_home,2529.0,0.07431,0.08637,,Food at home............................,age_1991.txt,
+1991,25-34,gasoline_and_motor_oil,1013.0,0.02977,0.0346,,Gasoline and motor oil..................,age_1991.txt,
+1991,25-34,health_care,1030.0,0.03027,0.03518,,Health care..............................,age_1991.txt,
+1991,25-34,health_insurance,417.0,0.01225,0.01424,,Health insurance........................,age_1991.txt,
+1991,25-34,household_furnishings,1228.0,0.03608,0.04194,,Household furnishings and equipment.....,age_1991.txt,
+1991,25-34,household_operations,545.0,0.01601,0.01861,,Household operations....................,age_1991.txt,
+1991,25-34,housekeeping_supplies,370.0,0.01087,0.01264,,Housekeeping supplies...................,age_1991.txt,
+1991,25-34,housing,9888.0,0.29055,0.3377,,Housing..................................,age_1991.txt,
+1991,25-34,housing_other_ex_childcare,1712.0,0.05031,0.05847,,Housing - shelter - utilities - personal services,age_1991.txt,
+1991,25-34,income_before_taxes,34032.0,1.0,1.1623,,Income before taxes 1/....................,age_1991.txt,
+1991,25-34,pensions_and_social_security,2666.0,0.07834,0.09105,,Pensions and Social Security............,age_1991.txt,
+1991,25-34,personal_insurance_and_pensions,2903.0,0.0853,0.09915,,Personal insurance and pensions..........,age_1991.txt,
+1991,25-34,personal_services,433.0,0.01272,0.01479,,Personal services......................,age_1991.txt,
+1991,25-34,shelter,5944.0,0.17466,0.20301,,Shelter.................................,age_1991.txt,
+1991,25-34,total_expenditures,29280.0,0.86037,1.0,,Average annual expenditures...............,age_1991.txt,
+1991,25-34,transportation,5176.0,0.15209,0.17678,,Transportation...........................,age_1991.txt,
+1991,25-34,utilities,1799.0,0.05286,0.06144,,"Utilities, fuels, and public services...",age_1991.txt,
+1991,25-34,vehicle_insurance,560.0,0.01646,0.01913,,Vehicle insurance......................,age_1991.txt,
+1991,25-34,vehicle_purchases,2196.0,0.06453,0.075,,Vehicle purchases (net outlay)..........,age_1991.txt,
+1991,35-44,education,507.0,0.01211,0.01391,,Education................................,age_1991.txt,
+1991,35-44,food_at_home,3324.0,0.07939,0.0912,,Food at home............................,age_1991.txt,
+1991,35-44,gasoline_and_motor_oil,1197.0,0.02859,0.03284,,Gasoline and motor oil..................,age_1991.txt,
+1991,35-44,health_care,1487.0,0.03551,0.0408,,Health care..............................,age_1991.txt,
+1991,35-44,health_insurance,583.0,0.01392,0.016,,Health insurance........................,age_1991.txt,
+1991,35-44,household_furnishings,1425.0,0.03403,0.0391,,Household furnishings and equipment.....,age_1991.txt,
+1991,35-44,household_operations,573.0,0.01368,0.01572,,Household operations....................,age_1991.txt,
+1991,35-44,housekeeping_supplies,507.0,0.01211,0.01391,,Housekeeping supplies...................,age_1991.txt,
+1991,35-44,housing,11335.0,0.27071,0.31101,,Housing..................................,age_1991.txt,
+1991,35-44,housing_other_ex_childcare,2185.0,0.05218,0.05995,,Housing - shelter - utilities - personal services,age_1991.txt,
+1991,35-44,income_before_taxes,41871.0,1.0,1.14885,,Income before taxes 1/....................,age_1991.txt,
+1991,35-44,pensions_and_social_security,3396.0,0.08111,0.09318,,Pensions and Social Security............,age_1991.txt,
+1991,35-44,personal_insurance_and_pensions,3811.0,0.09102,0.10457,,Personal insurance and pensions..........,age_1991.txt,
+1991,35-44,personal_services,321.0,0.00767,0.00881,,Personal services......................,age_1991.txt,
+1991,35-44,shelter,6621.0,0.15813,0.18167,,Shelter.................................,age_1991.txt,
+1991,35-44,total_expenditures,36446.0,0.87044,1.0,,Average annual expenditures...............,age_1991.txt,
+1991,35-44,transportation,6303.0,0.15053,0.17294,,Transportation...........................,age_1991.txt,
+1991,35-44,utilities,2208.0,0.05273,0.06058,,"Utilities, fuels, and public services...",age_1991.txt,
+1991,35-44,vehicle_insurance,714.0,0.01705,0.01959,,Vehicle insurance......................,age_1991.txt,
+1991,35-44,vehicle_purchases,2682.0,0.06405,0.07359,,Vehicle purchases (net outlay)..........,age_1991.txt,
+1992,25-34,education,305.0,0.00921,0.01032,,Education................................,age_1992.txt,
+1992,25-34,food_at_home,2486.0,0.07505,0.08412,,Food at home............................,age_1992.txt,
+1992,25-34,gasoline_and_motor_oil,994.0,0.03001,0.03363,,Gasoline and motor oil..................,age_1992.txt,
+1992,25-34,health_care,1053.0,0.03179,0.03563,,Health care..............................,age_1992.txt,
+1992,25-34,health_insurance,463.0,0.01398,0.01567,,Health insurance........................,age_1992.txt,
+1992,25-34,household_furnishings,1145.0,0.03457,0.03874,,Household furnishings and equipment.....,age_1992.txt,
+1992,25-34,household_operations,579.0,0.01748,0.01959,,Household operations....................,age_1992.txt,
+1992,25-34,housekeeping_supplies,365.0,0.01102,0.01235,,Housekeeping supplies...................,age_1992.txt,
+1992,25-34,housing,10018.0,0.30244,0.33897,,Housing..................................,age_1992.txt,
+1992,25-34,housing_other_ex_childcare,1644.0,0.04963,0.05563,,Housing - shelter - utilities - personal services,age_1992.txt,
+1992,25-34,income_before_taxes,33124.0,1.0,1.1208,,Income before taxes 1/....................,age_1992.txt,
+1992,25-34,pensions_and_social_security,2583.0,0.07798,0.0874,,Pensions and Social Security............,age_1992.txt,
+1992,25-34,personal_insurance_and_pensions,2821.0,0.08516,0.09545,,Personal insurance and pensions..........,age_1992.txt,
+1992,25-34,personal_services,445.0,0.01343,0.01506,,Personal services......................,age_1992.txt,
+1992,25-34,shelter,6132.0,0.18512,0.20748,,Shelter.................................,age_1992.txt,
+1992,25-34,total_expenditures,29554.0,0.89222,1.0,,Average annual expenditures...............,age_1992.txt,
+1992,25-34,transportation,5376.0,0.1623,0.1819,,Transportation...........................,age_1992.txt,
+1992,25-34,utilities,1797.0,0.05425,0.0608,,"Utilities, fuels, and public services...",age_1992.txt,
+1992,25-34,vehicle_insurance,589.0,0.01778,0.01993,,Vehicle insurance......................,age_1992.txt,
+1992,25-34,vehicle_purchases,2355.0,0.0711,0.07968,,Vehicle purchases (net outlay)..........,age_1992.txt,
+1992,35-44,education,533.0,0.01213,0.01433,,Education................................,age_1992.txt,
+1992,35-44,food_at_home,3201.0,0.07288,0.08606,,Food at home............................,age_1992.txt,
+1992,35-44,gasoline_and_motor_oil,1165.0,0.02652,0.03132,,Gasoline and motor oil..................,age_1992.txt,
+1992,35-44,health_care,1570.0,0.03574,0.04221,,Health care..............................,age_1992.txt,
+1992,35-44,health_insurance,620.0,0.01412,0.01667,,Health insurance........................,age_1992.txt,
+1992,35-44,household_furnishings,1502.0,0.0342,0.04038,,Household furnishings and equipment.....,age_1992.txt,
+1992,35-44,household_operations,664.0,0.01512,0.01785,,Household operations....................,age_1992.txt,
+1992,35-44,housekeeping_supplies,507.0,0.01154,0.01363,,Housekeeping supplies...................,age_1992.txt,
+1992,35-44,housing,12120.0,0.27594,0.32584,,Housing..................................,age_1992.txt,
+1992,35-44,housing_other_ex_childcare,2279.0,0.05189,0.06127,,Housing - shelter - utilities - personal services,age_1992.txt,
+1992,35-44,income_before_taxes,43923.0,1.0,1.18085,,Income before taxes 1/....................,age_1992.txt,
+1992,35-44,pensions_and_social_security,3574.0,0.08137,0.09609,,Pensions and Social Security............,age_1992.txt,
+1992,35-44,personal_insurance_and_pensions,4030.0,0.09175,0.10834,,Personal insurance and pensions..........,age_1992.txt,
+1992,35-44,personal_services,394.0,0.00897,0.01059,,Personal services......................,age_1992.txt,
+1992,35-44,shelter,7215.0,0.16426,0.19397,,Shelter.................................,age_1992.txt,
+1992,35-44,total_expenditures,37196.0,0.84685,1.0,,Average annual expenditures...............,age_1992.txt,
+1992,35-44,transportation,6228.0,0.14179,0.16744,,Transportation...........................,age_1992.txt,
+1992,35-44,utilities,2232.0,0.05082,0.06001,,"Utilities, fuels, and public services...",age_1992.txt,
+1992,35-44,vehicle_insurance,694.0,0.0158,0.01866,,Vehicle insurance......................,age_1992.txt,
+1992,35-44,vehicle_purchases,2584.0,0.05883,0.06947,,Vehicle purchases (net outlay)..........,age_1992.txt,
+1993,25-34,education,270.0,0.00819,0.00944,,Education................................,age_1993.txt,
+1993,25-34,food_at_home,2519.0,0.07641,0.0881,,Food at home............................,age_1993.txt,
+1993,25-34,gasoline_and_motor_oil,960.0,0.02912,0.03357,,Gasoline and motor oil..................,age_1993.txt,
+1993,25-34,health_care,1128.0,0.03421,0.03945,,Health care..............................,age_1993.txt,
+1993,25-34,health_insurance,487.0,0.01477,0.01703,,Health insurance........................,age_1993.txt,
+1993,25-34,household_furnishings,1133.0,0.03437,0.03962,,Household furnishings and equipment.....,age_1993.txt,
+1993,25-34,household_operations,514.0,0.01559,0.01798,,Household operations....................,age_1993.txt,
+1993,25-34,housekeeping_supplies,356.0,0.0108,0.01245,,Housekeeping supplies...................,age_1993.txt,
+1993,25-34,housing,9683.0,0.29371,0.33864,,Housing..................................,age_1993.txt,
+1993,25-34,housing_other_ex_childcare,1601.0,0.04856,0.05599,,Housing - shelter - utilities - personal services,age_1993.txt,
+1993,25-34,income_before_taxes,32968.0,1.0,1.15297,,Income before taxes 1/....................,age_1993.txt,
+1993,25-34,pensions_and_social_security,2558.0,0.07759,0.08946,,Pensions and Social Security............,age_1993.txt,
+1993,25-34,personal_insurance_and_pensions,2787.0,0.08454,0.09747,,Personal insurance and pensions..........,age_1993.txt,
+1993,25-34,personal_services,402.0,0.01219,0.01406,,Personal services......................,age_1993.txt,
+1993,25-34,shelter,5794.0,0.17575,0.20263,,Shelter.................................,age_1993.txt,
+1993,25-34,total_expenditures,28594.0,0.86733,1.0,,Average annual expenditures...............,age_1993.txt,
+1993,25-34,transportation,5099.0,0.15467,0.17832,,Transportation...........................,age_1993.txt,
+1993,25-34,utilities,1886.0,0.05721,0.06596,,"Utilities, fuels, and public services...",age_1993.txt,
+1993,25-34,vehicle_insurance,598.0,0.01814,0.02091,,Vehicle insurance......................,age_1993.txt,
+1993,25-34,vehicle_purchases,2146.0,0.06509,0.07505,,Vehicle purchases (net outlay)..........,age_1993.txt,
+1993,35-44,education,438.0,0.00974,0.0117,,Education................................,age_1993.txt,
+1993,35-44,food_at_home,3336.0,0.07416,0.08913,,Food at home............................,age_1993.txt,
+1993,35-44,gasoline_and_motor_oil,1199.0,0.02665,0.03203,,Gasoline and motor oil..................,age_1993.txt,
+1993,35-44,health_care,1673.0,0.03719,0.0447,,Health care..............................,age_1993.txt,
+1993,35-44,health_insurance,671.0,0.01492,0.01793,,Health insurance........................,age_1993.txt,
+1993,35-44,household_furnishings,1524.0,0.03388,0.04072,,Household furnishings and equipment.....,age_1993.txt,
+1993,35-44,household_operations,671.0,0.01492,0.01793,,Household operations....................,age_1993.txt,
+1993,35-44,housekeeping_supplies,458.0,0.01018,0.01224,,Housekeeping supplies...................,age_1993.txt,
+1993,35-44,housing,12005.0,0.26686,0.32074,,Housing..................................,age_1993.txt,
+1993,35-44,housing_other_ex_childcare,2244.0,0.04988,0.05995,,Housing - shelter - utilities - personal services,age_1993.txt,
+1993,35-44,income_before_taxes,44986.0,1.0,1.2019,,Income before taxes 1/....................,age_1993.txt,
+1993,35-44,pensions_and_social_security,3702.0,0.08229,0.09891,,Pensions and Social Security............,age_1993.txt,
+1993,35-44,personal_insurance_and_pensions,4133.0,0.09187,0.11042,,Personal insurance and pensions..........,age_1993.txt,
+1993,35-44,personal_services,408.0,0.00907,0.0109,,Personal services......................,age_1993.txt,
+1993,35-44,shelter,7002.0,0.15565,0.18707,,Shelter.................................,age_1993.txt,
+1993,35-44,total_expenditures,37429.0,0.83201,1.0,,Average annual expenditures...............,age_1993.txt,
+1993,35-44,transportation,6651.0,0.14785,0.1777,,Transportation...........................,age_1993.txt,
+1993,35-44,utilities,2351.0,0.05226,0.06281,,"Utilities, fuels, and public services...",age_1993.txt,
+1993,35-44,vehicle_insurance,767.0,0.01705,0.02049,,Vehicle insurance......................,age_1993.txt,
+1993,35-44,vehicle_purchases,2847.0,0.06329,0.07606,,Vehicle purchases (net outlay)..........,age_1993.txt,
+1994,25-34,education,368.0,0.01086,0.01208,,Education................................,age_1994.txt,
+1994,25-34,food_at_home,2454.0,0.07242,0.08057,,Food at home............................,age_1994.txt,
+1994,25-34,gasoline_and_motor_oil,982.0,0.02898,0.03224,,Gasoline and motor oil..................,age_1994.txt,
+1994,25-34,health_care,1086.0,0.03205,0.03566,,Health care..............................,age_1994.txt,
+1994,25-34,health_insurance,479.0,0.01414,0.01573,,Health insurance........................,age_1994.txt,
+1994,25-34,household_furnishings,1237.0,0.0365,0.04061,,Household furnishings and equipment.....,age_1994.txt,
+1994,25-34,household_operations,568.0,0.01676,0.01865,,Household operations....................,age_1994.txt,
+1994,25-34,housekeeping_supplies,340.0,0.01003,0.01116,,Housekeeping supplies...................,age_1994.txt,
+1994,25-34,housing,10065.0,0.29703,0.33046,,Housing..................................,age_1994.txt,
+1994,25-34,housing_other_ex_childcare,1695.0,0.05002,0.05565,,Housing - shelter - utilities - personal services,age_1994.txt,
+1994,25-34,income_before_taxes,33886.0,1.0,1.11255,,Income before taxes 1/....................,age_1994.txt,
+1994,25-34,pensions_and_social_security,2607.0,0.07693,0.08559,,Pensions and Social Security............,age_1994.txt,
+1994,25-34,personal_insurance_and_pensions,2839.0,0.08378,0.09321,,Personal insurance and pensions..........,age_1994.txt,
+1994,25-34,personal_services,450.0,0.01328,0.01477,,Personal services......................,age_1994.txt,
+1994,25-34,shelter,5972.0,0.17624,0.19607,,Shelter.................................,age_1994.txt,
+1994,25-34,total_expenditures,30458.0,0.89884,1.0,,Average annual expenditures...............,age_1994.txt,
+1994,25-34,transportation,6523.0,0.1925,0.21416,,Transportation...........................,age_1994.txt,
+1994,25-34,utilities,1948.0,0.05749,0.06396,,"Utilities, fuels, and public services...",age_1994.txt,
+1994,25-34,vehicle_insurance,633.0,0.01868,0.02078,,Vehicle insurance......................,age_1994.txt,
+1994,25-34,vehicle_purchases,3347.0,0.09877,0.10989,,Vehicle purchases (net outlay)..........,age_1994.txt,
+1994,35-44,education,483.0,0.01058,0.01286,,Education................................,age_1994.txt,
+1994,35-44,food_at_home,3336.0,0.07307,0.08881,,Food at home............................,age_1994.txt,
+1994,35-44,gasoline_and_motor_oil,1193.0,0.02613,0.03176,,Gasoline and motor oil..................,age_1994.txt,
+1994,35-44,health_care,1616.0,0.03539,0.04302,,Health care..............................,age_1994.txt,
+1994,35-44,health_insurance,689.0,0.01509,0.01834,,Health insurance........................,age_1994.txt,
+1994,35-44,household_furnishings,1565.0,0.03428,0.04166,,Household furnishings and equipment.....,age_1994.txt,
+1994,35-44,household_operations,673.0,0.01474,0.01792,,Household operations....................,age_1994.txt,
+1994,35-44,housekeeping_supplies,435.0,0.00953,0.01158,,Housekeeping supplies...................,age_1994.txt,
+1994,35-44,housing,12274.0,0.26883,0.32674,,Housing..................................,age_1994.txt,
+1994,35-44,housing_other_ex_childcare,2261.0,0.04952,0.06019,,Housing - shelter - utilities - personal services,age_1994.txt,
+1994,35-44,income_before_taxes,45657.0,1.0,1.21541,,Income before taxes 1/....................,age_1994.txt,
+1994,35-44,pensions_and_social_security,3560.0,0.07797,0.09477,,Pensions and Social Security............,age_1994.txt,
+1994,35-44,personal_insurance_and_pensions,3999.0,0.08759,0.10646,,Personal insurance and pensions..........,age_1994.txt,
+1994,35-44,personal_services,412.0,0.00902,0.01097,,Personal services......................,age_1994.txt,
+1994,35-44,shelter,7173.0,0.15711,0.19095,,Shelter.................................,age_1994.txt,
+1994,35-44,total_expenditures,37565.0,0.82277,1.0,,Average annual expenditures...............,age_1994.txt,
+1994,35-44,transportation,6796.0,0.14885,0.18091,,Transportation...........................,age_1994.txt,
+1994,35-44,utilities,2428.0,0.05318,0.06463,,"Utilities, fuels, and public services...",age_1994.txt,
+1994,35-44,vehicle_insurance,771.0,0.01689,0.02052,,Vehicle insurance......................,age_1994.txt,
+1994,35-44,vehicle_purchases,2984.0,0.06536,0.07944,,Vehicle purchases (net outlay)..........,age_1994.txt,
+1995,25-34,education,335.0,0.0094,0.01064,,Education................................,age_1995.txt,
+1995,25-34,food_at_home,2758.0,0.07735,0.08758,,Food at home............................,age_1995.txt,
+1995,25-34,gasoline_and_motor_oil,1013.0,0.02841,0.03217,,Gasoline and motor oil..................,age_1995.txt,
+1995,25-34,health_care,1096.0,0.03074,0.0348,,Health care..............................,age_1995.txt,
+1995,25-34,health_insurance,517.0,0.0145,0.01642,,Health insurance........................,age_1995.txt,
+1995,25-34,household_furnishings,1327.0,0.03722,0.04214,,Household furnishings and equipment.....,age_1995.txt,
+1995,25-34,household_operations,701.0,0.01966,0.02226,,Household operations....................,age_1995.txt,
+1995,25-34,housekeeping_supplies,360.0,0.0101,0.01143,,Housekeeping supplies...................,age_1995.txt,
+1995,25-34,housing,10532.0,0.29539,0.33442,,Housing..................................,age_1995.txt,
+1995,25-34,housing_other_ex_childcare,1828.0,0.05127,0.05804,,Housing - shelter - utilities - personal services,age_1995.txt,
+1995,25-34,income_before_taxes,35655.0,1.0,1.13216,,Income before taxes 1/....................,age_1995.txt,
+1995,25-34,pensions_and_social_security,2786.0,0.07814,0.08846,,Pensions and Social Security............,age_1995.txt,
+1995,25-34,personal_insurance_and_pensions,3038.0,0.08521,0.09647,,Personal insurance and pensions..........,age_1995.txt,
+1995,25-34,personal_services,560.0,0.01571,0.01778,,Personal services......................,age_1995.txt,
+1995,25-34,shelter,6157.0,0.17268,0.1955,,Shelter.................................,age_1995.txt,
+1995,25-34,total_expenditures,31493.0,0.88327,1.0,,Average annual expenditures...............,age_1995.txt,
+1995,25-34,transportation,6198.0,0.17383,0.19681,,Transportation...........................,age_1995.txt,
+1995,25-34,utilities,1987.0,0.05573,0.06309,,"Utilities, fuels, and public services...",age_1995.txt,
+1995,25-34,vehicle_insurance,668.0,0.01874,0.02121,,Vehicle insurance......................,age_1995.txt,
+1995,25-34,vehicle_purchases,2857.0,0.08013,0.09072,,Vehicle purchases (net outlay)..........,age_1995.txt,
+1995,35-44,education,437.0,0.00968,0.01138,,Education................................,age_1995.txt,
+1995,35-44,food_at_home,3345.0,0.07411,0.08712,,Food at home............................,age_1995.txt,
+1995,35-44,gasoline_and_motor_oil,1181.0,0.02617,0.03076,,Gasoline and motor oil..................,age_1995.txt,
+1995,35-44,health_care,1607.0,0.03561,0.04185,,Health care..............................,age_1995.txt,
+1995,35-44,health_insurance,726.0,0.01609,0.01891,,Health insurance........................,age_1995.txt,
+1995,35-44,household_furnishings,1595.0,0.03534,0.04154,,Household furnishings and equipment.....,age_1995.txt,
+1995,35-44,household_operations,604.0,0.01338,0.01573,,Household operations....................,age_1995.txt,
+1995,35-44,housekeeping_supplies,490.0,0.01086,0.01276,,Housekeeping supplies...................,age_1995.txt,
+1995,35-44,housing,12625.0,0.27973,0.3288,,Housing..................................,age_1995.txt,
+1995,35-44,housing_other_ex_childcare,2310.0,0.05118,0.06016,,Housing - shelter - utilities - personal services,age_1995.txt,
+1995,35-44,income_before_taxes,45133.0,1.0,1.17543,,Income before taxes 1/....................,age_1995.txt,
+1995,35-44,pensions_and_social_security,3451.0,0.07646,0.08988,,Pensions and Social Security............,age_1995.txt,
+1995,35-44,personal_insurance_and_pensions,3889.0,0.08617,0.10128,,Personal insurance and pensions..........,age_1995.txt,
+1995,35-44,personal_services,378.0,0.00838,0.00984,,Personal services......................,age_1995.txt,
+1995,35-44,shelter,7551.0,0.16731,0.19666,,Shelter.................................,age_1995.txt,
+1995,35-44,total_expenditures,38397.0,0.85075,1.0,,Average annual expenditures...............,age_1995.txt,
+1995,35-44,transportation,7472.0,0.16556,0.1946,,Transportation...........................,age_1995.txt,
+1995,35-44,utilities,2386.0,0.05287,0.06214,,"Utilities, fuels, and public services...",age_1995.txt,
+1995,35-44,vehicle_insurance,781.0,0.0173,0.02034,,Vehicle insurance......................,age_1995.txt,
+1995,35-44,vehicle_purchases,3626.0,0.08034,0.09443,,Vehicle purchases (net outlay)..........,age_1995.txt,
+1996,25-34,education,530.0,0.01399,0.01605,,Education..................................................,age_1996.txt,
+1996,25-34,food_at_home,2544.0,0.06714,0.07704,,Food at home..............................................,age_1996.txt,
+1996,25-34,gasoline_and_motor_oil,1089.0,0.02874,0.03298,,Gasoline and motor oil....................................,age_1996.txt,
+1996,25-34,health_care,1119.0,0.02953,0.03389,,Health care................................................,age_1996.txt,
+1996,25-34,health_insurance,555.0,0.01465,0.01681,,Health insurance..........................................,age_1996.txt,
+1996,25-34,household_furnishings,1399.0,0.03692,0.04237,,Household furnishings and equipment.......................,age_1996.txt,
+1996,25-34,household_operations,663.0,0.0175,0.02008,,Household operations......................................,age_1996.txt,
+1996,25-34,housekeeping_supplies,355.0,0.00937,0.01075,,Housekeeping supplies.....................................,age_1996.txt,
+1996,25-34,housing,11180.0,0.29507,0.33858,,Housing....................................................,age_1996.txt,
+1996,25-34,housing_other_ex_childcare,1919.0,0.05065,0.05812,,Housing - shelter - utilities - personal services,age_1996.txt,
+1996,25-34,income_before_taxes,37889.0,1.0,1.14746,,Income before taxes 1/......................................,age_1996.txt,
+1996,25-34,pensions_and_social_security,2914.0,0.07691,0.08825,,Pensions and Social Security..............................,age_1996.txt,
+1996,25-34,personal_insurance_and_pensions,3154.0,0.08324,0.09552,,Personal insurance and pensions............................,age_1996.txt,
+1996,25-34,personal_services,498.0,0.01314,0.01508,,Personal services........................................,age_1996.txt,
+1996,25-34,shelter,6584.0,0.17377,0.19939,,Shelter...................................................,age_1996.txt,
+1996,25-34,total_expenditures,33020.0,0.87149,1.0,,Average annual expenditures.................................,age_1996.txt,
+1996,25-34,transportation,6640.0,0.17525,0.20109,,Transportation.............................................,age_1996.txt,
+1996,25-34,utilities,2179.0,0.05751,0.06599,,"Utilities, fuels, and public services.....................",age_1996.txt,
+1996,25-34,vehicle_insurance,667.0,0.0176,0.0202,,Vehicle insurance........................................,age_1996.txt,
+1996,25-34,vehicle_purchases,3144.0,0.08298,0.09522,,Vehicle purchases (net outlay)............................,age_1996.txt,
+1996,35-44,education,512.0,0.01059,0.01282,,Education..................................................,age_1996.txt,
+1996,35-44,food_at_home,3472.0,0.07179,0.08692,,Food at home..............................................,age_1996.txt,
+1996,35-44,gasoline_and_motor_oil,1274.0,0.02634,0.03189,,Gasoline and motor oil....................................,age_1996.txt,
+1996,35-44,health_care,1603.0,0.03315,0.04013,,Health care................................................,age_1996.txt,
+1996,35-44,health_insurance,705.0,0.01458,0.01765,,Health insurance..........................................,age_1996.txt,
+1996,35-44,household_furnishings,1565.0,0.03236,0.03918,,Household furnishings and equipment.......................,age_1996.txt,
+1996,35-44,household_operations,694.0,0.01435,0.01737,,Household operations......................................,age_1996.txt,
+1996,35-44,housekeeping_supplies,512.0,0.01059,0.01282,,Housekeeping supplies.....................................,age_1996.txt,
+1996,35-44,housing,12874.0,0.2662,0.3223,,Housing....................................................,age_1996.txt,
+1996,35-44,housing_other_ex_childcare,2318.0,0.04793,0.05803,,Housing - shelter - utilities - personal services,age_1996.txt,
+1996,35-44,income_before_taxes,48363.0,1.0,1.21077,,Income before taxes 1/......................................,age_1996.txt,
+1996,35-44,pensions_and_social_security,3777.0,0.0781,0.09456,,Pensions and Social Security..............................,age_1996.txt,
+1996,35-44,personal_insurance_and_pensions,4185.0,0.08653,0.10477,,Personal insurance and pensions............................,age_1996.txt,
+1996,35-44,personal_services,453.0,0.00937,0.01134,,Personal services........................................,age_1996.txt,
+1996,35-44,shelter,7535.0,0.1558,0.18864,,Shelter...................................................,age_1996.txt,
+1996,35-44,total_expenditures,39944.0,0.82592,1.0,,Average annual expenditures.................................,age_1996.txt,
+1996,35-44,transportation,7335.0,0.15167,0.18363,,Transportation.............................................,age_1996.txt,
+1996,35-44,utilities,2568.0,0.0531,0.06429,,"Utilities, fuels, and public services.....................",age_1996.txt,
+1996,35-44,vehicle_insurance,752.0,0.01555,0.01883,,Vehicle insurance........................................,age_1996.txt,
+1996,35-44,vehicle_purchases,3279.0,0.0678,0.08209,,Vehicle purchases (net outlay)............................,age_1996.txt,
+1997,25-34,education,483.0,0.012,0.01384,,Education.........................,age_1997.txt,
+1997,25-34,food_at_home,2758.0,0.06853,0.07902,,Food at home.....................,age_1997.txt,
+1997,25-34,gasoline_and_motor_oil,1123.0,0.0279,0.03218,,Gasoline and motor oil...........,age_1997.txt,
+1997,25-34,health_care,1236.0,0.03071,0.03541,,Health care.......................,age_1997.txt,
+1997,25-34,health_insurance,577.0,0.01434,0.01653,,Health insurance.................,age_1997.txt,
+1997,25-34,household_furnishings,1518.0,0.03772,0.04349,,Household furnishings and equipment.....................,age_1997.txt,
+1997,25-34,household_operations,659.0,0.01637,0.01888,,Household operations.............,age_1997.txt,
+1997,25-34,housekeeping_supplies,403.0,0.01001,0.01155,,Housekeeping supplies............,age_1997.txt,
+1997,25-34,housing,11774.0,0.29254,0.33734,,Housing...........................,age_1997.txt,
+1997,25-34,housing_other_ex_childcare,2088.0,0.05188,0.05982,,Housing - shelter - utilities - personal services,age_1997.txt,
+1997,25-34,income_before_taxes,40247.0,1.0,1.15314,,Income before taxes(1).............,age_1997.txt,
+1997,25-34,pensions_and_social_security,3102.0,0.07707,0.08888,,Pensions and Social Security.....,age_1997.txt,
+1997,25-34,personal_insurance_and_pensions,3341.0,0.08301,0.09573,,Personal insurance and pensions...,age_1997.txt,
+1997,25-34,personal_services,493.0,0.01225,0.01413,,Personal services...............,age_1997.txt,
+1997,25-34,shelter,6964.0,0.17303,0.19953,,Shelter..........................,age_1997.txt,
+1997,25-34,total_expenditures,34902.0,0.8672,1.0,,Average annual expenditures........,age_1997.txt,
+1997,25-34,transportation,7051.0,0.17519,0.20202,,Transportation....................,age_1997.txt,
+1997,25-34,utilities,2229.0,0.05538,0.06386,,"Utilities, fuels, and public services......................",age_1997.txt,
+1997,25-34,vehicle_insurance,746.0,0.01854,0.02137,,Vehicle insurance...............,age_1997.txt,
+1997,25-34,vehicle_purchases,3238.0,0.08045,0.09277,,Vehicle purchases (net outlay)...,age_1997.txt,
+1997,35-44,education,604.0,0.01238,0.01495,,Education.........................,age_1997.txt,
+1997,35-44,food_at_home,3382.0,0.06932,0.08369,,Food at home.....................,age_1997.txt,
+1997,35-44,gasoline_and_motor_oil,1294.0,0.02652,0.03202,,Gasoline and motor oil...........,age_1997.txt,
+1997,35-44,health_care,1605.0,0.0329,0.03971,,Health care.......................,age_1997.txt,
+1997,35-44,health_insurance,748.0,0.01533,0.01851,,Health insurance.................,age_1997.txt,
+1997,35-44,household_furnishings,1609.0,0.03298,0.03981,,Household furnishings and equipment.....................,age_1997.txt,
+1997,35-44,household_operations,724.0,0.01484,0.01792,,Household operations.............,age_1997.txt,
+1997,35-44,housekeeping_supplies,524.0,0.01074,0.01297,,Housekeeping supplies............,age_1997.txt,
+1997,35-44,housing,13415.0,0.27497,0.33195,,Housing...........................,age_1997.txt,
+1997,35-44,housing_other_ex_childcare,2407.0,0.04934,0.05956,,Housing - shelter - utilities - personal services,age_1997.txt,
+1997,35-44,income_before_taxes,48788.0,1.0,1.20724,,Income before taxes(1).............,age_1997.txt,
+1997,35-44,pensions_and_social_security,3939.0,0.08074,0.09747,,Pensions and Social Security.....,age_1997.txt,
+1997,35-44,personal_insurance_and_pensions,4322.0,0.08859,0.10695,,Personal insurance and pensions...,age_1997.txt,
+1997,35-44,personal_services,450.0,0.00922,0.01114,,Personal services...............,age_1997.txt,
+1997,35-44,shelter,7864.0,0.16119,0.19459,,Shelter..........................,age_1997.txt,
+1997,35-44,total_expenditures,40413.0,0.82834,1.0,,Average annual expenditures........,age_1997.txt,
+1997,35-44,transportation,7254.0,0.14868,0.1795,,Transportation....................,age_1997.txt,
+1997,35-44,utilities,2694.0,0.05522,0.06666,,"Utilities, fuels, and public services......................",age_1997.txt,
+1997,35-44,vehicle_insurance,837.0,0.01716,0.02071,,Vehicle insurance...............,age_1997.txt,
+1997,35-44,vehicle_purchases,3038.0,0.06227,0.07517,,Vehicle purchases (net outlay)...,age_1997.txt,
+1998,25-34,education,499.0,0.01194,0.01435,,Education...................................,age_1998.txt,
+1998,25-34,food_at_home,2547.0,0.06096,0.07323,,Food at home.............................,age_1998.txt,
+1998,25-34,gasoline_and_motor_oil,1016.0,0.02432,0.02921,,Gasoline and motor oil...................,age_1998.txt,
+1998,25-34,health_care,1185.0,0.02836,0.03407,,Health care.................................,age_1998.txt,
+1998,25-34,health_insurance,604.0,0.01446,0.01737,,Health insurance.........................,age_1998.txt,
+1998,25-34,household_furnishings,1517.0,0.03631,0.04362,,Household furnishings and equipment......,age_1998.txt,
+1998,25-34,household_operations,679.0,0.01625,0.01952,,Household operations.....................,age_1998.txt,
+1998,25-34,housekeeping_supplies,366.0,0.00876,0.01052,,Housekeeping supplies......................,age_1998.txt,
+1998,25-34,housing,12015.0,0.28756,0.34547,,Housing.....................................,age_1998.txt,
+1998,25-34,housing_other_ex_childcare,2069.0,0.04952,0.05949,,Housing - shelter - utilities - personal services,age_1998.txt,
+1998,25-34,income_before_taxes,41782.0,1.0,1.20136,,Income before taxes a/ ......................,age_1998.txt,
+1998,25-34,pensions_and_social_security,3407.0,0.08154,0.09796,,Pensions and Social Security.............,age_1998.txt,
+1998,25-34,personal_insurance_and_pensions,3662.0,0.08765,0.10529,,Personal insurance and pensions.............,age_1998.txt,
+1998,25-34,personal_services,493.0,0.0118,0.01418,,Personal services......................,age_1998.txt,
+1998,25-34,shelter,7232.0,0.17309,0.20794,,Shelter..................................,age_1998.txt,
+1998,25-34,total_expenditures,34779.0,0.83239,1.0,,Average annual expenditures..................,age_1998.txt,
+1998,25-34,transportation,6728.0,0.16103,0.19345,,Transportation..............................,age_1998.txt,
+1998,25-34,utilities,2221.0,0.05316,0.06386,,"Utilities, fuels, and public services......",age_1998.txt,
+1998,25-34,vehicle_insurance,683.0,0.01635,0.01964,,Vehicle insurance......................,age_1998.txt,
+1998,25-34,vehicle_purchases,3090.0,0.07396,0.08885,,Vehicle purchases (net outlay)...........,age_1998.txt,
+1998,35-44,education,597.0,0.01173,0.01416,,Education...................................,age_1998.txt,
+1998,35-44,food_at_home,3314.0,0.06512,0.07862,,Food at home.............................,age_1998.txt,
+1998,35-44,gasoline_and_motor_oil,1203.0,0.02364,0.02854,,Gasoline and motor oil...................,age_1998.txt,
+1998,35-44,health_care,1688.0,0.03317,0.04004,,Health care.................................,age_1998.txt,
+1998,35-44,health_insurance,790.0,0.01552,0.01874,,Health insurance.........................,age_1998.txt,
+1998,35-44,household_furnishings,1817.0,0.0357,0.0431,,Household furnishings and equipment......,age_1998.txt,
+1998,35-44,household_operations,727.0,0.01428,0.01725,,Household operations.....................,age_1998.txt,
+1998,35-44,housekeeping_supplies,549.0,0.01079,0.01302,,Housekeeping supplies......................,age_1998.txt,
+1998,35-44,housing,14181.0,0.27864,0.33641,,Housing.....................................,age_1998.txt,
+1998,35-44,housing_other_ex_childcare,2652.0,0.05211,0.06291,,Housing - shelter - utilities - personal services,age_1998.txt,
+1998,35-44,income_before_taxes,50894.0,1.0,1.20734,,Income before taxes a/ ......................,age_1998.txt,
+1998,35-44,pensions_and_social_security,3986.0,0.07832,0.09456,,Pensions and Social Security.............,age_1998.txt,
+1998,35-44,personal_insurance_and_pensions,4415.0,0.08675,0.10474,,Personal insurance and pensions.............,age_1998.txt,
+1998,35-44,personal_services,441.0,0.00867,0.01046,,Personal services......................,age_1998.txt,
+1998,35-44,shelter,8400.0,0.16505,0.19927,,Shelter..................................,age_1998.txt,
+1998,35-44,total_expenditures,42154.0,0.82827,1.0,,Average annual expenditures..................,age_1998.txt,
+1998,35-44,transportation,7873.0,0.15469,0.18677,,Transportation..............................,age_1998.txt,
+1998,35-44,utilities,2688.0,0.05282,0.06377,,"Utilities, fuels, and public services......",age_1998.txt,
+1998,35-44,vehicle_insurance,815.0,0.01601,0.01933,,Vehicle insurance......................,age_1998.txt,
+1998,35-44,vehicle_purchases,3703.0,0.07276,0.08784,,Vehicle purchases (net outlay)...........,age_1998.txt,
+1999,25-34,education,453.0,0.01067,0.01253,,Education...................................,age_1999.txt,
+1999,25-34,food_at_home,2890.0,0.06805,0.07993,,Food at home.............................,age_1999.txt,
+1999,25-34,gasoline_and_motor_oil,1066.0,0.0251,0.02948,,Gasoline and motor oil...................,age_1999.txt,
+1999,25-34,health_care,1170.0,0.02755,0.03236,,Health care.................................,age_1999.txt,
+1999,25-34,health_insurance,597.0,0.01406,0.01651,,Health insurance.........................,age_1999.txt,
+1999,25-34,household_furnishings,1445.0,0.03402,0.03996,,Household furnishings and equipment......,age_1999.txt,
+1999,25-34,household_operations,772.0,0.01818,0.02135,,Household operations.....................,age_1999.txt,
+1999,25-34,housekeeping_supplies,441.0,0.01038,0.0122,,Housekeeping supplies....................,age_1999.txt,
+1999,25-34,housing,12519.0,0.29477,0.34623,,Housing.....................................,age_1999.txt,
+1999,25-34,housing_other_ex_childcare,2085.0,0.04909,0.05766,,Housing - shelter - utilities - personal services,age_1999.txt,
+1999,25-34,income_before_taxes,42470.0,1.0,1.17457,,Income before taxes a/ ......................,age_1999.txt,
+1999,25-34,pensions_and_social_security,3195.0,0.07523,0.08836,,Pensions and Social Security.............,age_1999.txt,
+1999,25-34,personal_insurance_and_pensions,3433.0,0.08083,0.09494,,Personal insurance and pensions.............,age_1999.txt,
+1999,25-34,personal_services,573.0,0.01349,0.01585,,Personal services......................,age_1999.txt,
+1999,25-34,shelter,7612.0,0.17923,0.21052,,Shelter..................................,age_1999.txt,
+1999,25-34,total_expenditures,36158.0,0.85138,1.0,,Average annual expenditures..................,age_1999.txt,
+1999,25-34,transportation,7150.0,0.16835,0.19774,,Transportation..............................,age_1999.txt,
+1999,25-34,utilities,2249.0,0.05296,0.0622,,"Utilities, fuels, and public services....",age_1999.txt,
+1999,25-34,vehicle_insurance,705.0,0.0166,0.0195,,Vehicle insurance......................,age_1999.txt,
+1999,25-34,vehicle_purchases,3500.0,0.08241,0.0968,,Vehicle purchases (net outlay)...........,age_1999.txt,
+1999,35-44,education,637.0,0.01189,0.01489,,Education...................................,age_1999.txt,
+1999,35-44,food_at_home,3537.0,0.06601,0.08266,,Food at home.............................,age_1999.txt,
+1999,35-44,gasoline_and_motor_oil,1259.0,0.0235,0.02942,,Gasoline and motor oil...................,age_1999.txt,
+1999,35-44,health_care,1631.0,0.03044,0.03811,,Health care.................................,age_1999.txt,
+1999,35-44,health_insurance,746.0,0.01392,0.01743,,Health insurance.........................,age_1999.txt,
+1999,35-44,household_furnishings,1590.0,0.02968,0.03716,,Household furnishings and equipment......,age_1999.txt,
+1999,35-44,household_operations,830.0,0.01549,0.0194,,Household operations.....................,age_1999.txt,
+1999,35-44,housekeeping_supplies,604.0,0.01127,0.01411,,Housekeeping supplies....................,age_1999.txt,
+1999,35-44,housing,14215.0,0.26531,0.33219,,Housing.....................................,age_1999.txt,
+1999,35-44,housing_other_ex_childcare,2523.0,0.04709,0.05896,,Housing - shelter - utilities - personal services,age_1999.txt,
+1999,35-44,income_before_taxes,53579.0,1.0,1.25208,,Income before taxes a/ ......................,age_1999.txt,
+1999,35-44,pensions_and_social_security,4037.0,0.07535,0.09434,,Pensions and Social Security.............,age_1999.txt,
+1999,35-44,personal_insurance_and_pensions,4455.0,0.08315,0.10411,,Personal insurance and pensions.............,age_1999.txt,
+1999,35-44,personal_services,500.0,0.00933,0.01168,,Personal services......................,age_1999.txt,
+1999,35-44,shelter,8606.0,0.16062,0.20111,,Shelter..................................,age_1999.txt,
+1999,35-44,total_expenditures,42792.0,0.79867,1.0,,Average annual expenditures..................,age_1999.txt,
+1999,35-44,transportation,8041.0,0.15008,0.18791,,Transportation..............................,age_1999.txt,
+1999,35-44,utilities,2586.0,0.04827,0.06043,,"Utilities, fuels, and public services....",age_1999.txt,
+1999,35-44,vehicle_insurance,806.0,0.01504,0.01884,,Vehicle insurance......................,age_1999.txt,
+1999,35-44,vehicle_purchases,3807.0,0.07105,0.08897,,Vehicle purchases (net outlay)...........,age_1999.txt,
+2000,25-34,education,585.0,0.01286,0.01502,,Education...................................,age_2000.txt,
+2000,25-34,food_at_home,2951.0,0.06486,0.07577,,Food at home.............................,age_2000.txt,
+2000,25-34,gasoline_and_motor_oil,1341.0,0.02947,0.03443,,Gasoline and motor oil...................,age_2000.txt,
+2000,25-34,health_care,1256.0,0.02761,0.03225,,Health care.................................,age_2000.txt,
+2000,25-34,health_insurance,640.0,0.01407,0.01643,,Health insurance.........................,age_2000.txt,
+2000,25-34,household_furnishings,1495.0,0.03286,0.03839,,Household furnishings and equipment......,age_2000.txt,
+2000,25-34,household_operations,871.0,0.01914,0.02236,,Household operations.....................,age_2000.txt,
+2000,25-34,housekeeping_supplies,437.0,0.0096,0.01122,,Housekeeping supplies....................,age_2000.txt,
+2000,25-34,housing,13050.0,0.28683,0.33509,,Housing.....................................,age_2000.txt,
+2000,25-34,housing_other_ex_childcare,2163.0,0.04754,0.05554,,Housing - shelter - utilities - personal services,age_2000.txt,
+2000,25-34,income_before_taxes,45498.0,1.0,1.16826,,Income before taxes a/ ......................,age_2000.txt,
+2000,25-34,pensions_and_social_security,3373.0,0.07414,0.08661,,Pensions and Social Security.............,age_2000.txt,
+2000,25-34,personal_insurance_and_pensions,3614.0,0.07943,0.0928,,Personal insurance and pensions.............,age_2000.txt,
+2000,25-34,personal_services,641.0,0.01409,0.01646,,Personal services......................,age_2000.txt,
+2000,25-34,shelter,7905.0,0.17374,0.20298,,Shelter..................................,age_2000.txt,
+2000,25-34,total_expenditures,38945.0,0.85597,1.0,,Average annual expenditures..................,age_2000.txt,
+2000,25-34,transportation,8357.0,0.18368,0.21458,,Transportation..............................,age_2000.txt,
+2000,25-34,utilities,2341.0,0.05145,0.06011,,"Utilities, fuels, and public services....",age_2000.txt,
+2000,25-34,vehicle_insurance,774.0,0.01701,0.01987,,Vehicle insurance......................,age_2000.txt,
+2000,25-34,vehicle_purchases,4139.0,0.09097,0.10628,,Vehicle purchases (net outlay)...........,age_2000.txt,
+2000,35-44,education,615.0,0.01088,0.01362,,Education...................................,age_2000.txt,
+2000,35-44,food_at_home,3484.0,0.06166,0.07717,,Food at home.............................,age_2000.txt,
+2000,35-44,gasoline_and_motor_oil,1577.0,0.02791,0.03493,,Gasoline and motor oil...................,age_2000.txt,
+2000,35-44,health_care,1774.0,0.0314,0.03929,,Health care.................................,age_2000.txt,
+2000,35-44,health_insurance,850.0,0.01504,0.01883,,Health insurance.........................,age_2000.txt,
+2000,35-44,household_furnishings,1906.0,0.03373,0.04222,,Household furnishings and equipment......,age_2000.txt,
+2000,35-44,household_operations,896.0,0.01586,0.01985,,Household operations.....................,age_2000.txt,
+2000,35-44,housekeeping_supplies,570.0,0.01009,0.01262,,Housekeeping supplies....................,age_2000.txt,
+2000,35-44,housing,15111.0,0.26745,0.33469,,Housing.....................................,age_2000.txt,
+2000,35-44,housing_other_ex_childcare,2829.0,0.05007,0.06266,,Housing - shelter - utilities - personal services,age_2000.txt,
+2000,35-44,income_before_taxes,56500.0,1.0,1.25141,,Income before taxes a/ ......................,age_2000.txt,
+2000,35-44,pensions_and_social_security,4158.0,0.07359,0.0921,,Pensions and Social Security.............,age_2000.txt,
+2000,35-44,personal_insurance_and_pensions,4570.0,0.08088,0.10122,,Personal insurance and pensions.............,age_2000.txt,
+2000,35-44,personal_services,542.0,0.00959,0.012,,Personal services......................,age_2000.txt,
+2000,35-44,shelter,8930.0,0.15805,0.19779,,Shelter..................................,age_2000.txt,
+2000,35-44,total_expenditures,45149.0,0.7991,1.0,,Average annual expenditures..................,age_2000.txt,
+2000,35-44,transportation,8702.0,0.15402,0.19274,,Transportation..............................,age_2000.txt,
+2000,35-44,utilities,2810.0,0.04973,0.06224,,"Utilities, fuels, and public services....",age_2000.txt,
+2000,35-44,vehicle_insurance,884.0,0.01565,0.01958,,Vehicle insurance......................,age_2000.txt,
+2000,35-44,vehicle_purchases,3996.0,0.07073,0.08851,,Vehicle purchases (net outlay)...........,age_2000.txt,
+2001,25-34,education,477.0,0.00965,0.01209,,Education...................................,age_2001.txt,
+2001,25-34,food_at_home,2936.0,0.0594,0.07442,,Food at home.............................,age_2001.txt,
+2001,25-34,gasoline_and_motor_oil,1324.0,0.02679,0.03356,,Gasoline and motor oil...................,age_2001.txt,
+2001,25-34,health_care,1286.0,0.02602,0.0326,,Health care.................................,age_2001.txt,
+2001,25-34,health_insurance,695.0,0.01406,0.01762,,Health insurance.........................,age_2001.txt,
+2001,25-34,household_furnishings,1473.0,0.0298,0.03734,,Household furnishings and equipment......,age_2001.txt,
+2001,25-34,household_operations,775.0,0.01568,0.01964,,Household operations.....................,age_2001.txt,
+2001,25-34,housekeeping_supplies,430.0,0.0087,0.0109,,Housekeeping supplies....................,age_2001.txt,
+2001,25-34,housing,13828.0,0.27978,0.35051,,Housing.....................................,age_2001.txt,
+2001,25-34,housing_other_ex_childcare,2145.0,0.0434,0.05437,,Housing - shelter - utilities - personal services,age_2001.txt,
+2001,25-34,income_before_taxes,49424.0,1.0,1.25279,,Income before taxes a/ ......................,age_2001.txt,
+2001,25-34,pensions_and_social_security,3700.0,0.07486,0.09379,,Pensions and Social Security.............,age_2001.txt,
+2001,25-34,personal_insurance_and_pensions,3938.0,0.07968,0.09982,,Personal insurance and pensions.............,age_2001.txt,
+2001,25-34,personal_services,533.0,0.01078,0.01351,,Personal services......................,age_2001.txt,
+2001,25-34,shelter,8544.0,0.17287,0.21657,,Shelter..................................,age_2001.txt,
+2001,25-34,total_expenditures,39451.0,0.79822,1.0,,Average annual expenditures..................,age_2001.txt,
+2001,25-34,transportation,8173.0,0.16537,0.20717,,Transportation..............................,age_2001.txt,
+2001,25-34,utilities,2606.0,0.05273,0.06606,,"Utilities, fuels, and public services....",age_2001.txt,
+2001,25-34,vehicle_insurance,822.0,0.01663,0.02084,,Vehicle insurance......................,age_2001.txt,
+2001,25-34,vehicle_purchases,3920.0,0.07931,0.09936,,Vehicle purchases (net outlay)...........,age_2001.txt,
+2001,35-44,education,669.0,0.01136,0.01426,,Education...................................,age_2001.txt,
+2001,35-44,food_at_home,3589.0,0.06093,0.07651,,Food at home.............................,age_2001.txt,
+2001,35-44,gasoline_and_motor_oil,1518.0,0.02577,0.03236,,Gasoline and motor oil...................,age_2001.txt,
+2001,35-44,health_care,1879.0,0.0319,0.04006,,Health care.................................,age_2001.txt,
+2001,35-44,health_insurance,925.0,0.0157,0.01972,,Health insurance.........................,age_2001.txt,
+2001,35-44,household_furnishings,1712.0,0.02907,0.0365,,Household furnishings and equipment......,age_2001.txt,
+2001,35-44,household_operations,942.0,0.01599,0.02008,,Household operations.....................,age_2001.txt,
+2001,35-44,housekeeping_supplies,576.0,0.00978,0.01228,,Housekeeping supplies....................,age_2001.txt,
+2001,35-44,housing,15870.0,0.26943,0.33832,,Housing.....................................,age_2001.txt,
+2001,35-44,housing_other_ex_childcare,2694.0,0.04574,0.05743,,Housing - shelter - utilities - personal services,age_2001.txt,
+2001,35-44,income_before_taxes,58902.0,1.0,1.25569,,Income before taxes a/ ......................,age_2001.txt,
+2001,35-44,pensions_and_social_security,4548.0,0.07721,0.09696,,Pensions and Social Security.............,age_2001.txt,
+2001,35-44,personal_insurance_and_pensions,4971.0,0.08439,0.10597,,Personal insurance and pensions.............,age_2001.txt,
+2001,35-44,personal_services,536.0,0.0091,0.01143,,Personal services......................,age_2001.txt,
+2001,35-44,shelter,9529.0,0.16178,0.20314,,Shelter..................................,age_2001.txt,
+2001,35-44,total_expenditures,46908.0,0.79637,1.0,,Average annual expenditures..................,age_2001.txt,
+2001,35-44,transportation,9202.0,0.15623,0.19617,,Transportation..............................,age_2001.txt,
+2001,35-44,utilities,3111.0,0.05282,0.06632,,"Utilities, fuels, and public services....",age_2001.txt,
+2001,35-44,vehicle_insurance,885.0,0.01502,0.01887,,Vehicle insurance......................,age_2001.txt,
+2001,35-44,vehicle_purchases,4463.0,0.07577,0.09514,,Vehicle purchases (net outlay)...........,age_2001.txt,
+2002,25-34,education,571.0,0.01162,0.01416,,Education...................................,age_2002.txt,
+2002,25-34,food_at_home,3093.0,0.06295,0.07672,,Food at home.............................,age_2002.txt,
+2002,25-34,gasoline_and_motor_oil,1257.0,0.02558,0.03118,,Gasoline and motor oil...................,age_2002.txt,
+2002,25-34,health_care,1417.0,0.02884,0.03515,,Health care.................................,age_2002.txt,
+2002,25-34,health_insurance,762.0,0.01551,0.0189,,Health insurance.........................,age_2002.txt,
+2002,25-34,household_furnishings,1469.0,0.0299,0.03644,,Household furnishings and equipment......,age_2002.txt,
+2002,25-34,household_operations,895.0,0.01822,0.0222,,Household operations.....................,age_2002.txt,
+2002,25-34,housekeeping_supplies,389.0,0.00792,0.00965,,Housekeeping supplies....................,age_2002.txt,
+2002,25-34,housing,13727.0,0.27938,0.34047,,Housing.....................................,age_2002.txt,
+2002,25-34,housing_other_ex_childcare,2104.0,0.04282,0.05219,,Housing - shelter - utilities - personal services,age_2002.txt,
+2002,25-34,income_before_taxes,49133.0,1.0,1.21864,,Income before taxes a/ ......................,age_2002.txt,
+2002,25-34,pensions_and_social_security,3742.0,0.07616,0.09281,,Pensions and Social Security.............,age_2002.txt,
+2002,25-34,personal_insurance_and_pensions,3972.0,0.08084,0.09852,,Personal insurance and pensions.............,age_2002.txt,
+2002,25-34,personal_services,650.0,0.01323,0.01612,,Personal services......................,age_2002.txt,
+2002,25-34,shelter,8470.0,0.17239,0.21008,,Shelter..................................,age_2002.txt,
+2002,25-34,total_expenditures,40318.0,0.82059,1.0,,Average annual expenditures..................,age_2002.txt,
+2002,25-34,transportation,8423.0,0.17143,0.20891,,Transportation..............................,age_2002.txt,
+2002,25-34,utilities,2503.0,0.05094,0.06208,,"Utilities, fuels, and public services....",age_2002.txt,
+2002,25-34,vehicle_insurance,872.0,0.01775,0.02163,,Vehicle insurance......................,age_2002.txt,
+2002,25-34,vehicle_purchases,4269.0,0.08689,0.10588,,Vehicle purchases (net outlay)...........,age_2002.txt,
+2002,35-44,education,738.0,0.01199,0.01527,,Education...................................,age_2002.txt,
+2002,35-44,food_at_home,3601.0,0.05852,0.07451,,Food at home.............................,age_2002.txt,
+2002,35-44,gasoline_and_motor_oil,1473.0,0.02394,0.03048,,Gasoline and motor oil...................,age_2002.txt,
+2002,35-44,health_care,1980.0,0.03218,0.04097,,Health care.................................,age_2002.txt,
+2002,35-44,health_insurance,1023.0,0.01663,0.02117,,Health insurance.........................,age_2002.txt,
+2002,35-44,household_furnishings,1823.0,0.02963,0.03772,,Household furnishings and equipment......,age_2002.txt,
+2002,35-44,household_operations,1010.0,0.01641,0.0209,,Household operations.....................,age_2002.txt,
+2002,35-44,housekeeping_supplies,589.0,0.00957,0.01219,,Housekeeping supplies....................,age_2002.txt,
+2002,35-44,housing,16350.0,0.26572,0.3383,,Housing.....................................,age_2002.txt,
+2002,35-44,housing_other_ex_childcare,2842.0,0.04619,0.0588,,Housing - shelter - utilities - personal services,age_2002.txt,
+2002,35-44,income_before_taxes,61532.0,1.0,1.27316,,Income before taxes a/ ......................,age_2002.txt,
+2002,35-44,pensions_and_social_security,4774.0,0.07759,0.09878,,Pensions and Social Security.............,age_2002.txt,
+2002,35-44,personal_insurance_and_pensions,5183.0,0.08423,0.10724,,Personal insurance and pensions.............,age_2002.txt,
+2002,35-44,personal_services,580.0,0.00943,0.012,,Personal services......................,age_2002.txt,
+2002,35-44,shelter,9902.0,0.16092,0.20488,,Shelter..................................,age_2002.txt,
+2002,35-44,total_expenditures,48330.0,0.78544,1.0,,Average annual expenditures..................,age_2002.txt,
+2002,35-44,transportation,9400.0,0.15277,0.1945,,Transportation..............................,age_2002.txt,
+2002,35-44,utilities,3026.0,0.04918,0.06261,,"Utilities, fuels, and public services....",age_2002.txt,
+2002,35-44,vehicle_insurance,987.0,0.01604,0.02042,,Vehicle insurance......................,age_2002.txt,
+2002,35-44,vehicle_purchases,4592.0,0.07463,0.09501,,Vehicle purchases (net outlay)...........,age_2002.txt,
+2003,25-34,education,684.0,0.01357,0.01688,,Education...................................,age_2003.txt,
+2003,25-34,food_at_home,2976.0,0.05906,0.07344,,Food at home.............................,age_2003.txt,
+2003,25-34,gasoline_and_motor_oil,1388.0,0.02755,0.03425,,Gasoline and motor oil...................,age_2003.txt,
+2003,25-34,health_care,1468.0,0.02913,0.03622,,Health care.................................,age_2003.txt,
+2003,25-34,health_insurance,810.0,0.01607,0.01999,,Health insurance.........................,age_2003.txt,
+2003,25-34,household_furnishings,1571.0,0.03118,0.03877,,Household furnishings and equipment......,age_2003.txt,
+2003,25-34,household_operations,872.0,0.01731,0.02152,,Household operations.....................,age_2003.txt,
+2003,25-34,housekeeping_supplies,455.0,0.00903,0.01123,,Housekeeping supplies....................,age_2003.txt,
+2003,25-34,housing,14392.0,0.28562,0.35514,,Housing.....................................,age_2003.txt,
+2003,25-34,housing_other_ex_childcare,2326.0,0.04616,0.0574,,Housing - shelter - utilities - personal services,age_2003.txt,
+2003,25-34,income_before_taxes,50389.0,1.0,1.24341,,Income before taxes a/ ......................,age_2003.txt,
+2003,25-34,pensions_and_social_security,3937.0,0.07813,0.09715,,Pensions and Social Security.............,age_2003.txt,
+2003,25-34,personal_insurance_and_pensions,4137.0,0.0821,0.10209,,Personal insurance and pensions.............,age_2003.txt,
+2003,25-34,personal_services,571.0,0.01133,0.01409,,Personal services......................,age_2003.txt,
+2003,25-34,shelter,8915.0,0.17692,0.21999,,Shelter..................................,age_2003.txt,
+2003,25-34,total_expenditures,40525.0,0.80424,1.0,,Average annual expenditures..................,age_2003.txt,
+2003,25-34,transportation,8106.0,0.16087,0.20002,,Transportation..............................,age_2003.txt,
+2003,25-34,utilities,2580.0,0.0512,0.06366,,"Utilities, fuels, and public services....",age_2003.txt,
+2003,25-34,vehicle_insurance,910.0,0.01806,0.02246,,Vehicle insurance......................,age_2003.txt,
+2003,25-34,vehicle_purchases,3932.0,0.07803,0.09703,,Vehicle purchases (net outlay)...........,age_2003.txt,
+2003,35-44,education,694.0,0.01136,0.01471,,Education...................................,age_2003.txt,
+2003,35-44,food_at_home,3600.0,0.05893,0.07631,,Food at home.............................,age_2003.txt,
+2003,35-44,gasoline_and_motor_oil,1582.0,0.0259,0.03353,,Gasoline and motor oil...................,age_2003.txt,
+2003,35-44,health_care,2105.0,0.03446,0.04462,,Health care.................................,age_2003.txt,
+2003,35-44,health_insurance,1109.0,0.01815,0.02351,,Health insurance.........................,age_2003.txt,
+2003,35-44,household_furnishings,1731.0,0.02833,0.03669,,Household furnishings and equipment......,age_2003.txt,
+2003,35-44,household_operations,949.0,0.01553,0.02012,,Household operations.....................,age_2003.txt,
+2003,35-44,housekeeping_supplies,597.0,0.00977,0.01266,,Housekeeping supplies....................,age_2003.txt,
+2003,35-44,housing,16098.0,0.26351,0.34124,,Housing.....................................,age_2003.txt,
+2003,35-44,housing_other_ex_childcare,2757.0,0.04513,0.05844,,Housing - shelter - utilities - personal services,age_2003.txt,
+2003,35-44,income_before_taxes,61091.0,1.0,1.29499,,Income before taxes a/ ......................,age_2003.txt,
+2003,35-44,pensions_and_social_security,4814.0,0.0788,0.10205,,Pensions and Social Security.............,age_2003.txt,
+2003,35-44,personal_insurance_and_pensions,5196.0,0.08505,0.11014,,Personal insurance and pensions.............,age_2003.txt,
+2003,35-44,personal_services,521.0,0.00853,0.01104,,Personal services......................,age_2003.txt,
+2003,35-44,shelter,9678.0,0.15842,0.20515,,Shelter..................................,age_2003.txt,
+2003,35-44,total_expenditures,47175.0,0.77221,1.0,,Average annual expenditures..................,age_2003.txt,
+2003,35-44,transportation,8892.0,0.14555,0.18849,,Transportation..............................,age_2003.txt,
+2003,35-44,utilities,3142.0,0.05143,0.0666,,"Utilities, fuels, and public services....",age_2003.txt,
+2003,35-44,vehicle_insurance,997.0,0.01632,0.02113,,Vehicle insurance......................,age_2003.txt,
+2003,35-44,vehicle_purchases,4255.0,0.06965,0.0902,,Vehicle purchases (net outlay)...........,age_2003.txt,
+2004,25-34,education,726.0,0.01383,0.017,,Education........................................,age_2004.txt,
+2004,25-34,food_at_home,3155.0,0.06011,0.07389,,Food at home....................................,age_2004.txt,
+2004,25-34,gasoline_and_motor_oil,1679.0,0.03199,0.03932,,Gasoline and motor oil..........................,age_2004.txt,
+2004,25-34,health_care,1519.0,0.02894,0.03557,,Health care......................................,age_2004.txt,
+2004,25-34,health_insurance,842.0,0.01604,0.01972,,Health insurance................................,age_2004.txt,
+2004,25-34,household_furnishings,1548.0,0.02949,0.03625,,Household furnishings and equipment.............,age_2004.txt,
+2004,25-34,household_operations,915.0,0.01743,0.02143,,Household operations............................,age_2004.txt,
+2004,25-34,housekeeping_supplies,499.0,0.00951,0.01169,,Housekeeping supplies...........................,age_2004.txt,
+2004,25-34,housing,14379.0,0.27397,0.33674,,Housing..........................................,age_2004.txt,
+2004,25-34,housing_other_ex_childcare,2379.0,0.04533,0.05571,,Housing - shelter - utilities - personal services,age_2004.txt,
+2004,25-34,income_before_taxes,52484.0,1.0,1.2291,,Income before taxes .............................,age_2004.txt,
+2004,25-34,pensions_and_social_security,4529.0,0.08629,0.10606,,Pensions and Social Security....................,age_2004.txt,
+2004,25-34,personal_insurance_and_pensions,4765.0,0.09079,0.11159,,Personal insurance and pensions..................,age_2004.txt,
+2004,25-34,personal_services,584.0,0.01113,0.01368,,Personal services..............................,age_2004.txt,
+2004,25-34,shelter,8729.0,0.16632,0.20442,,Shelter.........................................,age_2004.txt,
+2004,25-34,total_expenditures,42701.0,0.8136,1.0,,Average annual expenditures.......................,age_2004.txt,
+2004,25-34,transportation,8485.0,0.16167,0.19871,,Transportation...................................,age_2004.txt,
+2004,25-34,utilities,2687.0,0.0512,0.06293,,"Utilities, fuels, and public services...........",age_2004.txt,
+2004,25-34,vehicle_insurance,944.0,0.01799,0.02211,,Vehicle insurance..............................,age_2004.txt,
+2004,25-34,vehicle_purchases,4033.0,0.07684,0.09445,,Vehicle purchases (net outlay)..................,age_2004.txt,
+2004,35-44,education,786.0,0.012,0.01559,,Education........................................,age_2004.txt,
+2004,35-44,food_at_home,3897.0,0.05948,0.07732,,Food at home....................................,age_2004.txt,
+2004,35-44,gasoline_and_motor_oil,1877.0,0.02865,0.03724,,Gasoline and motor oil..........................,age_2004.txt,
+2004,35-44,health_care,2263.0,0.03454,0.0449,,Health care......................................,age_2004.txt,
+2004,35-44,health_insurance,1199.0,0.0183,0.02379,,Health insurance................................,age_2004.txt,
+2004,35-44,household_furnishings,1960.0,0.02992,0.03889,,Household furnishings and equipment.............,age_2004.txt,
+2004,35-44,household_operations,992.0,0.01514,0.01968,,Household operations............................,age_2004.txt,
+2004,35-44,housekeeping_supplies,677.0,0.01033,0.01343,,Housekeeping supplies...........................,age_2004.txt,
+2004,35-44,housing,16794.0,0.25634,0.3332,,Housing..........................................,age_2004.txt,
+2004,35-44,housing_other_ex_childcare,3061.0,0.04672,0.06073,,Housing - shelter - utilities - personal services,age_2004.txt,
+2004,35-44,income_before_taxes,65515.0,1.0,1.29985,,Income before taxes .............................,age_2004.txt,
+2004,35-44,pensions_and_social_security,5881.0,0.08977,0.11668,,Pensions and Social Security....................,age_2004.txt,
+2004,35-44,personal_insurance_and_pensions,6273.0,0.09575,0.12446,,Personal insurance and pensions..................,age_2004.txt,
+2004,35-44,personal_services,568.0,0.00867,0.01127,,Personal services..............................,age_2004.txt,
+2004,35-44,shelter,9856.0,0.15044,0.19555,,Shelter.........................................,age_2004.txt,
+2004,35-44,total_expenditures,50402.0,0.76932,1.0,,Average annual expenditures.......................,age_2004.txt,
+2004,35-44,transportation,9183.0,0.14017,0.1822,,Transportation...................................,age_2004.txt,
+2004,35-44,utilities,3309.0,0.05051,0.06565,,"Utilities, fuels, and public services...........",age_2004.txt,
+2004,35-44,vehicle_insurance,1068.0,0.0163,0.02119,,Vehicle insurance..............................,age_2004.txt,
+2004,35-44,vehicle_purchases,4190.0,0.06395,0.08313,,Vehicle purchases (net outlay)..................,age_2004.txt,
+2005,25-34,education,779.0,0.01415,0.01728,,Education,age_2005.xls,Table 3. age
+2005,25-34,food_at_home,2945.0,0.05348,0.06535,,Food at home,age_2005.xls,Table 3. age
+2005,25-34,gasoline_and_motor_oil,2123.0,0.03855,0.04711,,Gasoline and motor oil,age_2005.xls,Table 3. age
+2005,25-34,health_care,1522.0,0.02764,0.03377,,Healthcare,age_2005.xls,Table 3. age
+2005,25-34,health_insurance,822.0,0.01493,0.01824,,Health insurance,age_2005.xls,Table 3. age
+2005,25-34,household_furnishings,1608.0,0.0292,0.03568,,Household furnishings and equipment,age_2005.xls,Table 3. age
+2005,25-34,household_operations,1004.0,0.01823,0.02228,,Household operations,age_2005.xls,Table 3. age
+2005,25-34,housekeeping_supplies,504.0,0.00915,0.01118,,Housekeeping supplies,age_2005.xls,Table 3. age
+2005,25-34,housing,15516.0,0.28177,0.34428,,Housing,age_2005.xls,Table 3. age
+2005,25-34,housing_other_ex_childcare,2465.0,0.04476,0.0547,,Housing - shelter - utilities - personal services,age_2005.xls,Table 3. age
+2005,25-34,income_before_taxes,55066.0,1.0,1.22184,,Income before taxes,age_2005.xls,Table 3. age
+2005,25-34,pensions_and_social_security,4903.0,0.08904,0.10879,,Pensions and Social Security,age_2005.xls,Table 3. age
+2005,25-34,personal_insurance_and_pensions,5123.0,0.09303,0.11367,,Personal insurance and pensions,age_2005.xls,Table 3. age
+2005,25-34,personal_services,651.0,0.01182,0.01444,,Personal services,age_2005.xls,Table 3. age
+2005,25-34,shelter,9491.0,0.17236,0.21059,,Shelter,age_2005.xls,Table 3. age
+2005,25-34,total_expenditures,45068.0,0.81844,1.0,,Average annual expenditures,age_2005.xls,Table 3. age
+2005,25-34,transportation,8798.0,0.15977,0.19522,,Transportation,age_2005.xls,Table 3. age
+2005,25-34,utilities,2909.0,0.05283,0.06455,,"Utilities, fuels, and public services",age_2005.xls,Table 3. age
+2005,25-34,vehicle_insurance,888.0,0.01613,0.0197,,Vehicle insurance,age_2005.xls,Table 3. age
+2005,25-34,vehicle_purchases,3949.0,0.07171,0.08762,,Vehicle purchases (net outlay),age_2005.xls,Table 3. age
+2005,35-44,education,931.0,0.01281,0.01687,,Education,age_2005.xls,Table 3. age
+2005,35-44,food_at_home,4121.0,0.05669,0.07467,,Food at home,age_2005.xls,Table 3. age
+2005,35-44,gasoline_and_motor_oil,2379.0,0.03272,0.04311,,Gasoline and motor oil,age_2005.xls,Table 3. age
+2005,35-44,health_care,2272.0,0.03125,0.04117,,Healthcare,age_2005.xls,Table 3. age
+2005,35-44,health_insurance,1160.0,0.01596,0.02102,,Health insurance,age_2005.xls,Table 3. age
+2005,35-44,household_furnishings,2216.0,0.03048,0.04015,,Household furnishings and equipment,age_2005.xls,Table 3. age
+2005,35-44,household_operations,1145.0,0.01575,0.02075,,Household operations,age_2005.xls,Table 3. age
+2005,35-44,housekeeping_supplies,716.0,0.00985,0.01297,,Housekeeping supplies,age_2005.xls,Table 3. age
+2005,35-44,housing,18482.0,0.25423,0.33488,,Housing,age_2005.xls,Table 3. age
+2005,35-44,housing_other_ex_childcare,3412.0,0.04693,0.06182,,Housing - shelter - utilities - personal services,age_2005.xls,Table 3. age
+2005,35-44,income_before_taxes,72699.0,1.0,1.31725,,Income before taxes,age_2005.xls,Table 3. age
+2005,35-44,pensions_and_social_security,6532.0,0.08985,0.11835,,Pensions and Social Security,age_2005.xls,Table 3. age
+2005,35-44,personal_insurance_and_pensions,6929.0,0.09531,0.12555,,Personal insurance and pensions,age_2005.xls,Table 3. age
+2005,35-44,personal_services,666.0,0.00916,0.01207,,Personal services,age_2005.xls,Table 3. age
+2005,35-44,shelter,10835.0,0.14904,0.19632,,Shelter,age_2005.xls,Table 3. age
+2005,35-44,total_expenditures,55190.0,0.75916,1.0,,Average annual expenditures,age_2005.xls,Table 3. age
+2005,35-44,transportation,9945.0,0.1368,0.1802,,Transportation,age_2005.xls,Table 3. age
+2005,35-44,utilities,3569.0,0.04909,0.06467,,"Utilities, fuels, and public services",age_2005.xls,Table 3. age
+2005,35-44,vehicle_insurance,1008.0,0.01387,0.01826,,Vehicle insurance,age_2005.xls,Table 3. age
+2005,35-44,vehicle_purchases,4407.0,0.06062,0.07985,,Vehicle purchases (net outlay),age_2005.xls,Table 3. age
+2006,25-34,education,710.0,0.01241,0.01492,,Education,age_2006.xls,Table 3. age
+2006,25-34,food_at_home,3186.0,0.05569,0.06696,,Food at home,age_2006.xls,Table 3. age
+2006,25-34,gasoline_and_motor_oil,2346.0,0.04101,0.0493,,Gasoline and motor oil,age_2006.xls,Table 3. age
+2006,25-34,health_care,1652.0,0.02888,0.03472,,Healthcare,age_2006.xls,Table 3. age
+2006,25-34,health_insurance,883.0,0.01543,0.01856,,Health insurance,age_2006.xls,Table 3. age
+2006,25-34,household_furnishings,1660.0,0.02902,0.03489,,Household furnishings and equipment,age_2006.xls,Table 3. age
+2006,25-34,household_operations,1130.0,0.01975,0.02375,,Household operations,age_2006.xls,Table 3. age
+2006,25-34,housekeeping_supplies,531.0,0.00928,0.01116,,Housekeeping supplies,age_2006.xls,Table 3. age
+2006,25-34,housing,17139.0,0.29959,0.3602,,Housing,age_2006.xls,Table 3. age
+2006,25-34,housing_other_ex_childcare,2615.0,0.04571,0.05496,,Housing - shelter - utilities - personal services,age_2006.xls,Table 3. age
+2006,25-34,income_before_taxes,57208.0,1.0,1.2023,,Income before taxes,age_2006.xls,Table 3. age
+2006,25-34,pensions_and_social_security,5079.0,0.08878,0.10674,,Pensions and Social Security,age_2006.xls,Table 3. age
+2006,25-34,personal_insurance_and_pensions,5252.0,0.09181,0.11038,,Personal insurance and pensions,age_2006.xls,Table 3. age
+2006,25-34,personal_services,706.0,0.01234,0.01484,,Personal services,age_2006.xls,Table 3. age
+2006,25-34,shelter,10725.0,0.18747,0.2254,,Shelter,age_2006.xls,Table 3. age
+2006,25-34,total_expenditures,47582.0,0.83174,1.0,,Average annual expenditures,age_2006.xls,Table 3. age
+2006,25-34,transportation,9047.0,0.15814,0.19013,,Transportation,age_2006.xls,Table 3. age
+2006,25-34,utilities,3093.0,0.05407,0.065,,"Utilities, fuels, and public services",age_2006.xls,Table 3. age
+2006,25-34,vehicle_insurance,822.0,0.01437,0.01728,,Vehicle insurance,age_2006.xls,Table 3. age
+2006,25-34,vehicle_purchases,3912.0,0.06838,0.08222,,Vehicle purchases (net outlay),age_2006.xls,Table 3. age
+2006,35-44,education,857.0,0.01133,0.01491,,Education,age_2006.xls,Table 3. age
+2006,35-44,food_at_home,4128.0,0.05459,0.07182,,Food at home,age_2006.xls,Table 3. age
+2006,35-44,gasoline_and_motor_oil,2636.0,0.03486,0.04586,,Gasoline and motor oil,age_2006.xls,Table 3. age
+2006,35-44,health_care,2284.0,0.03021,0.03974,,Healthcare,age_2006.xls,Table 3. age
+2006,35-44,health_insurance,1214.0,0.01606,0.02112,,Health insurance,age_2006.xls,Table 3. age
+2006,35-44,household_furnishings,1864.0,0.02465,0.03243,,Household furnishings and equipment,age_2006.xls,Table 3. age
+2006,35-44,household_operations,1380.0,0.01825,0.02401,,Household operations,age_2006.xls,Table 3. age
+2006,35-44,housekeeping_supplies,761.0,0.01006,0.01324,,Housekeeping supplies,age_2006.xls,Table 3. age
+2006,35-44,housing,20303.0,0.26851,0.35324,,Housing,age_2006.xls,Table 3. age
+2006,35-44,housing_other_ex_childcare,3193.0,0.04223,0.05555,,Housing - shelter - utilities - personal services,age_2006.xls,Table 3. age
+2006,35-44,income_before_taxes,75613.0,1.0,1.31556,,Income before taxes,age_2006.xls,Table 3. age
+2006,35-44,pensions_and_social_security,6726.0,0.08895,0.11702,,Pensions and Social Security,age_2006.xls,Table 3. age
+2006,35-44,personal_insurance_and_pensions,7090.0,0.09377,0.12336,,Personal insurance and pensions,age_2006.xls,Table 3. age
+2006,35-44,personal_services,811.0,0.01073,0.01411,,Personal services,age_2006.xls,Table 3. age
+2006,35-44,shelter,12445.0,0.16459,0.21653,,Shelter,age_2006.xls,Table 3. age
+2006,35-44,total_expenditures,57476.0,0.76013,1.0,,Average annual expenditures,age_2006.xls,Table 3. age
+2006,35-44,transportation,9977.0,0.13195,0.17359,,Transportation,age_2006.xls,Table 3. age
+2006,35-44,utilities,3854.0,0.05097,0.06705,,"Utilities, fuels, and public services",age_2006.xls,Table 3. age
+2006,35-44,vehicle_insurance,976.0,0.01291,0.01698,,Vehicle insurance,age_2006.xls,Table 3. age
+2006,35-44,vehicle_purchases,4057.0,0.05365,0.07059,,Vehicle purchases (net outlay),age_2006.xls,Table 3. age
+2007,25-34,education,604.0,0.01055,0.01271,,Education,age_2007.xls,Table 3. age
+2007,25-34,food_at_home,3210.0,0.05606,0.06756,,Food at home,age_2007.xls,Table 3. age
+2007,25-34,gasoline_and_motor_oil,2446.0,0.04272,0.05148,,Gasoline and motor oil,age_2007.xls,Table 3. age
+2007,25-34,health_care,1740.0,0.03039,0.03662,,Healthcare,age_2007.xls,Table 3. age
+2007,25-34,health_insurance,918.0,0.01603,0.01932,,Health insurance,age_2007.xls,Table 3. age
+2007,25-34,household_furnishings,2034.0,0.03552,0.04281,,Household furnishings and equipment,age_2007.xls,Table 3. age
+2007,25-34,household_operations,1175.0,0.02052,0.02473,,Household operations,age_2007.xls,Table 3. age
+2007,25-34,housekeeping_supplies,522.0,0.00912,0.01099,,Housekeeping supplies,age_2007.xls,Table 3. age
+2007,25-34,housing,17329.0,0.30266,0.36474,,Housing,age_2007.xls,Table 3. age
+2007,25-34,housing_other_ex_childcare,2950.0,0.05152,0.06209,,Housing - shelter - utilities - personal services,age_2007.xls,Table 3. age
+2007,25-34,income_before_taxes,57256.0,1.0,1.20514,,Income before taxes,age_2007.xls,Table 3. age
+2007,25-34,pensions_and_social_security,4995.0,0.08724,0.10514,,Pensions and Social Security,age_2007.xls,Table 3. age
+2007,25-34,personal_insurance_and_pensions,5159.0,0.0901,0.10859,,Personal insurance and pensions,age_2007.xls,Table 3. age
+2007,25-34,personal_services,780.0,0.01362,0.01642,,Personal services,age_2007.xls,Table 3. age
+2007,25-34,shelter,10536.0,0.18402,0.22176,,Shelter,age_2007.xls,Table 3. age
+2007,25-34,total_expenditures,47510.0,0.82978,1.0,,Average annual expenditures,age_2007.xls,Table 3. age
+2007,25-34,transportation,9065.0,0.15832,0.1908,,Transportation,age_2007.xls,Table 3. age
+2007,25-34,utilities,3063.0,0.0535,0.06447,,"Utilities, fuels, and public services",age_2007.xls,Table 3. age
+2007,25-34,vehicle_insurance,802.0,0.01401,0.01688,,Vehicle insurance,age_2007.xls,Table 3. age
+2007,25-34,vehicle_purchases,3930.0,0.06864,0.08272,,Vehicle purchases (net outlay),age_2007.xls,Table 3. age
+2007,35-44,education,819.0,0.0107,0.0139,,Education,age_2007.xls,Table 3. age
+2007,35-44,food_at_home,4125.0,0.05389,0.06999,,Food at home,age_2007.xls,Table 3. age
+2007,35-44,gasoline_and_motor_oil,2870.0,0.0375,0.0487,,Gasoline and motor oil,age_2007.xls,Table 3. age
+2007,35-44,health_care,2315.0,0.03025,0.03928,,Healthcare,age_2007.xls,Table 3. age
+2007,35-44,health_insurance,1269.0,0.01658,0.02153,,Health insurance,age_2007.xls,Table 3. age
+2007,35-44,household_furnishings,2198.0,0.02872,0.0373,,Household furnishings and equipment,age_2007.xls,Table 3. age
+2007,35-44,household_operations,1422.0,0.01858,0.02413,,Household operations,age_2007.xls,Table 3. age
+2007,35-44,housekeeping_supplies,646.0,0.00844,0.01096,,Housekeeping supplies,age_2007.xls,Table 3. age
+2007,35-44,housing,20952.0,0.27374,0.35552,,Housing,age_2007.xls,Table 3. age
+2007,35-44,housing_other_ex_childcare,3422.0,0.04471,0.05806,,Housing - shelter - utilities - personal services,age_2007.xls,Table 3. age
+2007,35-44,income_before_taxes,76540.0,1.0,1.29874,,Income before taxes,age_2007.xls,Table 3. age
+2007,35-44,pensions_and_social_security,6694.0,0.08746,0.11358,,Pensions and Social Security,age_2007.xls,Table 3. age
+2007,35-44,personal_insurance_and_pensions,6980.0,0.09119,0.11844,,Personal insurance and pensions,age_2007.xls,Table 3. age
+2007,35-44,personal_services,844.0,0.01103,0.01432,,Personal services,age_2007.xls,Table 3. age
+2007,35-44,shelter,12758.0,0.16668,0.21648,,Shelter,age_2007.xls,Table 3. age
+2007,35-44,total_expenditures,58934.0,0.76998,1.0,,Average annual expenditures,age_2007.xls,Table 3. age
+2007,35-44,transportation,10558.0,0.13794,0.17915,,Transportation,age_2007.xls,Table 3. age
+2007,35-44,utilities,3928.0,0.05132,0.06665,,"Utilities, fuels, and public services",age_2007.xls,Table 3. age
+2007,35-44,vehicle_insurance,1173.0,0.01533,0.0199,,Vehicle insurance,age_2007.xls,Table 3. age
+2007,35-44,vehicle_purchases,4183.0,0.05465,0.07098,,Vehicle purchases (net outlay),age_2007.xls,Table 3. age
+2008,25-34,education,759.0,0.01268,0.01576,,Education,age_2008.xls,Table 3. age
+2008,25-34,food_at_home,3393.0,0.05667,0.07045,,Food at home,age_2008.xls,Table 3. age
+2008,25-34,gasoline_and_motor_oil,2754.0,0.04599,0.05719,,Gasoline and motor oil,age_2008.xls,Table 3. age
+2008,25-34,health_care,1737.0,0.02901,0.03607,,Healthcare,age_2008.xls,Table 3. age
+2008,25-34,health_insurance,983.0,0.01642,0.02041,,Health insurance,age_2008.xls,Table 3. age
+2008,25-34,household_furnishings,1499.0,0.02503,0.03113,,Household furnishings and equipment,age_2008.xls,Table 3. age
+2008,25-34,household_operations,1137.0,0.01899,0.02361,,Household operations,age_2008.xls,Table 3. age
+2008,25-34,housekeeping_supplies,594.0,0.00992,0.01233,,Housekeeping supplies,age_2008.xls,Table 3. age
+2008,25-34,housing,17318.0,0.28922,0.3596,,Housing,age_2008.xls,Table 3. age
+2008,25-34,housing_other_ex_childcare,2510.0,0.04192,0.05212,,Housing - shelter - utilities - personal services,age_2008.xls,Table 3. age
+2008,25-34,income_before_taxes,59878.0,1.0,1.24334,,Income before taxes,age_2008.xls,Table 3. age
+2008,25-34,pensions_and_social_security,5354.0,0.08942,0.11117,,Pensions and Social Security,age_2008.xls,Table 3. age
+2008,25-34,personal_insurance_and_pensions,5510.0,0.09202,0.11441,,Personal insurance and pensions,age_2008.xls,Table 3. age
+2008,25-34,personal_services,721.0,0.01204,0.01497,,Personal services,age_2008.xls,Table 3. age
+2008,25-34,shelter,10935.0,0.18262,0.22706,,Shelter,age_2008.xls,Table 3. age
+2008,25-34,total_expenditures,48159.0,0.80429,1.0,,Average annual expenditures,age_2008.xls,Table 3. age
+2008,25-34,transportation,8699.0,0.14528,0.18063,,Transportation,age_2008.xls,Table 3. age
+2008,25-34,utilities,3152.0,0.05264,0.06545,,"Utilities, fuels, and public services",age_2008.xls,Table 3. age
+2008,25-34,vehicle_insurance,856.0,0.0143,0.01777,,Vehicle insurance,age_2008.xls,Table 3. age
+2008,25-34,vehicle_purchases,3149.0,0.05259,0.06539,,Vehicle purchases (net outlay),age_2008.xls,Table 3. age
+2008,35-44,education,953.0,0.01228,0.01621,,Education,age_2008.xls,Table 3. age
+2008,35-44,food_at_home,4509.0,0.05812,0.07667,,Food at home,age_2008.xls,Table 3. age
+2008,35-44,gasoline_and_motor_oil,3347.0,0.04314,0.05691,,Gasoline and motor oil,age_2008.xls,Table 3. age
+2008,35-44,health_care,2499.0,0.03221,0.04249,,Healthcare,age_2008.xls,Table 3. age
+2008,35-44,health_insurance,1341.0,0.01728,0.0228,,Health insurance,age_2008.xls,Table 3. age
+2008,35-44,household_furnishings,1789.0,0.02306,0.03042,,Household furnishings and equipment,age_2008.xls,Table 3. age
+2008,35-44,household_operations,1376.0,0.01774,0.0234,,Household operations,age_2008.xls,Table 3. age
+2008,35-44,housekeeping_supplies,664.0,0.00856,0.01129,,Housekeeping supplies,age_2008.xls,Table 3. age
+2008,35-44,housing,20649.0,0.26616,0.35113,,Housing,age_2008.xls,Table 3. age
+2008,35-44,housing_other_ex_childcare,3064.0,0.03949,0.0521,,Housing - shelter - utilities - personal services,age_2008.xls,Table 3. age
+2008,35-44,income_before_taxes,77582.0,1.0,1.31924,,Income before taxes,age_2008.xls,Table 3. age
+2008,35-44,pensions_and_social_security,6881.0,0.08869,0.11701,,Pensions and Social Security,age_2008.xls,Table 3. age
+2008,35-44,personal_insurance_and_pensions,7165.0,0.09235,0.12184,,Personal insurance and pensions,age_2008.xls,Table 3. age
+2008,35-44,personal_services,766.0,0.00987,0.01303,,Personal services,age_2008.xls,Table 3. age
+2008,35-44,shelter,12689.0,0.16356,0.21577,,Shelter,age_2008.xls,Table 3. age
+2008,35-44,total_expenditures,58808.0,0.75801,1.0,,Average annual expenditures,age_2008.xls,Table 3. age
+2008,35-44,transportation,9797.0,0.12628,0.16659,,Transportation,age_2008.xls,Table 3. age
+2008,35-44,utilities,4130.0,0.05323,0.07023,,"Utilities, fuels, and public services",age_2008.xls,Table 3. age
+2008,35-44,vehicle_insurance,1100.0,0.01418,0.0187,,Vehicle insurance,age_2008.xls,Table 3. age
+2008,35-44,vehicle_purchases,3122.0,0.04024,0.05309,,Vehicle purchases (net outlay),age_2008.xls,Table 3. age
+2009,25-34,education,808.0,0.01371,0.01738,,Education,age_2009.xls,Table 3. age
+2009,25-34,food_at_home,3478.0,0.059,0.07481,,Food at home,age_2009.xls,Table 3. age
+2009,25-34,gasoline_and_motor_oil,2071.0,0.03513,0.04454,,Gasoline and motor oil,age_2009.xls,Table 3. age
+2009,25-34,health_care,1805.0,0.03062,0.03882,,Healthcare,age_2009.xls,Table 3. age
+2009,25-34,health_insurance,1083.0,0.01837,0.02329,,Health insurance,age_2009.xls,Table 3. age
+2009,25-34,household_furnishings,1416.0,0.02402,0.03046,,Household furnishings and equipment,age_2009.xls,Table 3. age
+2009,25-34,household_operations,1231.0,0.02088,0.02648,,Household operations,age_2009.xls,Table 3. age
+2009,25-34,housekeeping_supplies,506.0,0.00858,0.01088,,Housekeeping supplies,age_2009.xls,Table 3. age
+2009,25-34,housing,17258.0,0.29278,0.37119,,Housing,age_2009.xls,Table 3. age
+2009,25-34,housing_other_ex_childcare,2367.0,0.04016,0.05091,,Housing - shelter - utilities - personal services,age_2009.xls,Table 3. age
+2009,25-34,income_before_taxes,58946.0,1.0,1.26782,,Income before taxes,age_2009.xls,Table 3. age
+2009,25-34,pensions_and_social_security,5147.0,0.08732,0.1107,,Pensions and Social Security,age_2009.xls,Table 3. age
+2009,25-34,personal_insurance_and_pensions,5303.0,0.08996,0.11406,,Personal insurance and pensions,age_2009.xls,Table 3. age
+2009,25-34,personal_services,786.0,0.01333,0.01691,,Personal services,age_2009.xls,Table 3. age
+2009,25-34,shelter,10856.0,0.18417,0.23349,,Shelter,age_2009.xls,Table 3. age
+2009,25-34,total_expenditures,46494.0,0.78876,1.0,,Average annual expenditures,age_2009.xls,Table 3. age
+2009,25-34,transportation,7671.0,0.13014,0.16499,,Transportation,age_2009.xls,Table 3. age
+2009,25-34,utilities,3249.0,0.05512,0.06988,,"Utilities, fuels, and public services",age_2009.xls,Table 3. age
+2009,25-34,vehicle_insurance,837.0,0.0142,0.018,,Vehicle insurance,age_2009.xls,Table 3. age
+2009,25-34,vehicle_purchases,2820.0,0.04784,0.06065,,Vehicle purchases (net outlay),age_2009.xls,Table 3. age
+2009,35-44,education,935.0,0.01214,0.01632,,Education,age_2009.xls,Table 3. age
+2009,35-44,food_at_home,4446.0,0.05774,0.07759,,Food at home,age_2009.xls,Table 3. age
+2009,35-44,gasoline_and_motor_oil,2359.0,0.03063,0.04117,,Gasoline and motor oil,age_2009.xls,Table 3. age
+2009,35-44,health_care,2520.0,0.03273,0.04398,,Healthcare,age_2009.xls,Table 3. age
+2009,35-44,health_insurance,1436.0,0.01865,0.02506,,Health insurance,age_2009.xls,Table 3. age
+2009,35-44,household_furnishings,1786.0,0.02319,0.03117,,Household furnishings and equipment,age_2009.xls,Table 3. age
+2009,35-44,household_operations,1377.0,0.01788,0.02403,,Household operations,age_2009.xls,Table 3. age
+2009,35-44,housekeeping_supplies,698.0,0.00906,0.01218,,Housekeeping supplies,age_2009.xls,Table 3. age
+2009,35-44,housing,20705.0,0.26888,0.36134,,Housing,age_2009.xls,Table 3. age
+2009,35-44,housing_other_ex_childcare,3106.0,0.04034,0.0542,,Housing - shelter - utilities - personal services,age_2009.xls,Table 3. age
+2009,35-44,income_before_taxes,77005.0,1.0,1.34387,,Income before taxes,age_2009.xls,Table 3. age
+2009,35-44,pensions_and_social_security,6851.0,0.08897,0.11956,,Pensions and Social Security,age_2009.xls,Table 3. age
+2009,35-44,personal_insurance_and_pensions,7122.0,0.09249,0.12429,,Personal insurance and pensions,age_2009.xls,Table 3. age
+2009,35-44,personal_services,753.0,0.00978,0.01314,,Personal services,age_2009.xls,Table 3. age
+2009,35-44,shelter,12753.0,0.16561,0.22256,,Shelter,age_2009.xls,Table 3. age
+2009,35-44,total_expenditures,57301.0,0.74412,1.0,,Average annual expenditures,age_2009.xls,Table 3. age
+2009,35-44,transportation,8364.0,0.10862,0.14597,,Transportation,age_2009.xls,Table 3. age
+2009,35-44,utilities,4093.0,0.05315,0.07143,,"Utilities, fuels, and public services",age_2009.xls,Table 3. age
+2009,35-44,vehicle_insurance,1055.0,0.0137,0.01841,,Vehicle insurance,age_2009.xls,Table 3. age
+2009,35-44,vehicle_purchases,2761.0,0.03585,0.04818,,Vehicle purchases (net outlay),age_2009.xls,Table 3. age
+2010,25-34,education,839.0,0.01407,0.018,,Education,age_2010.xls,Table 3. age
+2010,25-34,food_at_home,3338.0,0.05599,0.0716,,Food at home,age_2010.xls,Table 3. age
+2010,25-34,gasoline_and_motor_oil,2208.0,0.03704,0.04736,,Gasoline and motor oil,age_2010.xls,Table 3. age
+2010,25-34,health_care,1800.0,0.03019,0.03861,,Health care,age_2010.xls,Table 3. age
+2010,25-34,health_insurance,1086.0,0.01822,0.0233,,Health insurance,age_2010.xls,Table 3. age
+2010,25-34,household_furnishings,1458.0,0.02446,0.03128,,Household furnishings and equipment,age_2010.xls,Table 3. age
+2010,25-34,household_operations,1244.0,0.02087,0.02669,,Household operations,age_2010.xls,Table 3. age
+2010,25-34,housekeeping_supplies,465.0,0.0078,0.00997,,Housekeeping supplies,age_2010.xls,Table 3. age
+2010,25-34,housing,16845.0,0.28257,0.36135,,Housing,age_2010.xls,Table 3. age
+2010,25-34,housing_other_ex_childcare,2409.0,0.04041,0.05168,,Housing - shelter - utilities - personal services,age_2010.xls,Table 3. age
+2010,25-34,income_before_taxes,59613.0,1.0,1.27878,,Income before taxes,age_2010.xls,Table 3. age
+2010,25-34,pensions_and_social_security,5151.0,0.08641,0.1105,,Pensions and Social Security,age_2010.xls,Table 3. age
+2010,25-34,personal_insurance_and_pensions,5318.0,0.08921,0.11408,,Personal insurance and pensions,age_2010.xls,Table 3. age
+2010,25-34,personal_services,757.0,0.0127,0.01624,,Personal services,age_2010.xls,Table 3. age
+2010,25-34,shelter,10451.0,0.17531,0.22419,,Shelter,age_2010.xls,Table 3. age
+2010,25-34,total_expenditures,46617.0,0.78199,1.0,,Average annual expenditures,age_2010.xls,Table 3. age
+2010,25-34,transportation,8231.0,0.13807,0.17657,,Transportation,age_2010.xls,Table 3. age
+2010,25-34,utilities,3228.0,0.05415,0.06925,,"Utilities, fuels, and public services",age_2010.xls,Table 3. age
+2010,25-34,vehicle_insurance,741.0,0.01243,0.0159,,Vehicle insurance,age_2010.xls,Table 3. age
+2010,25-34,vehicle_purchases,3415.0,0.05729,0.07326,,Vehicle purchases (net outlay),age_2010.xls,Table 3. age
+2010,35-44,education,963.0,0.01265,0.01721,,Education,age_2010.xls,Table 3. age
+2010,35-44,food_at_home,4255.0,0.05589,0.07606,,Food at home,age_2010.xls,Table 3. age
+2010,35-44,gasoline_and_motor_oil,2537.0,0.03333,0.04535,,Gasoline and motor oil,age_2010.xls,Table 3. age
+2010,35-44,health_care,2583.0,0.03393,0.04617,,Health care,age_2010.xls,Table 3. age
+2010,35-44,health_insurance,1453.0,0.01909,0.02597,,Health insurance,age_2010.xls,Table 3. age
+2010,35-44,household_furnishings,1748.0,0.02296,0.03124,,Household furnishings and equipment,age_2010.xls,Table 3. age
+2010,35-44,household_operations,1414.0,0.01857,0.02527,,Household operations,age_2010.xls,Table 3. age
+2010,35-44,housekeeping_supplies,663.0,0.00871,0.01185,,Housekeeping supplies,age_2010.xls,Table 3. age
+2010,35-44,housing,20041.0,0.26325,0.35822,,Housing,age_2010.xls,Table 3. age
+2010,35-44,housing_other_ex_childcare,3090.0,0.04059,0.05523,,Housing - shelter - utilities - personal services,age_2010.xls,Table 3. age
+2010,35-44,income_before_taxes,76128.0,1.0,1.36074,,Income before taxes,age_2010.xls,Table 3. age
+2010,35-44,pensions_and_social_security,6664.0,0.08754,0.11911,,Pensions and Social Security,age_2010.xls,Table 3. age
+2010,35-44,personal_insurance_and_pensions,6944.0,0.09121,0.12412,,Personal insurance and pensions,age_2010.xls,Table 3. age
+2010,35-44,personal_services,735.0,0.00965,0.01314,,Personal services,age_2010.xls,Table 3. age
+2010,35-44,shelter,12139.0,0.15946,0.21698,,Shelter,age_2010.xls,Table 3. age
+2010,35-44,total_expenditures,55946.0,0.73489,1.0,,Average annual expenditures,age_2010.xls,Table 3. age
+2010,35-44,transportation,8763.0,0.11511,0.15663,,Transportation,age_2010.xls,Table 3. age
+2010,35-44,utilities,4077.0,0.05355,0.07287,,"Utilities, fuels, and public services",age_2010.xls,Table 3. age
+2010,35-44,vehicle_insurance,1074.0,0.01411,0.0192,,Vehicle insurance,age_2010.xls,Table 3. age
+2010,35-44,vehicle_purchases,2905.0,0.03816,0.05193,,Vehicle purchases (net outlay),age_2010.xls,Table 3. age
+2011,25-34,education,1049.0,0.01803,0.02181,,Education,age_2011.xls,Table 3. age
+2011,25-34,food_at_home,3447.0,0.05925,0.07167,,Food at home,age_2011.xls,Table 3. age
+2011,25-34,gasoline_and_motor_oil,2726.0,0.04686,0.05668,,Gasoline and motor oil,age_2011.xls,Table 3. age
+2011,25-34,health_care,2094.0,0.03599,0.04354,,Health care,age_2011.xls,Table 3. age
+2011,25-34,health_insurance,1237.0,0.02126,0.02572,,Health insurance,age_2011.xls,Table 3. age
+2011,25-34,household_furnishings,1471.0,0.02528,0.03058,,Household furnishings and equipment,age_2011.xls,Table 3. age
+2011,25-34,household_operations,1359.0,0.02336,0.02826,,Household operations,age_2011.xls,Table 3. age
+2011,25-34,housekeeping_supplies,420.0,0.00722,0.00873,,Housekeeping supplies,age_2011.xls,Table 3. age
+2011,25-34,housing,17026.0,0.29265,0.35399,,Housing,age_2011.xls,Table 3. age
+2011,25-34,housing_other_ex_childcare,2446.0,0.04204,0.05086,,Housing - shelter - utilities - personal services,age_2011.xls,Table 3. age
+2011,25-34,income_before_taxes,58179.0,1.0,1.20962,,Income before taxes,age_2011.xls,Table 3. age
+2011,25-34,pensions_and_social_security,5207.0,0.0895,0.10826,,Pensions and Social Security,age_2011.xls,Table 3. age
+2011,25-34,personal_insurance_and_pensions,5346.0,0.09189,0.11115,,Personal insurance and pensions,age_2011.xls,Table 3. age
+2011,25-34,personal_services,804.0,0.01382,0.01672,,Personal services,age_2011.xls,Table 3. age
+2011,25-34,shelter,10480.0,0.18013,0.21789,,Shelter,age_2011.xls,Table 3. age
+2011,25-34,total_expenditures,48097.0,0.82671,1.0,,Average annual expenditures,age_2011.xls,Table 3. age
+2011,25-34,transportation,8860.0,0.15229,0.18421,,Transportation,age_2011.xls,Table 3. age
+2011,25-34,utilities,3296.0,0.05665,0.06853,,"Utilities, fuels, and public services",age_2011.xls,Table 3. age
+2011,25-34,vehicle_insurance,957.0,0.01645,0.0199,,Vehicle insurance,age_2011.xls,Table 3. age
+2011,25-34,vehicle_purchases,3203.0,0.05505,0.06659,,Vehicle purchases (net outlay),age_2011.xls,Table 3. age
+2011,35-44,education,818.0,0.01057,0.01428,,Education,age_2011.xls,Table 3. age
+2011,35-44,food_at_home,4594.0,0.05937,0.08022,,Food at home,age_2011.xls,Table 3. age
+2011,35-44,gasoline_and_motor_oil,3188.0,0.0412,0.05567,,Gasoline and motor oil,age_2011.xls,Table 3. age
+2011,35-44,health_care,2762.0,0.0357,0.04823,,Health care,age_2011.xls,Table 3. age
+2011,35-44,health_insurance,1581.0,0.02043,0.02761,,Health insurance,age_2011.xls,Table 3. age
+2011,35-44,household_furnishings,1650.0,0.02132,0.02881,,Household furnishings and equipment,age_2011.xls,Table 3. age
+2011,35-44,household_operations,1494.0,0.01931,0.02609,,Household operations,age_2011.xls,Table 3. age
+2011,35-44,housekeeping_supplies,702.0,0.00907,0.01226,,Housekeeping supplies,age_2011.xls,Table 3. age
+2011,35-44,housing,19979.0,0.25821,0.34885,,Housing,age_2011.xls,Table 3. age
+2011,35-44,housing_other_ex_childcare,3063.0,0.03959,0.05348,,Housing - shelter - utilities - personal services,age_2011.xls,Table 3. age
+2011,35-44,income_before_taxes,77376.0,1.0,1.35105,,Income before taxes,age_2011.xls,Table 3. age
+2011,35-44,pensions_and_social_security,6760.0,0.08737,0.11804,,Pensions and Social Security,age_2011.xls,Table 3. age
+2011,35-44,personal_insurance_and_pensions,7068.0,0.09135,0.12341,,Personal insurance and pensions,age_2011.xls,Table 3. age
+2011,35-44,personal_services,783.0,0.01012,0.01367,,Personal services,age_2011.xls,Table 3. age
+2011,35-44,shelter,12068.0,0.15597,0.21072,,Shelter,age_2011.xls,Table 3. age
+2011,35-44,total_expenditures,57271.0,0.74016,1.0,,Average annual expenditures,age_2011.xls,Table 3. age
+2011,35-44,transportation,9700.0,0.12536,0.16937,,Transportation,age_2011.xls,Table 3. age
+2011,35-44,utilities,4065.0,0.05254,0.07098,,"Utilities, fuels, and public services",age_2011.xls,Table 3. age
+2011,35-44,vehicle_insurance,920.0,0.01189,0.01606,,Vehicle insurance,age_2011.xls,Table 3. age
+2011,35-44,vehicle_purchases,3434.0,0.04438,0.05996,,Vehicle purchases (net outlay),age_2011.xls,Table 3. age
+2012,25-34,education,1021.0,0.01735,0.02061,2.1,Education,age_2012.xlsx,Table 1300
+2012,25-34,food_at_home,3680.0,0.06255,0.07428,7.4,Food at home,age_2012.xlsx,Table 1300
+2012,25-34,gasoline_and_motor_oil,2822.0,0.04797,0.05696,5.7,Gasoline and motor oil,age_2012.xlsx,Table 1300
+2012,25-34,health_care,2047.0,0.03479,0.04132,4.1,Health care,age_2012.xlsx,Table 1300
+2012,25-34,health_insurance,1227.0,0.02086,0.02477,2.5,Health insurance,age_2012.xlsx,Table 1300
+2012,25-34,household_furnishings,1693.0,0.02878,0.03417,3.4,Household furnishings and equipment,age_2012.xlsx,Table 1300
+2012,25-34,household_operations,1338.0,0.02274,0.02701,2.7,Household operations,age_2012.xlsx,Table 1300
+2012,25-34,housekeeping_supplies,538.0,0.00914,0.01086,1.1,Housekeeping supplies,age_2012.xlsx,Table 1300
+2012,25-34,housing,17157.0,0.29163,0.3463,34.6,Housing,age_2012.xlsx,Table 1300
+2012,25-34,housing_other_ex_childcare,2841.0,0.04829,0.05734,,Housing - shelter - utilities - personal services,age_2012.xlsx,Table 1300
+2012,25-34,income_before_taxes,58832.0,1.0,1.18747,,Income before taxes,age_2012.xlsx,Table 1300
+2012,25-34,pensions_and_social_security,5169.0,0.08786,0.10433,10.4,Pensions and Social Security,age_2012.xlsx,Table 1300
+2012,25-34,personal_insurance_and_pensions,5313.0,0.09031,0.10724,10.7,Personal insurance and pensions,age_2012.xlsx,Table 1300
+2012,25-34,personal_services,728.0,0.01237,0.01469,1.5,Personal services,age_2012.xlsx,Table 1300
+2012,25-34,shelter,10458.0,0.17776,0.21109,21.1,Shelter,age_2012.xlsx,Table 1300
+2012,25-34,total_expenditures,49544.0,0.84213,1.0,,Average annual expenditures,age_2012.xlsx,Table 1300
+2012,25-34,transportation,9724.0,0.16528,0.19627,19.6,Transportation,age_2012.xlsx,Table 1300
+2012,25-34,utilities,3130.0,0.0532,0.06318,6.3,"Utilities, fuels, and public services",age_2012.xlsx,Table 1300
+2012,25-34,vehicle_insurance,785.0,0.01334,0.01584,1.6,Vehicle insurance,age_2012.xlsx,Table 1300
+2012,25-34,vehicle_purchases,4175.0,0.07096,0.08427,8.4,Vehicle purchases (net outlay),age_2012.xlsx,Table 1300
+2012,35-44,education,1050.0,0.01343,0.01808,1.8,Education,age_2012.xlsx,Table 1300
+2012,35-44,food_at_home,4490.0,0.05744,0.07732,7.7,Food at home,age_2012.xlsx,Table 1300
+2012,35-44,gasoline_and_motor_oil,3342.0,0.04275,0.05755,5.8,Gasoline and motor oil,age_2012.xlsx,Table 1300
+2012,35-44,health_care,2948.0,0.03771,0.05077,5.1,Health care,age_2012.xlsx,Table 1300
+2012,35-44,health_insurance,1751.0,0.0224,0.03015,3.0,Health insurance,age_2012.xlsx,Table 1300
+2012,35-44,household_furnishings,1755.0,0.02245,0.03022,3.0,Household furnishings and equipment,age_2012.xlsx,Table 1300
+2012,35-44,household_operations,1559.0,0.01994,0.02685,2.7,Household operations,age_2012.xlsx,Table 1300
+2012,35-44,housekeeping_supplies,618.0,0.00791,0.01064,1.1,Housekeeping supplies,age_2012.xlsx,Table 1300
+2012,35-44,housing,19858.0,0.25404,0.34197,34.2,Housing,age_2012.xlsx,Table 1300
+2012,35-44,housing_other_ex_childcare,3139.0,0.04016,0.05406,,Housing - shelter - utilities - personal services,age_2012.xlsx,Table 1300
+2012,35-44,income_before_taxes,78169.0,1.0,1.34614,,Income before taxes,age_2012.xlsx,Table 1300
+2012,35-44,pensions_and_social_security,6709.0,0.08583,0.11553,11.6,Pensions and Social Security,age_2012.xlsx,Table 1300
+2012,35-44,personal_insurance_and_pensions,7033.0,0.08997,0.12111,12.1,Personal insurance and pensions,age_2012.xlsx,Table 1300
+2012,35-44,personal_services,793.0,0.01014,0.01366,1.4,Personal services,age_2012.xlsx,Table 1300
+2012,35-44,shelter,11849.0,0.15158,0.20405,20.4,Shelter,age_2012.xlsx,Table 1300
+2012,35-44,total_expenditures,58069.0,0.74286,1.0,,Average annual expenditures,age_2012.xlsx,Table 1300
+2012,35-44,transportation,9991.0,0.12781,0.17205,17.2,Transportation,age_2012.xlsx,Table 1300
+2012,35-44,utilities,4077.0,0.05216,0.07021,7.0,"Utilities, fuels, and public services",age_2012.xlsx,Table 1300
+2012,35-44,vehicle_insurance,911.0,0.01165,0.01569,1.6,Vehicle insurance,age_2012.xlsx,Table 1300
+2012,35-44,vehicle_purchases,3610.0,0.04618,0.06217,6.2,Vehicle purchases (net outlay),age_2012.xlsx,Table 1300
+2013,25-34,education,1019.0,0.01727,0.02119,2.1,Education,age_2013.xlsx,Table 1300
+2013,25-34,food_at_home,3559.0,0.06032,0.07401,7.4,Food at home,age_2013.xlsx,Table 1300
+2013,25-34,gasoline_and_motor_oil,2676.0,0.04535,0.05565,5.6,Gasoline and motor oil,age_2013.xlsx,Table 1300
+2013,25-34,health_care,2189.0,0.0371,0.04552,4.6,Healthcare,age_2013.xlsx,Table 1300
+2013,25-34,health_insurance,1334.0,0.02261,0.02774,2.8,Health insurance,age_2013.xlsx,Table 1300
+2013,25-34,household_furnishings,1408.0,0.02386,0.02928,2.9,Household furnishings and equipment,age_2013.xlsx,Table 1300
+2013,25-34,household_operations,1404.0,0.0238,0.0292,2.9,Household operations,age_2013.xlsx,Table 1300
+2013,25-34,housekeeping_supplies,497.0,0.00842,0.01034,1.0,Housekeeping supplies,age_2013.xlsx,Table 1300
+2013,25-34,housing,17207.0,0.29163,0.35783,35.8,Housing,age_2013.xlsx,Table 1300
+2013,25-34,housing_other_ex_childcare,2483.0,0.04208,0.05164,,Housing - shelter - utilities - personal services,age_2013.xlsx,Table 1300
+2013,25-34,income_before_taxes,59002.0,1.0,1.22698,,Income before taxes,age_2013.xlsx,Table 1300
+2013,25-34,pensions_and_social_security,5178.0,0.08776,0.10768,10.8,Pensions and Social Security,age_2013.xlsx,Table 1300
+2013,25-34,personal_insurance_and_pensions,5304.0,0.0899,0.1103,11.0,Personal insurance and pensions,age_2013.xlsx,Table 1300
+2013,25-34,personal_services,826.0,0.014,0.01718,1.7,Personal services,age_2013.xlsx,Table 1300
+2013,25-34,shelter,10712.0,0.18155,0.22276,22.3,Shelter,age_2013.xlsx,Table 1300
+2013,25-34,total_expenditures,48087.0,0.81501,1.0,,Average annual expenditures,age_2013.xlsx,Table 1300
+2013,25-34,transportation,9183.0,0.15564,0.19097,19.1,Transportation,age_2013.xlsx,Table 1300
+2013,25-34,utilities,3186.0,0.054,0.06625,6.6,"Utilities, fuels, and public services",age_2013.xlsx,Table 1300
+2013,25-34,vehicle_insurance,880.0,0.01491,0.0183,1.8,Vehicle insurance,age_2013.xlsx,Table 1300
+2013,25-34,vehicle_purchases,3641.0,0.06171,0.07572,7.6,Vehicle purchases (net outlay),age_2013.xlsx,Table 1300
+2013,35-44,education,903.0,0.01152,0.01536,1.5,Education,age_2013.xlsx,Table 1300
+2013,35-44,food_at_home,4641.0,0.05921,0.07895,7.9,Food at home,age_2013.xlsx,Table 1300
+2013,35-44,gasoline_and_motor_oil,3218.0,0.04105,0.05474,5.5,Gasoline and motor oil,age_2013.xlsx,Table 1300
+2013,35-44,health_care,3188.0,0.04067,0.05423,5.4,Healthcare,age_2013.xlsx,Table 1300
+2013,35-44,health_insurance,1944.0,0.0248,0.03307,3.3,Health insurance,age_2013.xlsx,Table 1300
+2013,35-44,household_furnishings,1763.0,0.02249,0.02999,3.0,Household furnishings and equipment,age_2013.xlsx,Table 1300
+2013,35-44,household_operations,1612.0,0.02057,0.02742,2.7,Household operations,age_2013.xlsx,Table 1300
+2013,35-44,housekeeping_supplies,674.0,0.0086,0.01147,1.1,Housekeeping supplies,age_2013.xlsx,Table 1300
+2013,35-44,housing,20619.0,0.26305,0.35076,35.1,Housing,age_2013.xlsx,Table 1300
+2013,35-44,housing_other_ex_childcare,3224.0,0.04113,0.05484,,Housing - shelter - utilities - personal services,age_2013.xlsx,Table 1300
+2013,35-44,income_before_taxes,78385.0,1.0,1.33344,,Income before taxes,age_2013.xlsx,Table 1300
+2013,35-44,pensions_and_social_security,6791.0,0.08664,0.11552,11.6,Pensions and Social Security,age_2013.xlsx,Table 1300
+2013,35-44,personal_insurance_and_pensions,7081.0,0.09034,0.12046,12.0,Personal insurance and pensions,age_2013.xlsx,Table 1300
+2013,35-44,personal_services,825.0,0.01052,0.01403,1.4,Personal services,age_2013.xlsx,Table 1300
+2013,35-44,shelter,12271.0,0.15655,0.20875,20.9,Shelter,age_2013.xlsx,Table 1300
+2013,35-44,total_expenditures,58784.0,0.74994,1.0,,Average annual expenditures,age_2013.xlsx,Table 1300
+2013,35-44,transportation,10519.0,0.1342,0.17894,17.9,Transportation,age_2013.xlsx,Table 1300
+2013,35-44,utilities,4299.0,0.05484,0.07313,7.3,"Utilities, fuels, and public services",age_2013.xlsx,Table 1300
+2013,35-44,vehicle_insurance,1019.0,0.013,0.01733,1.7,Vehicle insurance,age_2013.xlsx,Table 1300
+2013,35-44,vehicle_purchases,4010.0,0.05116,0.06822,6.8,Vehicle purchases (net outlay),age_2013.xlsx,Table 1300
+2014,25-34,education,1087.0,0.01781,0.02194,2.2,Education,age_2014.xlsx,Table 1300
+2014,25-34,food_at_home,3711.0,0.06079,0.0749,7.5,Food at home,age_2014.xlsx,Table 1300
+2014,25-34,gasoline_and_motor_oil,2447.0,0.04009,0.04939,4.9,Gasoline and motor oil,age_2014.xlsx,Table 1300
+2014,25-34,health_care,2659.0,0.04356,0.05367,5.4,Healthcare,age_2014.xlsx,Table 1300
+2014,25-34,health_insurance,1910.0,0.03129,0.03855,3.9,Health insurance,age_2014.xlsx,Table 1300
+2014,25-34,household_furnishings,1434.0,0.02349,0.02894,2.9,Household furnishings and equipment,age_2014.xlsx,Table 1300
+2014,25-34,household_operations,1433.0,0.02348,0.02892,2.9,Household operations,age_2014.xlsx,Table 1300
+2014,25-34,housekeeping_supplies,492.0,0.00806,0.00993,1.0,Housekeeping supplies,age_2014.xlsx,Table 1300
+2014,25-34,housing,17404.0,0.28512,0.35126,35.1,Housing,age_2014.xlsx,Table 1300
+2014,25-34,housing_other_ex_childcare,2517.0,0.04123,0.0508,,Housing - shelter - utilities - personal services,age_2014.xlsx,Table 1300
+2014,25-34,income_before_taxes,61042.0,1.0,1.232,,Income before taxes,age_2014.xlsx,Table 1300
+2014,25-34,pensions_and_social_security,5341.0,0.0875,0.1078,10.8,Pensions and Social Security,age_2014.xlsx,Table 1300
+2014,25-34,personal_insurance_and_pensions,5472.0,0.08964,0.11044,11.0,Personal insurance and pensions,age_2014.xlsx,Table 1300
+2014,25-34,personal_services,842.0,0.01379,0.01699,1.7,Personal services,age_2014.xlsx,Table 1300
+2014,25-34,shelter,10726.0,0.17572,0.21648,21.6,Shelter,age_2014.xlsx,Table 1300
+2014,25-34,total_expenditures,49547.0,0.81169,1.0,,Average annual expenditures,age_2014.xlsx,Table 1300
+2014,25-34,transportation,8908.0,0.14593,0.17979,18.0,Transportation,age_2014.xlsx,Table 1300
+2014,25-34,utilities,3319.0,0.05437,0.06699,6.7,"Utilities, fuels, and public services",age_2014.xlsx,Table 1300
+2014,25-34,vehicle_insurance,897.0,0.01469,0.0181,1.8,Vehicle insurance,age_2014.xlsx,Table 1300
+2014,25-34,vehicle_purchases,3551.0,0.05817,0.07167,7.2,Vehicle purchases (net outlay),age_2014.xlsx,Table 1300
+2014,35-44,education,1233.0,0.01466,0.01972,2.0,Education,age_2014.xlsx,Table 1300
+2014,35-44,food_at_home,4675.0,0.05559,0.07479,7.5,Food at home,age_2014.xlsx,Table 1300
+2014,35-44,gasoline_and_motor_oil,2986.0,0.03551,0.04777,4.8,Gasoline and motor oil,age_2014.xlsx,Table 1300
+2014,35-44,health_care,4033.0,0.04796,0.06452,6.5,Healthcare,age_2014.xlsx,Table 1300
+2014,35-44,health_insurance,2683.0,0.0319,0.04292,4.3,Health insurance,age_2014.xlsx,Table 1300
+2014,35-44,household_furnishings,1690.0,0.0201,0.02703,2.7,Household furnishings and equipment,age_2014.xlsx,Table 1300
+2014,35-44,household_operations,1722.0,0.02048,0.02755,2.8,Household operations,age_2014.xlsx,Table 1300
+2014,35-44,housekeeping_supplies,629.0,0.00748,0.01006,1.0,Housekeeping supplies,age_2014.xlsx,Table 1300
+2014,35-44,housing,21222.0,0.25236,0.33949,33.9,Housing,age_2014.xlsx,Table 1300
+2014,35-44,housing_other_ex_childcare,3160.0,0.03758,0.05055,,Housing - shelter - utilities - personal services,age_2014.xlsx,Table 1300
+2014,35-44,income_before_taxes,84094.0,1.0,1.34525,,Income before taxes,age_2014.xlsx,Table 1300
+2014,35-44,pensions_and_social_security,7281.0,0.08658,0.11647,11.6,Pensions and Social Security,age_2014.xlsx,Table 1300
+2014,35-44,personal_insurance_and_pensions,7617.0,0.09058,0.12185,12.2,Personal insurance and pensions,age_2014.xlsx,Table 1300
+2014,35-44,personal_services,880.0,0.01046,0.01408,1.4,Personal services,age_2014.xlsx,Table 1300
+2014,35-44,shelter,12873.0,0.15308,0.20593,20.6,Shelter,age_2014.xlsx,Table 1300
+2014,35-44,total_expenditures,62512.0,0.74336,1.0,,Average annual expenditures,age_2014.xlsx,Table 1300
+2014,35-44,transportation,10617.0,0.12625,0.16984,17.0,Transportation,age_2014.xlsx,Table 1300
+2014,35-44,utilities,4309.0,0.05124,0.06893,6.9,"Utilities, fuels, and public services",age_2014.xlsx,Table 1300
+2014,35-44,vehicle_insurance,1144.0,0.0136,0.0183,1.8,Vehicle insurance,age_2014.xlsx,Table 1300
+2014,35-44,vehicle_purchases,3981.0,0.04734,0.06368,6.4,Vehicle purchases (net outlay),age_2014.xlsx,Table 1300
+2015,25-34,education,1123.0,0.01742,0.02157,2.2,Education,age_2015.xlsx,Table 1300
+2015,25-34,food_at_home,3539.0,0.05489,0.06798,6.8,Food at home,age_2015.xlsx,Table 1300
+2015,25-34,gasoline_and_motor_oil,2152.0,0.03338,0.04134,4.1,Gasoline and motor oil,age_2015.xlsx,Table 1300
+2015,25-34,health_care,2770.0,0.04296,0.05321,5.3,Healthcare,age_2015.xlsx,Table 1300
+2015,25-34,health_insurance,1999.0,0.03101,0.0384,3.8,Health insurance,age_2015.xlsx,Table 1300
+2015,25-34,household_furnishings,1723.0,0.02672,0.0331,3.3,Household furnishings and equipment,age_2015.xlsx,Table 1300
+2015,25-34,household_operations,1688.0,0.02618,0.03242,3.2,Household operations,age_2015.xlsx,Table 1300
+2015,25-34,housekeeping_supplies,512.0,0.00794,0.00983,1.0,Housekeeping supplies,age_2015.xlsx,Table 1300
+2015,25-34,housing,18305.0,0.28392,0.3516,35.2,Housing,age_2015.xlsx,Table 1300
+2015,25-34,housing_other_ex_childcare,2922.0,0.04532,0.05613,,Housing - shelter - utilities - personal services,age_2015.xlsx,Table 1300
+2015,25-34,income_before_taxes,64472.0,1.0,1.23837,,Income before taxes,age_2015.xlsx,Table 1300
+2015,25-34,pensions_and_social_security,5879.0,0.09119,0.11292,11.3,Pensions and Social Security,age_2015.xlsx,Table 1300
+2015,25-34,personal_insurance_and_pensions,6006.0,0.09316,0.11536,11.5,Personal insurance and pensions,age_2015.xlsx,Table 1300
+2015,25-34,personal_services,1001.0,0.01553,0.01923,1.9,Personal services,age_2015.xlsx,Table 1300
+2015,25-34,shelter,11084.0,0.17192,0.2129,21.3,Shelter,age_2015.xlsx,Table 1300
+2015,25-34,total_expenditures,52062.0,0.80751,1.0,,Average annual expenditures,age_2015.xlsx,Table 1300
+2015,25-34,transportation,9777.0,0.15165,0.1878,18.8,Transportation,age_2015.xlsx,Table 1300
+2015,25-34,utilities,3298.0,0.05115,0.06335,6.3,"Utilities, fuels, and public services",age_2015.xlsx,Table 1300
+2015,25-34,vehicle_insurance,814.0,0.01263,0.01564,1.6,Vehicle insurance,age_2015.xlsx,Table 1300
+2015,25-34,vehicle_purchases,4578.0,0.07101,0.08793,8.8,Vehicle purchases (net outlay),age_2015.xlsx,Table 1300
+2015,35-44,education,1178.0,0.01387,0.01803,1.8,Education,age_2015.xlsx,Table 1300
+2015,35-44,food_at_home,4944.0,0.05821,0.07567,7.6,Food at home,age_2015.xlsx,Table 1300
+2015,35-44,gasoline_and_motor_oil,2516.0,0.02962,0.03851,3.9,Gasoline and motor oil,age_2015.xlsx,Table 1300
+2015,35-44,health_care,3873.0,0.0456,0.05928,5.9,Healthcare,age_2015.xlsx,Table 1300
+2015,35-44,health_insurance,2726.0,0.03209,0.04172,4.2,Health insurance,age_2015.xlsx,Table 1300
+2015,35-44,household_furnishings,2071.0,0.02438,0.0317,3.2,Household furnishings and equipment,age_2015.xlsx,Table 1300
+2015,35-44,household_operations,1979.0,0.0233,0.03029,3.0,Household operations,age_2015.xlsx,Table 1300
+2015,35-44,housekeeping_supplies,650.0,0.00765,0.00995,1.0,Housekeeping supplies,age_2015.xlsx,Table 1300
+2015,35-44,housing,22204.0,0.26141,0.33985,34.0,Housing,age_2015.xlsx,Table 1300
+2015,35-44,housing_other_ex_childcare,3693.0,0.04348,0.05652,,Housing - shelter - utilities - personal services,age_2015.xlsx,Table 1300
+2015,35-44,income_before_taxes,84938.0,1.0,1.30006,,Income before taxes,age_2015.xlsx,Table 1300
+2015,35-44,pensions_and_social_security,7399.0,0.08711,0.11325,11.3,Pensions and Social Security,age_2015.xlsx,Table 1300
+2015,35-44,personal_insurance_and_pensions,7716.0,0.09084,0.1181,11.8,Personal insurance and pensions,age_2015.xlsx,Table 1300
+2015,35-44,personal_services,1007.0,0.01186,0.01541,1.5,Personal services,age_2015.xlsx,Table 1300
+2015,35-44,shelter,13221.0,0.15565,0.20236,20.2,Shelter,age_2015.xlsx,Table 1300
+2015,35-44,total_expenditures,65334.0,0.7692,1.0,,Average annual expenditures,age_2015.xlsx,Table 1300
+2015,35-44,transportation,10945.0,0.12886,0.16752,16.8,Transportation,age_2015.xlsx,Table 1300
+2015,35-44,utilities,4283.0,0.05043,0.06556,6.6,"Utilities, fuels, and public services",age_2015.xlsx,Table 1300
+2015,35-44,vehicle_insurance,1021.0,0.01202,0.01563,1.6,Vehicle insurance,age_2015.xlsx,Table 1300
+2015,35-44,vehicle_purchases,4689.0,0.0552,0.07177,7.2,Vehicle purchases (net outlay),age_2015.xlsx,Table 1300
+2016,25-34,education,1197.0,0.01801,0.02265,2.3,Education,age_2016.xlsx,Table 1300
+2016,25-34,food_at_home,3749.0,0.0564,0.07095,7.1,Food at home,age_2016.xlsx,Table 1300
+2016,25-34,gasoline_and_motor_oil,1906.0,0.02867,0.03607,3.6,Gasoline and motor oil,age_2016.xlsx,Table 1300
+2016,25-34,health_care,2887.0,0.04343,0.05464,5.5,Healthcare,age_2016.xlsx,Table 1300
+2016,25-34,health_insurance,1989.0,0.02992,0.03764,3.8,Health insurance,age_2016.xlsx,Table 1300
+2016,25-34,household_furnishings,1584.0,0.02383,0.02998,3.0,Household furnishings and equipment,age_2016.xlsx,Table 1300
+2016,25-34,household_operations,1539.0,0.02315,0.02913,2.9,Household operations,age_2016.xlsx,Table 1300
+2016,25-34,housekeeping_supplies,543.0,0.00817,0.01028,1.0,Housekeeping supplies,age_2016.xlsx,Table 1300
+2016,25-34,housing,18587.0,0.27963,0.35177,35.2,Housing,age_2016.xlsx,Table 1300
+2016,25-34,housing_other_ex_childcare,2815.0,0.04235,0.05328,,Housing - shelter - utilities - personal services,age_2016.xlsx,Table 1300
+2016,25-34,income_before_taxes,66470.0,1.0,1.258,,Income before taxes,age_2016.xlsx,Table 1300
+2016,25-34,pensions_and_social_security,6299.0,0.09476,0.11921,11.9,Pensions and Social Security,age_2016.xlsx,Table 1300
+2016,25-34,personal_insurance_and_pensions,6450.0,0.09704,0.12207,12.2,Personal insurance and pensions,age_2016.xlsx,Table 1300
+2016,25-34,personal_services,850.0,0.01279,0.01609,1.6,Personal services,age_2016.xlsx,Table 1300
+2016,25-34,shelter,11617.0,0.17477,0.21986,22.0,Shelter,age_2016.xlsx,Table 1300
+2016,25-34,total_expenditures,52838.0,0.79491,1.0,,Average annual expenditures,age_2016.xlsx,Table 1300
+2016,25-34,transportation,9124.0,0.13726,0.17268,17.3,Transportation,age_2016.xlsx,Table 1300
+2016,25-34,utilities,3305.0,0.04972,0.06255,6.3,"Utilities, fuels, and public services",age_2016.xlsx,Table 1300
+2016,25-34,vehicle_insurance,986.0,0.01483,0.01866,1.9,Vehicle insurance,age_2016.xlsx,Table 1300
+2016,25-34,vehicle_purchases,4029.0,0.06061,0.07625,7.6,Vehicle purchases (net outlay),age_2016.xlsx,Table 1300
+2016,35-44,education,1286.0,0.01389,0.01935,1.9,Education,age_2016.xlsx,Table 1300
+2016,35-44,food_at_home,4725.0,0.05104,0.07111,7.1,Food at home,age_2016.xlsx,Table 1300
+2016,35-44,gasoline_and_motor_oil,2379.0,0.0257,0.0358,3.6,Gasoline and motor oil,age_2016.xlsx,Table 1300
+2016,35-44,health_care,4076.0,0.04403,0.06134,6.1,Healthcare,age_2016.xlsx,Table 1300
+2016,35-44,health_insurance,2831.0,0.03058,0.04261,4.3,Health insurance,age_2016.xlsx,Table 1300
+2016,35-44,household_furnishings,2018.0,0.0218,0.03037,3.0,Household furnishings and equipment,age_2016.xlsx,Table 1300
+2016,35-44,household_operations,2206.0,0.02383,0.0332,3.3,Household operations,age_2016.xlsx,Table 1300
+2016,35-44,housekeeping_supplies,667.0,0.0072,0.01004,1.0,Housekeeping supplies,age_2016.xlsx,Table 1300
+2016,35-44,housing,22908.0,0.24745,0.34477,34.5,Housing,age_2016.xlsx,Table 1300
+2016,35-44,housing_other_ex_childcare,3696.0,0.03992,0.05563,,Housing - shelter - utilities - personal services,age_2016.xlsx,Table 1300
+2016,35-44,income_before_taxes,92576.0,1.0,1.39329,,Income before taxes,age_2016.xlsx,Table 1300
+2016,35-44,pensions_and_social_security,8350.0,0.0902,0.12567,12.6,Pensions and Social Security,age_2016.xlsx,Table 1300
+2016,35-44,personal_insurance_and_pensions,8647.0,0.0934,0.13014,13.0,Personal insurance and pensions,age_2016.xlsx,Table 1300
+2016,35-44,personal_services,1194.0,0.0129,0.01797,1.8,Personal services,age_2016.xlsx,Table 1300
+2016,35-44,shelter,13699.0,0.14798,0.20617,20.6,Shelter,age_2016.xlsx,Table 1300
+2016,35-44,total_expenditures,66444.0,0.71772,1.0,,Average annual expenditures,age_2016.xlsx,Table 1300
+2016,35-44,transportation,10352.0,0.11182,0.1558,15.6,Transportation,age_2016.xlsx,Table 1300
+2016,35-44,utilities,4319.0,0.04665,0.065,6.5,"Utilities, fuels, and public services",age_2016.xlsx,Table 1300
+2016,35-44,vehicle_insurance,1125.0,0.01215,0.01693,1.7,Vehicle insurance,age_2016.xlsx,Table 1300
+2016,35-44,vehicle_purchases,4129.0,0.0446,0.06214,6.2,Vehicle purchases (net outlay),age_2016.xlsx,Table 1300
+2017,25-34,education,1234.0,0.01787,0.0223,2.2,Education,age_2017.xlsx,Table 1300
+2017,25-34,food_at_home,3974.0,0.05754,0.07183,7.2,Food at home,age_2017.xlsx,Table 1300
+2017,25-34,gasoline_and_motor_oil,2013.0,0.02915,0.03638,3.6,"Gasoline, other fuels, and motor oil",age_2017.xlsx,Table 1300
+2017,25-34,health_care,3163.0,0.0458,0.05717,5.7,Healthcare,age_2017.xlsx,Table 1300
+2017,25-34,health_insurance,2261.0,0.03274,0.04087,4.1,Health insurance,age_2017.xlsx,Table 1300
+2017,25-34,household_furnishings,1829.0,0.02648,0.03306,3.3,Household furnishings and equipment,age_2017.xlsx,Table 1300
+2017,25-34,household_operations,1617.0,0.02341,0.02923,2.9,Household operations,age_2017.xlsx,Table 1300
+2017,25-34,housekeeping_supplies,542.0,0.00785,0.0098,1.0,Housekeeping supplies,age_2017.xlsx,Table 1300
+2017,25-34,housing,19927.0,0.28854,0.36018,36.0,Housing,age_2017.xlsx,Table 1300
+2017,25-34,housing_other_ex_childcare,3080.0,0.0446,0.05567,,Housing - shelter - utilities - personal services,age_2017.xlsx,Table 1300
+2017,25-34,income_before_taxes,69062.0,1.0,1.2483,,Income before taxes,age_2017.xlsx,Table 1300
+2017,25-34,pensions_and_social_security,6398.0,0.09264,0.11564,11.6,Pensions and Social Security,age_2017.xlsx,Table 1300
+2017,25-34,personal_insurance_and_pensions,6590.0,0.09542,0.11911,11.9,Personal insurance and pensions,age_2017.xlsx,Table 1300
+2017,25-34,personal_services,908.0,0.01315,0.01641,1.6,Personal services,age_2017.xlsx,Table 1300
+2017,25-34,shelter,12695.0,0.18382,0.22946,22.9,Shelter,age_2017.xlsx,Table 1300
+2017,25-34,total_expenditures,55325.0,0.80109,1.0,,Average annual expenditures,age_2017.xlsx,Table 1300
+2017,25-34,transportation,9115.0,0.13198,0.16475,16.5,Transportation,age_2017.xlsx,Table 1300
+2017,25-34,utilities,3244.0,0.04697,0.05864,5.9,"Utilities, fuels, and public services",age_2017.xlsx,Table 1300
+2017,25-34,vehicle_insurance,862.0,0.01248,0.01558,1.6,Vehicle insurance,age_2017.xlsx,Table 1300
+2017,25-34,vehicle_purchases,3947.0,0.05715,0.07134,7.1,Vehicle purchases (net outlay),age_2017.xlsx,Table 1300
+2017,35-44,education,1004.0,0.01157,0.01454,1.5,Education,age_2017.xlsx,Table 1300
+2017,35-44,food_at_home,5127.0,0.05908,0.07427,7.4,Food at home,age_2017.xlsx,Table 1300
+2017,35-44,gasoline_and_motor_oil,2437.0,0.02808,0.0353,3.5,"Gasoline, other fuels, and motor oil",age_2017.xlsx,Table 1300
+2017,35-44,health_care,4348.0,0.0501,0.06298,6.3,Healthcare,age_2017.xlsx,Table 1300
+2017,35-44,health_insurance,3005.0,0.03463,0.04353,4.4,Health insurance,age_2017.xlsx,Table 1300
+2017,35-44,household_furnishings,2370.0,0.02731,0.03433,3.4,Household furnishings and equipment,age_2017.xlsx,Table 1300
+2017,35-44,household_operations,2100.0,0.0242,0.03042,3.0,Household operations,age_2017.xlsx,Table 1300
+2017,35-44,housekeeping_supplies,814.0,0.00938,0.01179,1.2,Housekeeping supplies,age_2017.xlsx,Table 1300
+2017,35-44,housing,23805.0,0.27431,0.34483,34.5,Housing,age_2017.xlsx,Table 1300
+2017,35-44,housing_other_ex_childcare,4156.0,0.04789,0.0602,,Housing - shelter - utilities - personal services,age_2017.xlsx,Table 1300
+2017,35-44,income_before_taxes,86782.0,1.0,1.25709,,Income before taxes,age_2017.xlsx,Table 1300
+2017,35-44,pensions_and_social_security,7971.0,0.09185,0.11546,11.5,Pensions and Social Security,age_2017.xlsx,Table 1300
+2017,35-44,personal_insurance_and_pensions,8341.0,0.09611,0.12082,12.1,Personal insurance and pensions,age_2017.xlsx,Table 1300
+2017,35-44,personal_services,1128.0,0.013,0.01634,1.6,Personal services,age_2017.xlsx,Table 1300
+2017,35-44,shelter,14295.0,0.16472,0.20707,20.7,Shelter,age_2017.xlsx,Table 1300
+2017,35-44,total_expenditures,69034.0,0.79549,1.0,,Average annual expenditures,age_2017.xlsx,Table 1300
+2017,35-44,transportation,11054.0,0.12738,0.16012,16.0,Transportation,age_2017.xlsx,Table 1300
+2017,35-44,utilities,4226.0,0.0487,0.06122,6.1,"Utilities, fuels, and public services",age_2017.xlsx,Table 1300
+2017,35-44,vehicle_insurance,956.0,0.01102,0.01385,1.4,Vehicle insurance,age_2017.xlsx,Table 1300
+2017,35-44,vehicle_purchases,4805.0,0.05537,0.0696,7.0,Vehicle purchases (net outlay),age_2017.xlsx,Table 1300
+2018,25-34,education,1095.0,0.01478,0.0194,1.9,Education,age_2018.xlsx,Table 1300
+2018,25-34,food_at_home,3893.0,0.05255,0.06896,6.9,Food at home,age_2018.xlsx,Table 1300
+2018,25-34,gasoline_and_motor_oil,2149.0,0.02901,0.03806,3.8,"Gasoline, other fuels, and motor oil",age_2018.xlsx,Table 1300
+2018,25-34,health_care,3072.0,0.04147,0.05441,5.4,Healthcare,age_2018.xlsx,Table 1300
+2018,25-34,health_insurance,2182.0,0.02945,0.03865,3.9,Health insurance,age_2018.xlsx,Table 1300
+2018,25-34,household_furnishings,1833.0,0.02474,0.03247,3.2,Household furnishings and equipment,age_2018.xlsx,Table 1300
+2018,25-34,household_operations,1681.0,0.02269,0.02977,3.0,Household operations,age_2018.xlsx,Table 1300
+2018,25-34,housekeeping_supplies,523.0,0.00706,0.00926,0.9,Housekeeping supplies,age_2018.xlsx,Table 1300
+2018,25-34,housing,19627.0,0.26494,0.34765,34.8,Housing,age_2018.xlsx,Table 1300
+2018,25-34,housing_other_ex_childcare,3122.0,0.04214,0.0553,,Housing - shelter - utilities - personal services,age_2018.xlsx,Table 1300
+2018,25-34,income_before_taxes,74082.0,1.0,1.31218,,Income before taxes,age_2018.xlsx,Table 1300
+2018,25-34,pensions_and_social_security,6917.0,0.09337,0.12252,12.3,Pensions and Social Security,age_2018.xlsx,Table 1300
+2018,25-34,personal_insurance_and_pensions,7115.0,0.09604,0.12603,12.6,Personal insurance and pensions,age_2018.xlsx,Table 1300
+2018,25-34,personal_services,916.0,0.01236,0.01622,1.6,Personal services,age_2018.xlsx,Table 1300
+2018,25-34,shelter,12219.0,0.16494,0.21643,21.6,Shelter,age_2018.xlsx,Table 1300
+2018,25-34,total_expenditures,56457.0,0.76209,1.0,,Average annual expenditures,age_2018.xlsx,Table 1300
+2018,25-34,transportation,10307.0,0.13913,0.18256,18.3,Transportation,age_2018.xlsx,Table 1300
+2018,25-34,utilities,3370.0,0.04549,0.05969,6.0,"Utilities, fuels, and public services",age_2018.xlsx,Table 1300
+2018,25-34,vehicle_insurance,804.0,0.01085,0.01424,1.4,Vehicle insurance,age_2018.xlsx,Table 1300
+2018,25-34,vehicle_purchases,4852.0,0.06549,0.08594,8.6,Vehicle purchases (net outlay),age_2018.xlsx,Table 1300
+2018,35-44,education,1130.0,0.0117,0.01587,1.6,Education,age_2018.xlsx,Table 1300
+2018,35-44,food_at_home,5425.0,0.05617,0.0762,7.6,Food at home,age_2018.xlsx,Table 1300
+2018,35-44,gasoline_and_motor_oil,2592.0,0.02684,0.03641,3.6,"Gasoline, other fuels, and motor oil",age_2018.xlsx,Table 1300
+2018,35-44,health_care,4317.0,0.0447,0.06063,6.1,Healthcare,age_2018.xlsx,Table 1300
+2018,35-44,health_insurance,2888.0,0.0299,0.04056,4.1,Health insurance,age_2018.xlsx,Table 1300
+2018,35-44,household_furnishings,2085.0,0.02159,0.02928,2.9,Household furnishings and equipment,age_2018.xlsx,Table 1300
+2018,35-44,household_operations,2227.0,0.02306,0.03128,3.1,Household operations,age_2018.xlsx,Table 1300
+2018,35-44,housekeeping_supplies,845.0,0.00875,0.01187,1.2,Housekeeping supplies,age_2018.xlsx,Table 1300
+2018,35-44,housing,23732.0,0.24572,0.33332,33.3,Housing,age_2018.xlsx,Table 1300
+2018,35-44,housing_other_ex_childcare,3926.0,0.04065,0.05514,,Housing - shelter - utilities - personal services,age_2018.xlsx,Table 1300
+2018,35-44,income_before_taxes,96581.0,1.0,1.35651,,Income before taxes,age_2018.xlsx,Table 1300
+2018,35-44,pensions_and_social_security,9061.0,0.09382,0.12726,12.7,Pensions and Social Security,age_2018.xlsx,Table 1300
+2018,35-44,personal_insurance_and_pensions,9503.0,0.09839,0.13347,13.3,Personal insurance and pensions,age_2018.xlsx,Table 1300
+2018,35-44,personal_services,1231.0,0.01275,0.01729,1.7,Personal services,age_2018.xlsx,Table 1300
+2018,35-44,shelter,14086.0,0.14585,0.19784,19.8,Shelter,age_2018.xlsx,Table 1300
+2018,35-44,total_expenditures,71198.0,0.73718,1.0,,Average annual expenditures,age_2018.xlsx,Table 1300
+2018,35-44,transportation,11840.0,0.12259,0.1663,16.6,Transportation,age_2018.xlsx,Table 1300
+2018,35-44,utilities,4489.0,0.04648,0.06305,6.3,"Utilities, fuels, and public services",age_2018.xlsx,Table 1300
+2018,35-44,vehicle_insurance,1125.0,0.01165,0.0158,1.6,Vehicle insurance,age_2018.xlsx,Table 1300
+2018,35-44,vehicle_purchases,5128.0,0.0531,0.07202,7.2,Vehicle purchases (net outlay),age_2018.xlsx,Table 1300
+2019,25-34,education,1197.0,0.01571,0.02095,2.1,Education,age_2019.xlsx,Table 1300
+2019,25-34,food_at_home,3836.0,0.05035,0.06715,6.7,Food at home,age_2019.xlsx,Table 1300
+2019,25-34,gasoline_and_motor_oil,2136.0,0.02804,0.03739,3.7,"Gasoline, other fuels, and motor oil",age_2019.xlsx,Table 1300
+2019,25-34,health_care,3162.0,0.0415,0.05535,5.5,Healthcare,age_2019.xlsx,Table 1300
+2019,25-34,health_insurance,2196.0,0.02882,0.03844,3.8,Health insurance,age_2019.xlsx,Table 1300
+2019,25-34,household_furnishings,1934.0,0.02538,0.03385,3.4,Household furnishings and equipment,age_2019.xlsx,Table 1300
+2019,25-34,household_operations,1718.0,0.02255,0.03007,3.0,Household operations,age_2019.xlsx,Table 1300
+2019,25-34,housekeeping_supplies,532.0,0.00698,0.00931,0.9,Housekeeping supplies,age_2019.xlsx,Table 1300
+2019,25-34,housing,20499.0,0.26906,0.35883,35.9,Housing,age_2019.xlsx,Table 1300
+2019,25-34,housing_other_ex_childcare,3284.0,0.0431,0.05748,,Housing - shelter - utilities - personal services,age_2019.xlsx,Table 1300
+2019,25-34,income_before_taxes,76187.0,1.0,1.33362,,Income before taxes,age_2019.xlsx,Table 1300
+2019,25-34,pensions_and_social_security,7037.0,0.09236,0.12318,12.3,Pensions and Social Security,age_2019.xlsx,Table 1300
+2019,25-34,personal_insurance_and_pensions,7261.0,0.0953,0.1271,12.7,Personal insurance and pensions,age_2019.xlsx,Table 1300
+2019,25-34,personal_services,899.0,0.0118,0.01574,1.6,Personal services,age_2019.xlsx,Table 1300
+2019,25-34,shelter,12898.0,0.16929,0.22577,22.6,Shelter,age_2019.xlsx,Table 1300
+2019,25-34,total_expenditures,57128.0,0.74984,1.0,,Average annual expenditures,age_2019.xlsx,Table 1300
+2019,25-34,transportation,10296.0,0.13514,0.18023,18.0,Transportation,age_2019.xlsx,Table 1300
+2019,25-34,utilities,3418.0,0.04486,0.05983,6.0,"Utilities, fuels, and public services",age_2019.xlsx,Table 1300
+2019,25-34,vehicle_insurance,1520.0,0.01995,0.02661,2.7,Vehicle insurance,age_2019.xlsx,Table 1300
+2019,25-34,vehicle_purchases,4130.0,0.05421,0.07229,7.2,Vehicle purchases (net outlay),age_2019.xlsx,Table 1300
+2019,35-44,education,1235.0,0.01196,0.01649,1.6,Education,age_2019.xlsx,Table 1300
+2019,35-44,food_at_home,5458.0,0.05285,0.07288,7.3,Food at home,age_2019.xlsx,Table 1300
+2019,35-44,gasoline_and_motor_oil,2610.0,0.02527,0.03485,3.5,"Gasoline, other fuels, and motor oil",age_2019.xlsx,Table 1300
+2019,35-44,health_care,4822.0,0.04669,0.06439,6.4,Healthcare,age_2019.xlsx,Table 1300
+2019,35-44,health_insurance,3278.0,0.03174,0.04377,4.4,Health insurance,age_2019.xlsx,Table 1300
+2019,35-44,household_furnishings,2387.0,0.02311,0.03187,3.2,Household furnishings and equipment,age_2019.xlsx,Table 1300
+2019,35-44,household_operations,2390.0,0.02314,0.03191,3.2,Household operations,age_2019.xlsx,Table 1300
+2019,35-44,housekeeping_supplies,776.0,0.00751,0.01036,1.0,Housekeeping supplies,age_2019.xlsx,Table 1300
+2019,35-44,housing,24683.0,0.23901,0.32959,33.0,Housing,age_2019.xlsx,Table 1300
+2019,35-44,housing_other_ex_childcare,4268.0,0.04133,0.05699,,Housing - shelter - utilities - personal services,age_2019.xlsx,Table 1300
+2019,35-44,income_before_taxes,103272.0,1.0,1.37898,,Income before taxes,age_2019.xlsx,Table 1300
+2019,35-44,pensions_and_social_security,9088.0,0.088,0.12135,12.1,Pensions and Social Security,age_2019.xlsx,Table 1300
+2019,35-44,personal_insurance_and_pensions,9564.0,0.09261,0.12771,12.8,Personal insurance and pensions,age_2019.xlsx,Table 1300
+2019,35-44,personal_services,1284.0,0.01243,0.01715,1.7,Personal services,age_2019.xlsx,Table 1300
+2019,35-44,shelter,14656.0,0.14192,0.1957,19.6,Shelter,age_2019.xlsx,Table 1300
+2019,35-44,total_expenditures,74890.0,0.72517,1.0,,Average annual expenditures,age_2019.xlsx,Table 1300
+2019,35-44,transportation,13685.0,0.13251,0.18273,18.3,Transportation,age_2019.xlsx,Table 1300
+2019,35-44,utilities,4475.0,0.04333,0.05975,6.0,"Utilities, fuels, and public services",age_2019.xlsx,Table 1300
+2019,35-44,vehicle_insurance,1779.0,0.01723,0.02375,2.4,Vehicle insurance,age_2019.xlsx,Table 1300
+2019,35-44,vehicle_purchases,6120.0,0.05926,0.08172,8.2,Vehicle purchases (net outlay),age_2019.xlsx,Table 1300
+2020,25-34,education,1148.0,0.01438,0.01992,2.0,Education,age_2020.xlsx,Table 1300
+2020,25-34,food_at_home,4383.0,0.05488,0.07604,7.6,Food at home,age_2020.xlsx,Table 1300
+2020,25-34,gasoline_and_motor_oil,1658.0,0.02076,0.02876,2.9,"Gasoline, other fuels, and motor oil",age_2020.xlsx,Table 1300
+2020,25-34,health_care,3320.0,0.04157,0.0576,5.8,Healthcare,age_2020.xlsx,Table 1300
+2020,25-34,health_insurance,2412.0,0.0302,0.04185,4.2,Health insurance,age_2020.xlsx,Table 1300
+2020,25-34,household_furnishings,2271.0,0.02844,0.0394,3.9,Household furnishings and equipment,age_2020.xlsx,Table 1300
+2020,25-34,household_operations,1502.0,0.01881,0.02606,2.6,Household operations,age_2020.xlsx,Table 1300
+2020,25-34,housekeeping_supplies,682.0,0.00854,0.01183,1.2,Housekeeping supplies,age_2020.xlsx,Table 1300
+2020,25-34,housing,21220.0,0.26572,0.36814,36.8,Housing,age_2020.xlsx,Table 1300
+2020,25-34,housing_other_ex_childcare,3780.0,0.04733,0.06558,,Housing - shelter - utilities - personal services,age_2020.xlsx,Table 1300
+2020,25-34,income_before_taxes,79858.0,1.0,1.38544,,Income before taxes,age_2020.xlsx,Table 1300
+2020,25-34,pensions_and_social_security,7132.0,0.08931,0.12373,12.4,Pensions and Social Security,age_2020.xlsx,Table 1300
+2020,25-34,personal_insurance_and_pensions,7363.0,0.0922,0.12774,12.8,Personal insurance and pensions,age_2020.xlsx,Table 1300
+2020,25-34,personal_services,674.0,0.00844,0.01169,1.2,Personal services,age_2020.xlsx,Table 1300
+2020,25-34,shelter,13210.0,0.16542,0.22918,22.9,Shelter,age_2020.xlsx,Table 1300
+2020,25-34,total_expenditures,57641.0,0.72179,1.0,,Average annual expenditures,age_2020.xlsx,Table 1300
+2020,25-34,transportation,10277.0,0.12869,0.17829,17.8,Transportation,age_2020.xlsx,Table 1300
+2020,25-34,utilities,3556.0,0.04453,0.06169,6.2,"Utilities, fuels, and public services",age_2020.xlsx,Table 1300
+2020,25-34,vehicle_insurance,1575.0,0.01972,0.02732,2.7,Vehicle insurance,age_2020.xlsx,Table 1300
+2020,25-34,vehicle_purchases,4886.0,0.06118,0.08477,8.5,Vehicle purchases (net outlay),age_2020.xlsx,Table 1300
+2020,35-44,education,1114.0,0.0107,0.01502,1.5,Education,age_2020.xlsx,Table 1300
+2020,35-44,food_at_home,6202.0,0.05957,0.08363,8.4,Food at home,age_2020.xlsx,Table 1300
+2020,35-44,gasoline_and_motor_oil,1910.0,0.01834,0.02576,2.6,"Gasoline, other fuels, and motor oil",age_2020.xlsx,Table 1300
+2020,35-44,health_care,4579.0,0.04398,0.06175,6.2,Healthcare,age_2020.xlsx,Table 1300
+2020,35-44,health_insurance,3225.0,0.03097,0.04349,4.3,Health insurance,age_2020.xlsx,Table 1300
+2020,35-44,household_furnishings,3627.0,0.03483,0.04891,4.9,Household furnishings and equipment,age_2020.xlsx,Table 1300
+2020,35-44,household_operations,2165.0,0.02079,0.0292,2.9,Household operations,age_2020.xlsx,Table 1300
+2020,35-44,housekeeping_supplies,826.0,0.00793,0.01114,1.1,Housekeeping supplies,age_2020.xlsx,Table 1300
+2020,35-44,housing,26354.0,0.25311,0.35539,35.5,Housing,age_2020.xlsx,Table 1300
+2020,35-44,housing_other_ex_childcare,5648.0,0.05424,0.07616,,Housing - shelter - utilities - personal services,age_2020.xlsx,Table 1300
+2020,35-44,income_before_taxes,104121.0,1.0,1.40408,,Income before taxes,age_2020.xlsx,Table 1300
+2020,35-44,pensions_and_social_security,9413.0,0.0904,0.12694,12.7,Pensions and Social Security,age_2020.xlsx,Table 1300
+2020,35-44,personal_insurance_and_pensions,9881.0,0.0949,0.13325,13.3,Personal insurance and pensions,age_2020.xlsx,Table 1300
+2020,35-44,personal_services,969.0,0.00931,0.01307,1.3,Personal services,age_2020.xlsx,Table 1300
+2020,35-44,shelter,15209.0,0.14607,0.20509,20.5,Shelter,age_2020.xlsx,Table 1300
+2020,35-44,total_expenditures,74156.0,0.71221,1.0,,Average annual expenditures,age_2020.xlsx,Table 1300
+2020,35-44,transportation,12617.0,0.12118,0.17014,17.0,Transportation,age_2020.xlsx,Table 1300
+2020,35-44,utilities,4528.0,0.04349,0.06106,6.1,"Utilities, fuels, and public services",age_2020.xlsx,Table 1300
+2020,35-44,vehicle_insurance,1740.0,0.01671,0.02346,2.3,Vehicle insurance,age_2020.xlsx,Table 1300
+2020,35-44,vehicle_purchases,6401.0,0.06148,0.08632,8.6,Vehicle purchases (net outlay),age_2020.xlsx,Table 1300
+2021,25-34,education,1015.0,0.01194,0.01588,1.6,Education,age_2021.xlsx,Table 1300
+2021,25-34,food_at_home,4497.0,0.05291,0.07037,7.0,Food at home,age_2021.xlsx,Table 1300
+2021,25-34,gasoline_and_motor_oil,2275.0,0.02677,0.0356,3.6,"Gasoline, other fuels, and motor oil",age_2021.xlsx,Table 1300
+2021,25-34,health_care,3404.0,0.04005,0.05327,5.3,Healthcare,age_2021.xlsx,Table 1300
+2021,25-34,health_insurance,2298.0,0.02704,0.03596,3.6,Health insurance,age_2021.xlsx,Table 1300
+2021,25-34,household_furnishings,2536.0,0.02984,0.03968,4.0,Household furnishings and equipment,age_2021.xlsx,Table 1300
+2021,25-34,household_operations,1726.0,0.02031,0.02701,2.7,Household operations,age_2021.xlsx,Table 1300
+2021,25-34,housekeeping_supplies,598.0,0.00704,0.00936,0.9,Housekeeping supplies,age_2021.xlsx,Table 1300
+2021,25-34,housing,22641.0,0.26637,0.35429,35.4,Housing,age_2021.xlsx,Table 1300
+2021,25-34,housing_other_ex_childcare,4101.0,0.04825,0.06417,,Housing - shelter - utilities - personal services,age_2021.xlsx,Table 1300
+2021,25-34,income_before_taxes,84999.0,1.0,1.33008,,Income before taxes,age_2021.xlsx,Table 1300
+2021,25-34,pensions_and_social_security,8161.0,0.09601,0.12771,12.8,Pensions and Social Security,age_2021.xlsx,Table 1300
+2021,25-34,personal_insurance_and_pensions,8386.0,0.09866,0.13123,13.1,Personal insurance and pensions,age_2021.xlsx,Table 1300
+2021,25-34,personal_services,758.0,0.00892,0.01186,1.2,Personal services,age_2021.xlsx,Table 1300
+2021,25-34,shelter,14225.0,0.16735,0.2226,22.3,Shelter,age_2021.xlsx,Table 1300
+2021,25-34,total_expenditures,63905.0,0.75183,1.0,,Average annual expenditures,age_2021.xlsx,Table 1300
+2021,25-34,transportation,11709.0,0.13775,0.18323,18.3,Transportation,age_2021.xlsx,Table 1300
+2021,25-34,utilities,3557.0,0.04185,0.05566,5.6,"Utilities, fuels, and public services",age_2021.xlsx,Table 1300
+2021,25-34,vehicle_insurance,1478.0,0.01739,0.02313,2.3,Vehicle insurance,age_2021.xlsx,Table 1300
+2021,25-34,vehicle_purchases,5536.0,0.06513,0.08663,8.7,Vehicle purchases (net outlay),age_2021.xlsx,Table 1300
+2021,35-44,education,1092.0,0.01009,0.0137,1.4,Education,age_2021.xlsx,Table 1300
+2021,35-44,food_at_home,6199.0,0.0573,0.07777,7.8,Food at home,age_2021.xlsx,Table 1300
+2021,35-44,gasoline_and_motor_oil,2569.0,0.02375,0.03223,3.2,"Gasoline, other fuels, and motor oil",age_2021.xlsx,Table 1300
+2021,35-44,health_care,5142.0,0.04753,0.06451,6.5,Healthcare,age_2021.xlsx,Table 1300
+2021,35-44,health_insurance,3201.0,0.02959,0.04016,4.0,Health insurance,age_2021.xlsx,Table 1300
+2021,35-44,household_furnishings,3074.0,0.02842,0.03856,3.9,Household furnishings and equipment,age_2021.xlsx,Table 1300
+2021,35-44,household_operations,2439.0,0.02255,0.0306,3.1,Household operations,age_2021.xlsx,Table 1300
+2021,35-44,housekeeping_supplies,795.0,0.00735,0.00997,1.0,Housekeeping supplies,age_2021.xlsx,Table 1300
+2021,35-44,housing,26342.0,0.24351,0.33046,33.0,Housing,age_2021.xlsx,Table 1300
+2021,35-44,housing_other_ex_childcare,5193.0,0.04801,0.06515,,Housing - shelter - utilities - personal services,age_2021.xlsx,Table 1300
+2021,35-44,income_before_taxes,108176.0,1.0,1.35709,,Income before taxes,age_2021.xlsx,Table 1300
+2021,35-44,pensions_and_social_security,10573.0,0.09774,0.13264,13.3,Pensions and Social Security,age_2021.xlsx,Table 1300
+2021,35-44,personal_insurance_and_pensions,11065.0,0.10229,0.13881,13.9,Personal insurance and pensions,age_2021.xlsx,Table 1300
+2021,35-44,personal_services,1116.0,0.01032,0.014,1.4,Personal services,age_2021.xlsx,Table 1300
+2021,35-44,shelter,15486.0,0.14316,0.19427,19.4,Shelter,age_2021.xlsx,Table 1300
+2021,35-44,total_expenditures,79712.0,0.73687,1.0,,Average annual expenditures,age_2021.xlsx,Table 1300
+2021,35-44,transportation,14302.0,0.13221,0.17942,17.9,Transportation,age_2021.xlsx,Table 1300
+2021,35-44,utilities,4547.0,0.04203,0.05704,5.7,"Utilities, fuels, and public services",age_2021.xlsx,Table 1300
+2021,35-44,vehicle_insurance,1622.0,0.01499,0.02035,2.0,Vehicle insurance,age_2021.xlsx,Table 1300
+2021,35-44,vehicle_purchases,7171.0,0.06629,0.08996,9.0,Vehicle purchases (net outlay),age_2021.xlsx,Table 1300
+2022,25-34,education,982.0,0.01097,0.01447,1.4,Education,age_2022.xlsx,Table 1300
+2022,25-34,food_at_home,5176.0,0.05782,0.07625,7.6,Food at home,age_2022.xlsx,Table 1300
+2022,25-34,gasoline_and_motor_oil,3131.0,0.03498,0.04612,4.6,"Gasoline, other fuels, and motor oil",age_2022.xlsx,Table 1300
+2022,25-34,health_care,3560.0,0.03977,0.05244,5.2,Healthcare,age_2022.xlsx,Table 1300
+2022,25-34,health_insurance,2325.0,0.02597,0.03425,3.4,Health insurance,age_2022.xlsx,Table 1300
+2022,25-34,household_furnishings,2333.0,0.02606,0.03437,3.4,Household furnishings and equipment,age_2022.xlsx,Table 1300
+2022,25-34,household_operations,2022.0,0.02259,0.02979,3.0,Household operations,age_2022.xlsx,Table 1300
+2022,25-34,housekeeping_supplies,722.0,0.00807,0.01064,1.1,Housekeeping supplies,age_2022.xlsx,Table 1300
+2022,25-34,housing,24301.0,0.27148,0.35798,35.8,Housing,age_2022.xlsx,Table 1300
+2022,25-34,housing_other_ex_childcare,4088.0,0.04567,0.06022,,Housing - shelter - utilities - personal services,age_2022.xlsx,Table 1300
+2022,25-34,income_before_taxes,89514.0,1.0,1.31865,,Income before taxes,age_2022.xlsx,Table 1300
+2022,25-34,pensions_and_social_security,8902.0,0.09945,0.13114,13.1,Pensions and Social Security,age_2022.xlsx,Table 1300
+2022,25-34,personal_insurance_and_pensions,9127.0,0.10196,0.13445,13.4,Personal insurance and pensions,age_2022.xlsx,Table 1300
+2022,25-34,personal_services,988.0,0.01104,0.01455,1.5,Personal services,age_2022.xlsx,Table 1300
+2022,25-34,shelter,15429.0,0.17236,0.22729,22.7,Shelter,age_2022.xlsx,Table 1300
+2022,25-34,total_expenditures,67883.0,0.75835,1.0,,Average annual expenditures,age_2022.xlsx,Table 1300
+2022,25-34,transportation,12089.0,0.13505,0.17809,17.8,Transportation,age_2022.xlsx,Table 1300
+2022,25-34,utilities,3796.0,0.04241,0.05592,5.6,"Utilities, fuels, and public services",age_2022.xlsx,Table 1300
+2022,25-34,vehicle_insurance,1548.0,0.01729,0.0228,2.3,Vehicle insurance,age_2022.xlsx,Table 1300
+2022,25-34,vehicle_purchases,4504.0,0.05032,0.06635,6.6,Vehicle purchases (net outlay),age_2022.xlsx,Table 1300
+2022,35-44,education,1237.0,0.01047,0.01438,1.4,Education,age_2022.xlsx,Table 1300
+2022,35-44,food_at_home,6773.0,0.05733,0.07871,7.9,Food at home,age_2022.xlsx,Table 1300
+2022,35-44,gasoline_and_motor_oil,3818.0,0.03232,0.04437,4.4,"Gasoline, other fuels, and motor oil",age_2022.xlsx,Table 1300
+2022,35-44,health_care,5329.0,0.0451,0.06193,6.2,Healthcare,age_2022.xlsx,Table 1300
+2022,35-44,health_insurance,3516.0,0.02976,0.04086,4.1,Health insurance,age_2022.xlsx,Table 1300
+2022,35-44,household_furnishings,3075.0,0.02603,0.03574,3.6,Household furnishings and equipment,age_2022.xlsx,Table 1300
+2022,35-44,household_operations,2862.0,0.02422,0.03326,3.3,Household operations,age_2022.xlsx,Table 1300
+2022,35-44,housekeeping_supplies,788.0,0.00667,0.00916,0.9,Housekeeping supplies,age_2022.xlsx,Table 1300
+2022,35-44,housing,28975.0,0.24524,0.33673,33.7,Housing,age_2022.xlsx,Table 1300
+2022,35-44,housing_other_ex_childcare,5309.0,0.04493,0.0617,,Housing - shelter - utilities - personal services,age_2022.xlsx,Table 1300
+2022,35-44,income_before_taxes,118149.0,1.0,1.37304,,Income before taxes,age_2022.xlsx,Table 1300
+2022,35-44,pensions_and_social_security,11753.0,0.09948,0.13658,13.7,Pensions and Social Security,age_2022.xlsx,Table 1300
+2022,35-44,personal_insurance_and_pensions,12298.0,0.10409,0.14292,14.3,Personal insurance and pensions,age_2022.xlsx,Table 1300
+2022,35-44,personal_services,1417.0,0.01199,0.01647,1.6,Personal services,age_2022.xlsx,Table 1300
+2022,35-44,shelter,17316.0,0.14656,0.20123,20.1,Shelter,age_2022.xlsx,Table 1300
+2022,35-44,total_expenditures,86049.0,0.72831,1.0,,Average annual expenditures,age_2022.xlsx,Table 1300
+2022,35-44,transportation,15220.0,0.12882,0.17688,17.7,Transportation,age_2022.xlsx,Table 1300
+2022,35-44,utilities,4933.0,0.04175,0.05733,5.7,"Utilities, fuels, and public services",age_2022.xlsx,Table 1300
+2022,35-44,vehicle_insurance,1746.0,0.01478,0.02029,2.0,Vehicle insurance,age_2022.xlsx,Table 1300
+2022,35-44,vehicle_purchases,5902.0,0.04995,0.06859,6.9,Vehicle purchases (net outlay),age_2022.xlsx,Table 1300
+2023,25-34,education,1118.0,0.01158,0.01556,1.6,Education,age_2023.xlsx,Table 1300
+2023,25-34,food_at_home,5537.0,0.05737,0.07705,7.7,Food at home,age_2023.xlsx,Table 1300
+2023,25-34,gasoline_and_motor_oil,2593.0,0.02687,0.03608,3.6,Gasoline and other fuels,age_2023.xlsx,Table 1300
+2023,25-34,health_care,3532.0,0.0366,0.04915,4.9,Healthcare,age_2023.xlsx,Table 1300
+2023,25-34,health_insurance,2291.0,0.02374,0.03188,3.2,Health insurance,age_2023.xlsx,Table 1300
+2023,25-34,household_furnishings,2468.0,0.02557,0.03434,3.4,Household furnishings and equipment,age_2023.xlsx,Table 1300
+2023,25-34,household_operations,2032.0,0.02105,0.02827,2.8,Household operations,age_2023.xlsx,Table 1300
+2023,25-34,housekeeping_supplies,566.0,0.00586,0.00788,0.8,Housekeeping supplies,age_2023.xlsx,Table 1300
+2023,25-34,housing,25317.0,0.26231,0.35228,35.2,Housing,age_2023.xlsx,Table 1300
+2023,25-34,housing_other_ex_childcare,4103.0,0.04251,0.05709,,Housing - shelter - utilities - personal services,age_2023.xlsx,Table 1300
+2023,25-34,income_before_taxes,96514.0,1.0,1.34295,,Income before taxes,age_2023.xlsx,Table 1300
+2023,25-34,pensions_and_social_security,10002.0,0.10363,0.13917,13.9,Pensions and Social Security,age_2023.xlsx,Table 1300
+2023,25-34,personal_insurance_and_pensions,10281.0,0.10652,0.14306,14.3,Personal insurance and pensions,age_2023.xlsx,Table 1300
+2023,25-34,personal_services,963.0,0.00998,0.0134,1.3,Personal services,age_2023.xlsx,Table 1300
+2023,25-34,shelter,16464.0,0.17059,0.22909,22.9,Shelter,age_2023.xlsx,Table 1300
+2023,25-34,total_expenditures,71867.0,0.74463,1.0,,Average annual expenditures,age_2023.xlsx,Table 1300
+2023,25-34,transportation,12879.0,0.13344,0.17921,17.9,Transportation,age_2023.xlsx,Table 1300
+2023,25-34,utilities,3787.0,0.03924,0.05269,5.3,"Utilities, fuels, and public services",age_2023.xlsx,Table 1300
+2023,25-34,vehicle_insurance,1713.0,0.01775,0.02384,2.4,Vehicle insurance,age_2023.xlsx,Table 1300
+2023,25-34,vehicle_purchases,5760.0,0.05968,0.08015,8.0,Vehicle purchases (net outlay),age_2023.xlsx,Table 1300
+2023,35-44,education,1732.0,0.0137,0.01905,1.9,Education,age_2023.xlsx,Table 1300
+2023,35-44,food_at_home,7211.0,0.05702,0.07929,7.9,Food at home,age_2023.xlsx,Table 1300
+2023,35-44,gasoline_and_motor_oil,3235.0,0.02558,0.03557,3.6,Gasoline and other fuels,age_2023.xlsx,Table 1300
+2023,35-44,health_care,5509.0,0.04356,0.06058,6.1,Healthcare,age_2023.xlsx,Table 1300
+2023,35-44,health_insurance,3671.0,0.02903,0.04037,4.0,Health insurance,age_2023.xlsx,Table 1300
+2023,35-44,household_furnishings,2861.0,0.02262,0.03146,3.1,Household furnishings and equipment,age_2023.xlsx,Table 1300
+2023,35-44,household_operations,3011.0,0.02381,0.03311,3.3,Household operations,age_2023.xlsx,Table 1300
+2023,35-44,housekeeping_supplies,927.0,0.00733,0.01019,1.0,Housekeeping supplies,age_2023.xlsx,Table 1300
+2023,35-44,housing,30156.0,0.23845,0.33161,33.2,Housing,age_2023.xlsx,Table 1300
+2023,35-44,housing_other_ex_childcare,5256.0,0.04156,0.0578,,Housing - shelter - utilities - personal services,age_2023.xlsx,Table 1300
+2023,35-44,income_before_taxes,126466.0,1.0,1.39067,,Income before taxes,age_2023.xlsx,Table 1300
+2023,35-44,pensions_and_social_security,12666.0,0.10015,0.13928,13.9,Pensions and Social Security,age_2023.xlsx,Table 1300
+2023,35-44,personal_insurance_and_pensions,13220.0,0.10453,0.14537,14.5,Personal insurance and pensions,age_2023.xlsx,Table 1300
+2023,35-44,personal_services,1543.0,0.0122,0.01697,1.7,Personal services,age_2023.xlsx,Table 1300
+2023,35-44,shelter,18322.0,0.14488,0.20148,20.1,Shelter,age_2023.xlsx,Table 1300
+2023,35-44,total_expenditures,90939.0,0.71908,1.0,,Average annual expenditures,age_2023.xlsx,Table 1300
+2023,35-44,transportation,15326.0,0.12119,0.16853,16.9,Transportation,age_2023.xlsx,Table 1300
+2023,35-44,utilities,5035.0,0.03981,0.05537,5.5,"Utilities, fuels, and public services",age_2023.xlsx,Table 1300
+2023,35-44,vehicle_insurance,1846.0,0.0146,0.0203,2.0,Vehicle insurance,age_2023.xlsx,Table 1300
+2023,35-44,vehicle_purchases,6363.0,0.05031,0.06997,7.0,Vehicle purchases (net outlay),age_2023.xlsx,Table 1300
+2024,25-34,education,1418.0,0.01383,0.01904,1.9,Education,age_2024.xlsx,Table 1300
+2024,25-34,food_at_home,5712.0,0.05573,0.0767,7.7,Food at home,age_2024.xlsx,Table 1300
+2024,25-34,gasoline_and_motor_oil,2655.0,0.0259,0.03565,3.6,Gasoline and other fuels,age_2024.xlsx,Table 1300
+2024,25-34,health_care,3825.0,0.03732,0.05136,5.1,Healthcare,age_2024.xlsx,Table 1300
+2024,25-34,health_insurance,2613.0,0.02549,0.03509,3.5,Health insurance,age_2024.xlsx,Table 1300
+2024,25-34,household_furnishings,2055.0,0.02005,0.02759,2.8,Household furnishings and equipment,age_2024.xlsx,Table 1300
+2024,25-34,household_operations,1902.0,0.01856,0.02554,2.6,Household operations,age_2024.xlsx,Table 1300
+2024,25-34,housekeeping_supplies,692.0,0.00675,0.00929,0.9,Housekeeping supplies,age_2024.xlsx,Table 1300
+2024,25-34,housing,26380.0,0.25738,0.35421,35.4,Housing,age_2024.xlsx,Table 1300
+2024,25-34,housing_other_ex_childcare,3756.0,0.03665,0.05043,,Housing - shelter - utilities - personal services,age_2024.xlsx,Table 1300
+2024,25-34,income_before_taxes,102494.0,1.0,1.37622,,Income before taxes,age_2024.xlsx,Table 1300
+2024,25-34,personal_insurance_and_pensions,10701.0,0.10441,0.14369,14.4,Personal insurance and pensions,age_2024.xlsx,Table 1300
+2024,25-34,personal_services,892.0,0.0087,0.01198,1.2,Personal services,age_2024.xlsx,Table 1300
+2024,25-34,shelter,17656.0,0.17226,0.23707,23.7,Shelter,age_2024.xlsx,Table 1300
+2024,25-34,total_expenditures,74475.0,0.72663,1.0,,Average annual expenditures,age_2024.xlsx,Table 1300
+2024,25-34,transportation,12802.0,0.1249,0.1719,17.2,Transportation,age_2024.xlsx,Table 1300
+2024,25-34,utilities,4076.0,0.03977,0.05473,5.5,"Utilities, fuels, and public services",age_2024.xlsx,Table 1300
+2024,25-34,vehicle_insurance,1888.0,0.01842,0.02535,2.5,Vehicle insurance,age_2024.xlsx,Table 1300
+2024,25-34,vehicle_purchases,5266.0,0.05138,0.07071,7.1,Vehicle purchases (net outlay),age_2024.xlsx,Table 1300
+2024,35-44,education,1445.0,0.01126,0.01584,1.6,Education,age_2024.xlsx,Table 1300
+2024,35-44,food_at_home,7411.0,0.05777,0.08124,8.1,Food at home,age_2024.xlsx,Table 1300
+2024,35-44,gasoline_and_motor_oil,3099.0,0.02416,0.03397,3.4,Gasoline and other fuels,age_2024.xlsx,Table 1300
+2024,35-44,health_care,5949.0,0.04637,0.06521,6.5,Healthcare,age_2024.xlsx,Table 1300
+2024,35-44,health_insurance,3911.0,0.03049,0.04287,4.3,Health insurance,age_2024.xlsx,Table 1300
+2024,35-44,household_furnishings,2683.0,0.02091,0.02941,2.9,Household furnishings and equipment,age_2024.xlsx,Table 1300
+2024,35-44,household_operations,2907.0,0.02266,0.03186,3.2,Household operations,age_2024.xlsx,Table 1300
+2024,35-44,housekeeping_supplies,999.0,0.00779,0.01095,1.1,Housekeeping supplies,age_2024.xlsx,Table 1300
+2024,35-44,housing,30369.0,0.23673,0.33289,33.3,Housing,age_2024.xlsx,Table 1300
+2024,35-44,housing_other_ex_childcare,5120.0,0.03991,0.05612,,Housing - shelter - utilities - personal services,age_2024.xlsx,Table 1300
+2024,35-44,income_before_taxes,128285.0,1.0,1.40619,,Income before taxes,age_2024.xlsx,Table 1300
+2024,35-44,personal_insurance_and_pensions,13465.0,0.10496,0.1476,14.8,Personal insurance and pensions,age_2024.xlsx,Table 1300
+2024,35-44,personal_services,1468.0,0.01144,0.01609,1.6,Personal services,age_2024.xlsx,Table 1300
+2024,35-44,shelter,18728.0,0.14599,0.20529,20.5,Shelter,age_2024.xlsx,Table 1300
+2024,35-44,total_expenditures,91229.0,0.71114,1.0,,Average annual expenditures,age_2024.xlsx,Table 1300
+2024,35-44,transportation,15581.0,0.12146,0.17079,17.1,Transportation,age_2024.xlsx,Table 1300
+2024,35-44,utilities,5053.0,0.03939,0.05539,5.5,"Utilities, fuels, and public services",age_2024.xlsx,Table 1300
+2024,35-44,vehicle_insurance,2155.0,0.0168,0.02362,2.4,Vehicle insurance,age_2024.xlsx,Table 1300
+2024,35-44,vehicle_purchases,6560.0,0.05114,0.07191,7.2,Vehicle purchases (net outlay),age_2024.xlsx,Table 1300
+2025,25-34,education,1163.0,0.01004,0.0148,1.5,Education,age_2025.xlsx,Table 1300
+2025,25-34,food_at_home,5425.0,0.04684,0.06904,6.9,Food at home,age_2025.xlsx,Table 1300
+2025,25-34,gasoline_and_motor_oil,2468.0,0.02131,0.03141,3.1,Gasoline and other fuels,age_2025.xlsx,Table 1300
+2025,25-34,health_care,4347.0,0.03753,0.05532,5.5,Healthcare,age_2025.xlsx,Table 1300
+2025,25-34,health_insurance,3040.0,0.02625,0.03869,3.9,Health insurance,age_2025.xlsx,Table 1300
+2025,25-34,household_furnishings,2212.0,0.0191,0.02815,2.8,Household furnishings and equipment,age_2025.xlsx,Table 1300
+2025,25-34,household_operations,1938.0,0.01673,0.02466,2.5,Household operations,age_2025.xlsx,Table 1300
+2025,25-34,housekeeping_supplies,612.0,0.00528,0.00779,0.8,Housekeeping supplies,age_2025.xlsx,Table 1300
+2025,25-34,housing,29324.0,0.25317,0.37318,37.3,Housing,age_2025.xlsx,Table 1300
+2025,25-34,housing_other_ex_childcare,3854.0,0.03327,0.04905,,Housing - shelter - utilities - personal services,age_2025.xlsx,Table 1300
+2025,25-34,income_before_taxes,115828.0,1.0,1.47403,,Income before taxes,age_2025.xlsx,Table 1300
+2025,25-34,personal_insurance_and_pensions,11720.0,0.10118,0.14915,14.9,Personal insurance and pensions,age_2025.xlsx,Table 1300
+2025,25-34,personal_services,909.0,0.00785,0.01157,1.2,Personal services,age_2025.xlsx,Table 1300
+2025,25-34,shelter,20487.0,0.17687,0.26072,26.1,Shelter,age_2025.xlsx,Table 1300
+2025,25-34,total_expenditures,78579.0,0.67841,1.0,,Average annual expenditures,age_2025.xlsx,Table 1300
+2025,25-34,transportation,12345.0,0.10658,0.1571,15.7,Transportation,age_2025.xlsx,Table 1300
+2025,25-34,utilities,4074.0,0.03517,0.05185,5.2,"Utilities, fuels, and public services",age_2025.xlsx,Table 1300
+2025,25-34,vehicle_insurance,1995.0,0.01722,0.02539,2.5,Vehicle insurance,age_2025.xlsx,Table 1300
+2025,25-34,vehicle_purchases,4405.0,0.03803,0.05606,5.6,Vehicle purchases (net outlay),age_2025.xlsx,Table 1300
+2025,35-44,education,1534.0,0.01102,0.01638,1.6,Education,age_2025.xlsx,Table 1300
+2025,35-44,food_at_home,7165.0,0.05148,0.07651,7.7,Food at home,age_2025.xlsx,Table 1300
+2025,35-44,gasoline_and_motor_oil,2928.0,0.02104,0.03127,3.1,Gasoline and other fuels,age_2025.xlsx,Table 1300
+2025,35-44,health_care,5843.0,0.04198,0.06239,6.2,Healthcare,age_2025.xlsx,Table 1300
+2025,35-44,health_insurance,3943.0,0.02833,0.0421,4.2,Health insurance,age_2025.xlsx,Table 1300
+2025,35-44,household_furnishings,3029.0,0.02176,0.03234,3.2,Household furnishings and equipment,age_2025.xlsx,Table 1300
+2025,35-44,household_operations,3165.0,0.02274,0.0338,3.4,Household operations,age_2025.xlsx,Table 1300
+2025,35-44,housekeeping_supplies,832.0,0.00598,0.00888,0.9,Housekeeping supplies,age_2025.xlsx,Table 1300
+2025,35-44,housing,32725.0,0.23513,0.34944,34.9,Housing,age_2025.xlsx,Table 1300
+2025,35-44,housing_other_ex_childcare,5300.0,0.03808,0.05659,,Housing - shelter - utilities - personal services,age_2025.xlsx,Table 1300
+2025,35-44,income_before_taxes,139176.0,1.0,1.48613,,Income before taxes,age_2025.xlsx,Table 1300
+2025,35-44,personal_insurance_and_pensions,14195.0,0.10199,0.15158,15.2,Personal insurance and pensions,age_2025.xlsx,Table 1300
+2025,35-44,personal_services,1726.0,0.0124,0.01843,1.8,Personal services,age_2025.xlsx,Table 1300
+2025,35-44,shelter,20415.0,0.14668,0.21799,21.8,Shelter,age_2025.xlsx,Table 1300
+2025,35-44,total_expenditures,93650.0,0.67289,1.0,,Average annual expenditures,age_2025.xlsx,Table 1300
+2025,35-44,transportation,15386.0,0.11055,0.16429,16.4,Transportation,age_2025.xlsx,Table 1300
+2025,35-44,utilities,5284.0,0.03797,0.05642,5.6,"Utilities, fuels, and public services",age_2025.xlsx,Table 1300
+2025,35-44,vehicle_insurance,2283.0,0.0164,0.02438,2.4,Vehicle insurance,age_2025.xlsx,Table 1300
+2025,35-44,vehicle_purchases,5956.0,0.04279,0.0636,6.4,Vehicle purchases (net outlay),age_2025.xlsx,Table 1300

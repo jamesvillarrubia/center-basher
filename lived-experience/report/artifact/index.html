@@ -1,0 +1,502 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.lx{display:grid;gap:var(--cds-gap-xl);max-width:1180px}
+.lx-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.01em;margin:0 0 var(--cds-gap-sm)}
+.lx-lede{font-size:17px;max-width:68ch;margin:0;color:var(--color-fg)}
+.lx-lede b{font-variant-numeric:tabular-nums}
+.lx-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.lx-sub{color:var(--color-fg-muted);margin:0 0 var(--cds-gap-md);max-width:72ch}
+.lx-ctl{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-md)}
+.lx-bars{display:grid;gap:6px;min-height:420px}
+.lx-row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em;gap:var(--cds-gap-sm);align-items:center;padding:4px 0;border-bottom:1px solid var(--color-border-line)}
+.lx-row .lab{font-size:14px;line-height:1.25}
+.lx-row .lab small{display:block;color:var(--color-fg-muted);font-size:13px;font-variant-numeric:tabular-nums}
+.lx-track{position:relative;height:22px}
+.lx-track .zero{position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--cds-chart-axis)}
+.lx-track .bar{position:absolute;top:3px;height:16px;border-radius:3px}
+.lx-row .val{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.lx-axis{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em;gap:var(--cds-gap-sm);color:var(--cds-text-secondary);font-size:13px}
+.lx-axis span{display:flex;justify-content:space-between}
+.lx-key{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:14px;color:var(--color-fg-muted);margin-bottom:var(--cds-gap-md)}
+.lx-key i{display:inline-block;width:22px;height:12px;vertical-align:-1px;margin-right:6px;border-radius:2px}
+.lx-key .band{background:color-mix(in srgb,var(--color-fg) 9%,transparent)}
+.lx-key .avg{height:4px;vertical-align:3px;background:var(--color-fg)}
+.lx-key .line{height:2px;vertical-align:4px}
+.lx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:var(--cds-gap-lg);min-height:600px}
+.lx-panel{position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.lx-panel h3{font-size:14px;font-weight:var(--cds-font-weight-medium);margin:0;line-height:1.3}
+.lx-panel .chg{font-size:13px;font-variant-numeric:tabular-nums;margin:2px 0 6px}
+.lx-panel svg{display:block;width:100%;height:150px;overflow:visible}
+.lx-panel svg text{font-size:12px;fill:var(--cds-text-secondary)}
+.lx-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:4px 8px;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;z-index:2}
+.lx-scroll{overflow-x:auto}
+.lx-heat{border-collapse:separate;border-spacing:3px;width:100%;min-width:640px;font-variant-numeric:tabular-nums}
+.lx-heat th{font-size:14px;font-weight:var(--cds-font-weight-medium);text-align:left;vertical-align:bottom;padding:4px 8px}
+.lx-heat th small{display:block;font-weight:400;font-size:13px;color:var(--color-fg-muted)}
+.lx-heat td{padding:8px 10px;border-radius:4px;vertical-align:top;font-size:14px;line-height:1.3}
+.lx-heat td.m{background:none;padding-left:0;width:28%}
+.lx-heat td.m small{display:block;color:var(--color-fg-muted);font-size:13px}
+.lx-heat td .v{font-size:16px;font-weight:var(--cds-font-weight-medium);display:block}
+.lx-heat td .c{display:block;font-size:13px}
+.lx-heat td .o{display:block;font-size:13px;color:var(--color-fg-muted);margin-top:2px}
+.lx-heat tr.cat td{padding:10px 10px;font-size:20px;font-weight:var(--cds-font-weight-medium);text-align:center;border-top:2px solid var(--color-border-line)}
+.lx-heat tr.cat.top td{font-size:26px;border-top:none;padding:14px 10px}
+.lx-heat tr.cat.top td.m{font-size:18px}
+.lx-heat tr.cat td.m{font-size:16px;text-align:left;padding-left:0}
+.lx-heat tr.cat td.catnone{font-size:13px;color:var(--color-fg-muted);font-weight:400}
+.lx-heat tr:not(.cat) td{opacity:.92}
+.lx-heat tr.g td{padding:14px 0 2px;font-size:13px;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);background:none}
+.lx-heat td.ngc{box-shadow:inset 0 0 0 1px var(--color-border-line);color:var(--color-fg)}
+.lx-heat tr.ng td.m{font-style:italic}
+.lx-heat td.base{box-shadow:inset 0 0 0 1px var(--color-border-line)}
+.lx-heat td.none{color:var(--color-fg-muted);background:none;box-shadow:inset 0 0 0 1px var(--color-border-line)}
+.lx-heat td.proj{background-image:repeating-linear-gradient(135deg,color-mix(in srgb,var(--color-fg) 10%,transparent) 0 2px,transparent 2px 7px)}
+.n0{background-color:color-mix(in srgb,var(--color-fg) 7%,transparent)}
+.w1{background-color:color-mix(in srgb,#ec4647 18%,transparent)}
+.w2{background-color:color-mix(in srgb,#ec4647 34%,transparent)}
+.w3{background-color:color-mix(in srgb,#ec4647 52%,transparent)}
+.v1{background-color:color-mix(in srgb,#e0a800 16%,transparent)}
+.v2{background-color:color-mix(in srgb,#e0a800 30%,transparent)}
+.v3{background-color:color-mix(in srgb,#e0a800 46%,transparent)}
+.b1{background-color:color-mix(in srgb,#12a150 18%,transparent)}
+.b2{background-color:color-mix(in srgb,#12a150 34%,transparent)}
+.b3{background-color:color-mix(in srgb,#12a150 52%,transparent)}
+.lx-legend{display:flex;flex-wrap:wrap;align-items:center;gap:3px;font-size:13px;color:var(--color-fg-muted);margin-bottom:var(--cds-gap-md)}
+.lx-legend .h{display:inline-block;width:30px;height:14px;border-radius:2px}
+.lx-legend>span:first-child{margin-right:6px}
+.lx-legend-note{margin-left:var(--cds-gap-md)}
+.lx-budget{border-collapse:separate;border-spacing:3px;width:100%;max-width:900px;font-variant-numeric:tabular-nums}
+.lx-budget th{font-size:14px;font-weight:var(--cds-font-weight-medium);text-align:left;vertical-align:bottom;padding:4px 8px}
+.lx-budget th small{display:block;font-weight:400;font-size:13px;color:var(--color-fg-muted)}
+.lx-budget td{padding:8px 10px;border-radius:4px;font-size:15px}
+.lx-budget td.l{padding-left:0}
+.lx-budget td small{display:block;font-size:13px;color:var(--color-fg-muted)}
+.lx-budget tr.sum td{font-weight:var(--cds-font-weight-medium);border-top:2px solid var(--color-border-line)}
+.lx-budget tr.key td{font-size:17px;font-weight:var(--cds-font-weight-semibold,600);border-top:3px solid var(--color-fg-default,currentColor)}
+.lx-contrib{border-collapse:collapse;width:100%;max-width:760px;font-variant-numeric:tabular-nums;font-size:14px}
+.lx-contrib th{text-align:left;font-weight:var(--cds-font-weight-medium);padding:6px 8px;border-bottom:1px solid var(--color-border-line)}
+.lx-contrib td{padding:6px 8px;border-bottom:1px solid var(--color-border-line)}
+.lx-contrib tr.grp td{padding-top:14px;font-size:13px;color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);border-bottom:none}
+.lx-contrib tr.tot td{font-weight:var(--cds-font-weight-medium);border-bottom:none}
+.lx-bad{color:var(--color-bad)}
+.lx-ok{color:var(--color-ok)}
+.lx-fail{color:var(--color-fg-muted)}
+.lx-notes{color:var(--color-fg-muted);max-width:72ch}
+.lx-notes li{margin-bottom:6px}
+@media(max-width:620px){.lx-row,.lx-axis{grid-template-columns:minmax(0,1fr) 6.5em}.lx-row .lx-track,.lx-axis .mid{grid-column:1/-1;grid-row:2}.lx-axis .lead{display:none}}
+</style>
+
+<div class="lx" lang="en">
+  <header class="lx-head" id="top">
+    <h1>Four generations in their 30s: what got better, what got worse</h1>
+    <p class="lx-lede">Real income for householders 25-44 rose between late boomers' 30s and millennials', but a young family's basket rose faster. After housing, health coverage, transportation, education, childcare and student loans, a late boomer household had <b data-draw="l2boomer" data-source="changes" data-field="boomer_value" data-where="id=L2">—</b> of its income left; a millennial household had <b data-draw="l2mill" data-source="changes" data-field="millennial_value" data-where="id=L2">—</b>. The basket took <b data-draw="b3boomer" data-source="changes" data-field="boomer_value" data-where="id=B3">—</b> of income then and <b data-draw="b3mill" data-source="changes" data-field="millennial_value" data-where="id=B3">—</b> now; health premiums, housing, childcare and student loans drove the rise. Item by item, millennials were 5% or more worse off than Gen X on <b data-draw="nworse" data-source="tally" data-field="worse" data-row="0">—</b> of <b data-draw="ntotal" data-source="tally" data-field="total" data-row="0">—</b> graded measures.</p>
+  </header>
+
+  <section class="lx-sec" id="budget">
+    <h2>How much of a young family's income the same basket takes</h2>
+    <p class="lx-sub">Average over each generation's 30s. Income is the median for householders 25-44, in 2025 dollars. Every other line is a share of that income: what a young family's 1990s amount of the item costs at that generation's prices (student loans are each generation's actual borrowing). A raise helps only as far as these costs did not rise with it. Under each share is the change from early boomers in percentage points; red means a cost took more of income, or less was left. For millennials, 4.2 points of income is about $4,000 a year.</p>
+    <div class="lx-scroll">
+      <table class="lx-budget">
+        <thead><tr><th scope="col">Line</th><th scope="col">Early boomers<small>born 1950, 30s in 1980-1989</small></th><th scope="col">Late boomers<small>born 1960, 30s in 1990-1999</small></th><th scope="col">Gen X<small>born 1970, 30s in 2000-2009</small></th><th scope="col">Millennials<small>born 1985, 30s in 2015-2024</small></th></tr></thead>
+        <tbody data-draw="budget" data-source="budget"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="lx-sec" id="basket">
+    <h2>What moved each basket</h2>
+    <p class="lx-sub">Each item's effect on the basket between late boomers' 30s and millennials', in percentage points of householder income. The young-family basket weights what married couples with a child under 6 spent; health is priced by the worker's share of the family premium from 1999. The baskets hold the 1990s amounts fixed and ask what they cost now. Families actually spent a smaller share on these items because they bought less of most of them: the amount-bought column (households 25-44, BLS spending divided by each item's price) shows about 6% less housing and 24% less education than in the 1990s, more health care, and more transportation, which got cheaper. Weight is the item's share of income in the 1990s; the price column is the item's price relative to income in millennials' 30s, where 1.00 means it kept pace with income.</p>
+    <div class="lx-scroll">
+      <table class="lx-contrib">
+        <thead><tr><th scope="col">Item</th><th scope="col">Weight, 1990s</th><th scope="col">Price vs income, millennials' 30s</th><th scope="col">Amount bought, millennials' 30s (1990s = 100)</th><th scope="col">Effect on the basket</th></tr></thead>
+        <tbody data-draw="contrib" data-source="contributions"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="lx-sec" id="generations">
+    <h2>Each generation in its 30s, measure by measure</h2>
+    <p class="lx-sub">Each cell is the average over the decade that generation spent in its 30s. Rows are conditions (prices and terms families face) and outcomes (deaths, mobility, savings), which are colored, and household responses (borrowing, doubling up, buying), which are outlined and not graded, because a change in them can mean better or worse. Color shows the change from the first generation with data for that measure, in the direction that matters to a family: red is worse, blue is better, grey is within 5%. Gen Z turned 30 in 2025, so their column is a projection: it continues the change from Gen X to millennials for ten more birth years. It is striped, and the one year observed so far is printed under it.</p>
+    <div class="lx-legend" aria-hidden="true">
+      <span>Category grade</span><i class="h" style="background:color-mix(in srgb,#12a150 70%,transparent)"></i><span>A</span><i class="h" style="background:color-mix(in srgb,#e0a800 70%,transparent)"></i><span>C</span><i class="h" style="background:color-mix(in srgb,#ec4647 70%,transparent)"></i><span>F</span>
+      <span class="lx-legend-note">The large letter in each category's first row grades that generation against the average of the generations measured for each row (A: 15% or more better than that average, C: within 5%, F: 25% or more worse), then averages the category's graded rows so every category counts once. The Gen Z projection is graded but not part of the average. The rows underneath are colored in dollars per year (2025 dollars): each cell by how far it sits from its row's average across the measured generations, on one scale for the whole table (square-root, so smaller swings stay visible). Red means it costs more or leaves less; green the reverse. The dollar basis is under each row's name; rows with no dollar measure (living with parents, mobility, TV prices, household responses) are not colored. Original figures are kept; the dollar line under each value is context. Italic rows are household responses and are not graded.</span>
+    </div>
+    <div class="lx-scroll">
+      <table class="lx-heat">
+        <thead><tr>
+          <th scope="col">Measure</th>
+          <th scope="col">Early boomers<small>born 1950, 30s in 1980-1989</small></th>
+          <th scope="col">Late boomers<small>born 1960, 30s in 1990-1999</small></th>
+          <th scope="col">Gen X<small>born 1970, 30s in 2000-2009</small></th>
+          <th scope="col">Millennials<small>born 1985, 30s in 2015-2024</small></th>
+          <th scope="col">Gen Z, projected<small>born 1995, 30s from 2025</small></th>
+        </tr></thead>
+        <tbody data-draw="heat" data-source="changes"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="lx-sec" id="over-time">
+    <h2>Each measure year by year since 1990</h2>
+    <p class="lx-sub">Grey bands mark the decade each group spent in its 30s: born 1960 (1990-1999), born 1970 (2000-2009), born 1985 (2015-2024). The dark bar across each band is that group's average. Point at a chart to read a year.</p>
+    <div class="lx-key"><span><i class="line" data-draw="keyline"></i>Yearly value</span><span><i class="band"></i>A group's 30s</span><span><i class="avg"></i>That group's average</span></div>
+    <div class="lx-grid dash-skeleton" data-draw="multiples" data-source="series changes"></div>
+  </section>
+
+  <details class="lx-notes" id="notes">
+    <summary>What the measures are and where they come from</summary>
+    <ul>
+      <li>Pay and income: BLS median usual weekly earnings of full-time workers (1982-84 dollars) and Census median household income, inflation-adjusted.</li>
+      <li>Housing: payment on the median new house with 10% down at the year's 30-year rate; the down payment in months of median household income; CPI rent relative to median full-time pay. Property tax and insurance are left out.</li>
+      <li>Day care, tuition and TVs: the CPI index for each, divided by median full-time pay, 1990 = 100. Tuition is the published price, not the price after grants.</li>
+      <li>Education debt and savings: Federal Reserve Survey of Consumer Finances microdata, families headed by someone aged 30 to 39. Savings means net worth minus retirement accounts and home equity, in 2025 dollars. The survey runs every three years; years between surveys are filled in a straight line.</li>
+      <li>Health: KFF Employer Health Benefits Survey worker contribution for family coverage, relative to median full-time pay (from 1999); CDC WONDER age-adjusted death rate at ages 25 to 54 (2024 not yet marked final).</li>
+      <li>Commute: Census 1990 and 2000, American Community Survey from 2006, people who travel to work; one-way minutes times two times 240 workdays.</li>
+      <li>Credit cards: New York Fed, share of balances held by 30-to-39-year-olds that went 90 days or more delinquent, fourth quarter.</li>
+      <li>Fixed basket: the amounts households headed by 25-44-year-olds bought of housing, health care, transportation and education in 1990-1999 (BLS Consumer Expenditure Survey), priced with each item's CPI (housing in three parts: shelter with the rent index, utilities with the fuels and utilities index, and furnishings, supplies and household services with the furnishings and operations index; CE babysitting and day care are removed so childcare is counted once, A-047) and divided by the median income of householders 25-44 (Census table H-10), both relative to 1990-1999. It answers what the 1990s basket would cost now; the row under it shows what families actually spent. Split by item, millennials' 30s vs late boomers': housing about the same price relative to income but about 6% less of it bought; health care 9% more expensive and 23% more bought; transportation 25% cheaper and 9% more bought; education 56% more expensive and 24% less bought. It leaves out childcare (no age-table line) and the employer share of health premiums, and the transportation and medical price indexes adjust for quality.</li>
+      <li>Housing responses: housing cost actually paid (ACS microdata, from 2005; CE spending, from 1984), adults 25-34 living with a parent (Census CPS), and householders 30-39 who own. Lower spending can mean doubling up, so these are not graded.</li>
+      <li>Credit: the card interest rate is graded (Fed G.19). Delinquency is a response: it fell for 30-somethings, which can reflect tighter lending after the 2009 CARD Act, 2020-21 stimulus, or more careful borrowing.</li>
+      <li>Counting: a change under 5% either way reads as about the same and is not counted. Working-age deaths are compared without 2020-2022; with them, millennials' decade is 9% worse than Gen X's.</li>
+      <li>Childcare: the modeled row starts from what paying families spent in the 1990s (Census SIPP, about 7% of family income) and moves with the CPI for day care relative to householder income. The survey's own later readings are lower (6.4% in 2005, 7.2% in 2011), so paying families appear to have bought less or cheaper care.</li>
+      <li>Gen Z projection: each measure's last 15 years of change, continued in a straight line from where it stands today, to Gen Z's 30s; shares capped at 100%. It shows where current trends lead, not a forecast (A-028).</li>
+      <li>Mobility: share of each birth cohort earning more than their parents at about 30 (Chetty et al., 2017). Data end with people born in 1984.</li>
+      <li>Income spread and jobs: Census Current Population Survey (ASEC) microdata, 1980-2025, from IPUMS CPS (Flood et al., IPUMS CPS: Version 14.0, Minneapolis, MN: IPUMS, 2026, https://doi.org/10.18128/D030.V14.0). The basket at the 20th and 80th percentiles uses household income of householders 30-39 (A-049). A family-supporting job is full-time and full-year, pays at least the 1990s median wage of full-year full-time workers 30-39 ($56,180 in 2025 dollars), and includes the employer's health plan in the worker's name and a retirement plan; the 1987 health-question change and the 2014 retirement-question change are handled as described in A-048.</li>
+      <li>Negative net worth: Federal Reserve Survey of Consumer Finances summary extract, families headed by someone 30-39, every three years from 1989. Marriage and first-birth ages: Census table MS-2 and NCHS National Vital Statistics Reports; shown, not graded.</li>
+      <li>Most rows cover all ages, not only parents in their 30s. Draft research, December 2026.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+{
+  const pctUnits = /^percent/;
+  window.lxFmt = (v, unit) => {
+    if (v == null || isNaN(v)) return '–';
+    if (/dollars per week/.test(unit)) return '$' + d3.format(',.0f')(v) + '/wk';
+    if (/dollars/.test(unit)) return '$' + d3.format(',.1f')(v / 1000) + 'k';
+    if (pctUnits.test(unit)) return d3.format('.1f')(v) + '%';
+    if (/months/.test(unit)) return d3.format('.1f')(v) + ' mo';
+    if (/years of income/.test(unit)) return d3.format('.2f')(v) + ' yrs';
+    if (/hours/.test(unit)) return d3.format(',.0f')(v) + ' h';
+    if (/deaths/.test(unit)) return d3.format(',.0f')(v);
+    return d3.format(',.0f')(v);
+  };
+  const fmt = window.lxFmt;
+  const BAND = 5; // A-033
+  const words = (w) => w == null ? 'no data' : Math.abs(w) < 0.5 ? 'no change' : Math.abs(w) < BAND ? `about the same (${Math.round(Math.abs(w))}% ${w > 0 ? 'worse' : 'better'})` : `${Math.round(Math.abs(w))}% ${w > 0 ? 'worse' : 'better'}`;
+  const cls = (w) => w == null ? 'lx-fail' : w >= BAND ? 'lx-bad' : w <= -BAND ? 'lx-ok' : '';
+
+  dash.calc('tally', {
+    inputs: ['changes'],
+    title: 'Measures worse for people born 1985 than 1970',
+    description: 'Counts graded measures (conditions and outcomes, excluding the basket itself) whose change, born 1985 vs born 1970 over ages 30-39, is 5% or more in the worse direction (A-033).',
+    fn: (changes) => {
+      const graded = changes.filter((r) => (r.role === 'condition' || r.role === 'outcome') && !['B1', 'B2', 'B3', 'L2'].includes(r.id) && r.worse_vs_1970 != null);
+      return [{worse: graded.filter((r) => r.worse_vs_1970 >= 5).length, total: graded.length}];
+    },
+  });
+
+  const tallyDraw = (field) => (el) => {
+    const t = dash.data('tally');
+    el.textContent = t.status === 'ok' && t.data && t.data[0] ? String(t.data[0][field]) : '—';
+  };
+  dash.draw('nworse', tallyDraw('worse'));
+  dash.draw('ntotal', tallyDraw('total'));
+
+  dash.draw('keyline', (el) => { el.style.background = dash.colors[0]; });
+  const b1Draw = (field) => (el) => {
+    const d = dash.data('changes');
+    const r = d.status === 'ok' ? d.data.find((x) => x.id === 'B1') : null;
+    el.textContent = r && r[field] != null ? d3.format('.1f')(r[field]) + '%' : '—';
+  };
+  dash.draw('b1boomer', b1Draw('boomer_value'));
+  dash.draw('b1mill', b1Draw('millennial_value'));
+  const b2Draw = (field) => (el) => {
+    const d = dash.data('changes');
+    const r = d.status === 'ok' ? d.data.find((x) => x.id === 'B2') : null;
+    el.textContent = r && r[field] != null ? d3.format('.1f')(r[field]) + '%' : '—';
+  };
+  const b3Draw = (field) => (el) => {
+    const d = dash.data('changes');
+    const r = d.status === 'ok' ? d.data.find((x) => x.id === 'B3') : null;
+    el.textContent = r && r[field] != null ? d3.format('.1f')(r[field]) + '%' : '—';
+  };
+  const l2Draw = (field) => (el) => {
+    const d = dash.data('changes');
+    const r = d.status === 'ok' ? d.data.find((x) => x.id === 'L2') : null;
+    el.textContent = r && r[field] != null ? d3.format('.0f')(r[field]) + '%' : '—';
+  };
+  dash.draw('l2boomer', l2Draw('boomer_value'));
+  dash.draw('l2mill', l2Draw('millennial_value'));
+  dash.draw('b3boomer', b3Draw('boomer_value'));
+  dash.draw('b3genx', b3Draw('genx_value'));
+  dash.draw('b3mill', b3Draw('millennial_value'));
+  dash.draw('b2boomer', b2Draw('boomer_value'));
+  dash.draw('b2mill', b2Draw('millennial_value'));
+  dash.draw('budget', (el) => {
+    const d = dash.data('budget');
+    el.replaceChildren();
+    if (d.status !== 'ok') {
+      if (d.status === 'error') { const tr = el.insertRow(); const td = tr.insertCell(); td.colSpan = 6; td.textContent = 'This table could not load its data.'; }
+      return;
+    }
+    const gens = ['boomer50', 'boomer', 'genx', 'millennial'];
+    // A-046: every line is a share of that generation's income, so a raise counts only
+    // as far as costs did not rise with it. Color: change in percentage points from early
+    // boomers, one scale for every colored row. Income and the basket total are not filled.
+    const inc = d.data.find((r) => r.line === 'Income');
+    const share = (r, g) => r[g] / inc[g] * 100;
+    const pts = (r, g) => share(r, g) - share(r, 'boomer50');
+    const plain = (r) => r === inc || r.line === 'Basket total';
+    const maxPts = Math.max(0.1, ...d.data.filter((r) => !plain(r)).flatMap((r) => gens.slice(1).map((g) => Math.abs(pts(r, g)))));
+    const money = (v) => '$' + d3.format(',.0f')(Math.round(v / 100) * 100);
+    const pct = d3.format('.1f');
+    d.data.forEach((r, i) => {
+      const tr = el.insertRow();
+      if (r.line === 'Left after the same basket') tr.className = 'sum key';
+      else if (plain(r)) tr.className = 'sum';
+      const name = tr.insertCell(); name.className = 'l'; name.textContent = r.line;
+      for (const g of gens) {
+        const td = tr.insertCell();
+        const vs = document.createElement('span');
+        vs.textContent = r === inc ? money(r[g]) : pct(share(r, g)) + '%';
+        vs.dataset.source = 'budget'; vs.dataset.field = g; vs.dataset.row = String(i);
+        td.appendChild(vs);
+        if (g === 'boomer50' || r === inc) continue;
+        const x = pts(r, g);
+        const sm = document.createElement('small');
+        sm.textContent = Math.abs(x) < 0.05 ? 'no change' : `${x > 0 ? '+' : '−'}${pct(Math.abs(x))} pts`;
+        td.appendChild(sm);
+        if (plain(r) || Math.abs(x) < 0.05) continue;
+        const worse = r.good_when_higher ? x < 0 : x > 0;
+        const a = Math.round(8 + 62 * Math.sqrt(Math.min(1, Math.abs(x) / maxPts)));
+        td.style.backgroundColor = `color-mix(in srgb, ${worse ? '#ec4647' : '#12a150'} ${a}%, transparent)`;
+      }
+    });
+  });
+
+  dash.draw('contrib', (el) => {
+    const d = dash.data('contributions');
+    el.replaceChildren();
+    if (d.status !== 'ok') {
+      if (d.status === 'error') { const tr = el.insertRow(); const td = tr.insertCell(); td.colSpan = 4; td.textContent = 'This table could not load its data.'; }
+      return;
+    }
+    const titles = {B3: 'Young family (married couple, child under 6)', B1: 'Average household, 25-44'};
+    let current = null;
+    d.data.forEach((r, i) => {
+      if (r.basket !== current) {
+        current = r.basket;
+        const h = el.insertRow(); h.className = 'grp';
+        const td = h.insertCell(); td.colSpan = 5; td.textContent = titles[r.basket] || r.basket;
+      }
+      const tr = el.insertRow();
+      if (r.item === 'total') tr.className = 'tot';
+      const name = tr.insertCell(); name.textContent = r.item === 'total' ? 'Whole basket' : r.item;
+      const wt = tr.insertCell(); wt.textContent = r.weight_pct_of_income_1990s == null ? '' : d3.format('.1f')(r.weight_pct_of_income_1990s) + '%';
+      const pr = tr.insertCell(); pr.textContent = r.price_vs_income_1985 == null ? '' : d3.format('.2f')(r.price_vs_income_1985);
+      const qb = tr.insertCell(); qb.textContent = r.amount_bought_1985_vs_1990s == null ? '' : d3.format('.0f')(r.amount_bought_1985_vs_1990s);
+      const ef = tr.insertCell();
+      const v = r.points_1960_to_1985;
+      ef.textContent = `${v > 0 ? '+' : v < 0 ? '−' : ''}${d3.format('.1f')(Math.abs(v))} points ${v > 0.05 ? 'worse' : v < -0.05 ? 'better' : ''}`.trim();
+      ef.className = v > 0.05 ? 'lx-bad' : v < -0.05 ? 'lx-ok' : '';
+      for (const [cell, f] of [[wt, 'weight_pct_of_income_1990s'], [pr, 'price_vs_income_1985'], [qb, 'amount_bought_1985_vs_1990s'], [ef, 'points_1960_to_1985']]) {
+        cell.dataset.source = 'contributions'; cell.dataset.field = f; cell.dataset.row = String(i);
+      }
+    });
+  });
+
+  const bin = (w) => w == null ? '' : w >= 30 ? 'w3' : w >= 15 ? 'w2' : w >= 5 ? 'w1' : w > -5 ? 'n0' : w > -15 ? 'b1' : w > -30 ? 'b2' : 'b3';
+  const mag = (x) => x == null ? 'ngc' : Math.abs(x) < 5 ? 'n0' : Math.abs(x) < 15 ? 'v1' : Math.abs(x) < 30 ? 'v2' : 'v3';
+  const GENS = [['boomer50', 1950], ['boomer', 1960], ['genx', 1970], ['millennial', 1985], ['genz', 1995]];
+  dash.draw('heat', (el) => {
+    const d = dash.data('changes');
+    el.replaceChildren();
+    if (d.status !== 'ok') {
+      if (d.status === 'error') { const tr = el.insertRow(); const td = tr.insertCell(); td.colSpan = 6; td.textContent = 'This table could not load its data.'; }
+      return;
+    }
+    // one dollar scale for the whole table: the largest distance from a row's average, any row, any generation
+    let USD_MAX = 1;
+    for (const r of d.data) {
+      const m = ['boomer50', 'boomer', 'genx', 'millennial'].map((g) => r[g + '_usd']).filter((x) => x != null);
+      if (m.length < 2) continue;
+      const mean = m.reduce((p, q) => p + q, 0) / m.length;
+      for (const g of ['boomer50', 'boomer', 'genx', 'millennial', 'genz']) if (r[g + '_usd'] != null) USD_MAX = Math.max(USD_MAX, Math.abs(r[g + '_usd'] - mean));
+    }
+    let subj = null;
+    for (const r of d.data) {
+      if (r.subject !== subj) {
+        subj = r.subject;
+        const g = el.insertRow(); g.className = subj === 'Bottom line' ? 'cat top' : 'cat';
+        const name = g.insertCell(); name.className = 'm'; name.textContent = subj;
+        const cats = dash.data('categories');
+        for (const [gen] of GENS) {
+          const c = g.insertCell();
+          const rec = cats.status === 'ok' ? cats.data.find((x) => x.subject === subj && x.gen === gen) : null;
+          const L = rec ? rec.letter : null;
+          const LET = {A: '#12a150', B: '#7fb33a', C: '#e0a800', D: '#ee7b2f', F: '#ec4647'};
+          if (L && LET[L]) {
+            c.textContent = L;
+            c.style.backgroundColor = `color-mix(in srgb, ${LET[L]} 70%, transparent)`;
+            c.title = `${rec.n_rows} graded row${rec.n_rows === 1 ? '' : 's'}`;
+          } else {
+            c.textContent = L === 'n/a' || L == null ? 'no data' : L;
+            c.className = 'catnone';
+          }
+          c.dataset.source = 'categories'; c.dataset.field = 'letter';
+          c.dataset.where = 'subject=' + encodeURIComponent(subj) + '&gen=' + gen;
+        }
+      }
+      const tr = el.insertRow();
+      const graded = r.role === 'condition' || r.role === 'outcome';
+      if (!graded) tr.className = 'ng';
+      const m = tr.insertCell(); m.className = 'm'; m.textContent = r.label;
+      const u = document.createElement('small');
+      const share = r.budget_weight == null ? 'not a household spending line'
+        : r.budget_weight >= 100 ? 'the whole budget'
+        : `${r.budget_item}: about ${d3.format('.1f')(r.budget_weight)}% of a young family's 1990s income`;
+      u.textContent = r.unit + (r.role === 'response' ? ', response' : r.role === 'denominator' ? ', the denominator' : '') + '. '
+        + (r.usd_basis ? `Colored by dollars per year: ${r.usd_basis}.` : 'No dollar measure: not colored.');
+      m.appendChild(u);
+      // A-039/A-043: color = dollar distance per year from the row's average across measured generations,
+      // signed by direction (red costs more or leaves less, green the reverse), one scale for the whole table
+      const usdOf = (g) => r[g + '_usd'];
+      const measured = ['boomer50', 'boomer', 'genx', 'millennial'].map(usdOf).filter((x) => x != null);
+      const rowMean = measured.length >= 2 ? measured.reduce((p, q) => p + q, 0) / measured.length : null;
+      const tint = (g) => {
+        const u = usdOf(g);
+        if (u == null || rowMean == null) return '';
+        const delta = u - rowMean;
+        if (Math.abs(delta) < 1) return '';
+        const worse = r.higher_is_worse ? delta > 0 : delta < 0;
+        const a = Math.round(6 + 64 * Math.sqrt(Math.min(1, Math.abs(delta) / USD_MAX)));
+        return `color-mix(in srgb, ${worse ? '#ec4647' : '#12a150'} ${a}%, transparent)`;
+      };
+      for (const [gen, co] of GENS) {
+        const td = tr.insertCell();
+        const v = r[gen + '_value'], w = r[gen + '_chg'];
+        const isBase = r.baseline === co;
+        const usable = gen === 'genz' ? v != null : v != null && r[gen + '_full'];
+        if (!usable) {
+          td.className = 'none' + (gen === 'genz' ? ' proj' : '');
+          td.textContent = gen === 'genz' ? 'no projection' : 'no data';
+        } else {
+          const rawv = r[gen + '_raw'];
+          td.className = (isBase ? 'base' : 'ngc') + (gen === 'genz' ? ' proj' : '');
+          td.style.backgroundColor = tint(gen);
+          const vs = document.createElement('span'); vs.className = 'v';
+          vs.textContent = fmt(v, r.unit);
+          vs.dataset.source = 'changes'; vs.dataset.field = gen + '_value'; vs.dataset.where = 'id=' + encodeURIComponent(r.id);
+          const cs = document.createElement('span'); cs.className = 'c';
+          const raw = r[gen + '_raw'];
+          cs.textContent = isBase ? 'starting point' : (graded || r.role === 'denominator') ? words(w) : (raw == null ? '' : Math.abs(raw) < 0.5 ? 'no change' : `${raw > 0 ? 'up' : 'down'} ${Math.round(Math.abs(raw))}% from the first column`);
+          td.append(vs, cs);
+          if (r[gen + '_usd'] != null) {
+            const ds = document.createElement('span'); ds.className = 'o';
+            ds.textContent = '≈ $' + d3.format(',.0f')(Math.round(r[gen + '_usd'] / 10) * 10) + ' a year';
+            td.appendChild(ds);
+          }
+        }
+        if (gen === 'genz' && r.genz_obs != null) {
+          const o = document.createElement('span'); o.className = 'o';
+          o.textContent = '2025, at 30: ' + fmt(r.genz_obs, r.unit) + (r.genz_contradicted ? ', already running the other way' : '');
+          o.dataset.source = 'changes'; o.dataset.field = 'genz_obs'; o.dataset.where = 'id=' + encodeURIComponent(r.id);
+          td.appendChild(o);
+        }
+      }
+    }
+  });
+
+  dash.draw('multiples', (el) => {
+    const s = dash.data('series');
+    const c = dash.data('changes');
+    if (s.status !== 'ok' || c.status !== 'ok') {
+      if (s.status === 'error' || c.status === 'error') { el.classList.remove('dash-skeleton'); el.textContent = 'These charts could not load their data.'; }
+      else if (s.status !== 'loading' && c.status !== 'loading') { el.classList.remove('dash-skeleton'); el.textContent = '—'; }
+      return;
+    }
+    el.classList.remove('dash-skeleton');
+    el.replaceChildren();
+    const bands = [[1960, 1990, 2000], [1970, 2000, 2010], [1985, 2015, 2025]];
+    const byId = d3.group(s.data, (r) => r.id);
+    for (const ch of c.data.filter((r) => r.id !== 'P1')) {
+      const pts = (byId.get(ch.id) || []).filter((p) => p.value != null).sort((a, b) => a.year - b.year);
+      const panel = document.createElement('div');
+      panel.className = 'lx-panel';
+      const h = document.createElement('h3');
+      h.textContent = ch.label;
+      const chg = document.createElement('div');
+      chg.className = 'chg ' + cls(ch.worse_vs_1970);
+      chg.textContent = `Born 1985 vs 1970: ${words(ch.worse_vs_1970)}`;
+      chg.dataset.source = 'changes';
+      chg.dataset.field = 'worse_vs_1970';
+      chg.dataset.where = 'id=' + encodeURIComponent(ch.id);
+      panel.append(h, chg);
+      el.appendChild(panel);
+      const svgEl = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svgEl.setAttribute('role', 'img');
+      svgEl.setAttribute('aria-label', `${ch.label}, yearly values since 1990, with each group's 30s shaded`);
+      panel.appendChild(svgEl);
+      const W = Math.max(200, svgEl.clientWidth || panel.clientWidth - 24), H = 150;
+      const m = {l: 48, r: 8, t: 6, b: 20};
+      const x = d3.scaleLinear([1990, 2025], [m.l, W - m.r]);
+      const vals = pts.map((p) => p.value).concat([ch.avg_1960, ch.avg_1970, ch.avg_1985].filter((v) => v != null));
+      const lo = d3.min(vals), hi = d3.max(vals);
+      const pad = (hi - lo) * 0.12 || 1;
+      const y0 = lo >= 0 && lo - pad < 0 ? 0 : lo - pad;
+      const y = d3.scaleLinear([y0, hi + pad], [H - m.b, m.t]).nice(3);
+      const svg = d3.select(svgEl).attr('viewBox', `0 0 ${W} ${H}`);
+      svg.selectAll('.b').data(bands).join('rect')
+        .attr('x', (b) => x(b[1])).attr('width', (b) => x(b[2]) - x(b[1]))
+        .attr('y', m.t).attr('height', H - m.b - m.t)
+        .style('fill', 'color-mix(in srgb, var(--color-fg) 9%, transparent)');
+      svg.append('g').selectAll('line').data(y.ticks(3)).join('line')
+        .attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y)
+        .style('stroke', 'var(--cds-chart-grid)');
+      svg.append('g').selectAll('text').data(y.ticks(3)).join('text')
+        .attr('x', m.l - 6).attr('y', (v) => y(v) + 4).attr('text-anchor', 'end').text((v) => fmt(v, ch.unit));
+      svg.append('g').selectAll('text').data([1990, 2000, 2010, 2020]).join('text')
+        .attr('x', x).attr('y', H - 4).attr('text-anchor', 'middle').text((v) => v);
+      svg.append('path').datum(pts)
+        .attr('d', d3.line().x((p) => x(p.year)).y((p) => y(p.value)))
+        .style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+      if (pts.length < 20) {
+        svg.append('g').selectAll('circle').data(pts).join('circle')
+          .attr('cx', (p) => x(p.year)).attr('cy', (p) => y(p.value)).attr('r', 2.5)
+          .style('fill', dash.colors[0]);
+      }
+      const avgs = bands.map((b) => ({b, v: ch['avg_' + b[0]]})).filter((a) => a.v != null);
+      svg.append('g').selectAll('line').data(avgs).join('line')
+        .attr('x1', (a) => x(a.b[1]) + 2).attr('x2', (a) => x(a.b[2]) - 2)
+        .attr('y1', (a) => y(a.v)).attr('y2', (a) => y(a.v))
+        .style('stroke', 'var(--color-fg)').style('stroke-width', 3).style('stroke-linecap', 'round');
+      const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b)
+        .style('stroke', 'var(--cds-chart-reference)').style('display', 'none');
+      const dot = svg.append('circle').attr('r', 4).style('fill', dash.colors[0]).style('display', 'none');
+      const tip = document.createElement('div');
+      tip.className = 'lx-tip';
+      tip.hidden = true;
+      panel.appendChild(tip);
+      svg.append('rect').attr('x', m.l).attr('y', 0).attr('width', W - m.l - m.r).attr('height', H)
+        .style('fill', 'transparent')
+        .on('pointermove', (ev) => {
+          const [mx] = d3.pointer(ev);
+          const yr = x.invert(mx);
+          const p = pts.length ? pts.reduce((best, q) => Math.abs(q.year - yr) < Math.abs(best.year - yr) ? q : best) : null;
+          if (!p) return;
+          rule.attr('x1', x(p.year)).attr('x2', x(p.year)).style('display', null);
+          dot.attr('cx', x(p.year)).attr('cy', y(p.value)).style('display', null);
+          tip.textContent = `${p.year}: ${fmt(p.value, ch.unit)}`;
+          tip.hidden = false;
+          const sx = svgEl.getBoundingClientRect().width / W;
+          const left = Math.min(Math.max(0, x(p.year) * sx - 40), panel.clientWidth - 110);
+          tip.style.left = left + 'px';
+          tip.style.top = (svgEl.offsetTop - 6) + 'px';
+        })
+        .on('pointerleave', () => { rule.style('display', 'none'); dot.style('display', 'none'); tip.hidden = true; });
+    }
+  });
+}
+</script>

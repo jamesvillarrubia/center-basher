@@ -1,0 +1,17 @@
+basket,item,weight_pct_of_income_1990s,price_vs_income_1985,points_1960_to_1985,points_1970_to_1985
+B1,housing: rent (rent CPI),16.7,1.072,1.17,0.84
+B1,housing: utilities (CPI),5.4,1.044,0.2,-0.06
+B1,housing: furnishings and operations (CPI),5.0,0.533,-2.38,-1.26
+B1,health care,3.2,1.185,0.61,0.24
+B1,transportation (CPI),15.9,0.822,-2.91,-1.79
+B1,education (tuition CPI),1.1,1.696,0.77,0.39
+B1,total,47.3,,-2.54,-1.64
+B3,housing: rent (rent CPI),16.6,1.072,1.17,0.83
+B3,housing: utilities (CPI),4.8,1.044,0.18,-0.06
+B3,housing: furnishings and operations (CPI),5.2,0.533,-2.46,-1.3
+B3,health care,3.5,2.172,4.14,2.46
+B3,transportation (CPI),15.6,0.822,-2.85,-1.75
+B3,education (tuition CPI),0.5,1.696,0.36,0.18
+B3,childcare (day care CPI),7.0,1.268,1.89,0.63
+B3,student loan payments (each year's borrowing),0.3,,1.29,0.78
+B3,total,53.5,,3.72,1.77

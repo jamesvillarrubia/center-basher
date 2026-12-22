@@ -1,0 +1,121 @@
+id,gen,usd,basis
+B1,boomer,44914.0,share x millennials' householder income
+B1,boomer50,46291.0,share x millennials' householder income
+B1,genx,44072.0,share x millennials' householder income
+B1,genz,37366.0,share x millennials' householder income
+B1,millennial,42513.0,share x millennials' householder income
+B3,boomer,50658.0,share x millennials' householder income
+B3,boomer50,50183.0,share x millennials' householder income
+B3,genx,52503.0,share x millennials' householder income
+B3,genz,47551.0,share x millennials' householder income
+B3,millennial,54173.0,share x millennials' householder income
+B4,boomer,48578.0,"share x millennials' 20th-percentile household income, 30-39 (A-049)"
+B4,boomer50,45845.0,"share x millennials' 20th-percentile household income, 30-39 (A-049)"
+B4,genx,50434.0,"share x millennials' 20th-percentile household income, 30-39 (A-049)"
+B4,genz,42931.0,"share x millennials' 20th-percentile household income, 30-39 (A-049)"
+B4,millennial,54282.0,"share x millennials' 20th-percentile household income, 30-39 (A-049)"
+B5,boomer,56301.0,"share x millennials' 80th-percentile household income, 30-39 (A-049)"
+B5,boomer50,59125.0,"share x millennials' 80th-percentile household income, 30-39 (A-049)"
+B5,genx,54757.0,"share x millennials' 80th-percentile household income, 30-39 (A-049)"
+B5,genz,45622.0,"share x millennials' 80th-percentile household income, 30-39 (A-049)"
+B5,millennial,54221.0,"share x millennials' 80th-percentile household income, 30-39 (A-049)"
+C1,boomer,,rate x per-person card balance 30-39 (2004-17 average)
+C1,boomer50,,rate x per-person card balance 30-39 (2004-17 average)
+C1,genx,667.0,rate x per-person card balance 30-39 (2004-17 average)
+C1,genz,1218.0,rate x per-person card balance 30-39 (2004-17 average)
+C1,millennial,810.0,rate x per-person card balance 30-39 (2004-17 average)
+E1,boomer,390.0,budget line: Tuition and school fees
+E1,boomer50,244.0,budget line: Tuition and school fees
+E1,genx,566.0,budget line: Tuition and school fees
+E1,genz,,budget line: Tuition and school fees
+E1,millennial,811.0,budget line: Tuition and school fees
+E3,boomer,199.0,budget line: Student loan payments
+E3,boomer50,140.0,budget line: Student loan payments
+E3,genx,644.0,budget line: Student loan payments
+E3,genz,,budget line: Student loan payments
+E3,millennial,1463.0,budget line: Student loan payments
+E4,boomer,199.0,budget line: Student loan payments
+E4,boomer50,140.0,budget line: Student loan payments
+E4,genx,644.0,budget line: Student loan payments
+E4,genz,,budget line: Student loan payments
+E4,millennial,1463.0,budget line: Student loan payments
+F1,boomer,5403.0,budget line: Childcare
+F1,boomer50,3774.0,budget line: Childcare
+F1,genx,6842.0,budget line: Childcare
+F1,genz,,budget line: Childcare
+F1,millennial,8353.0,budget line: Childcare
+F2,boomer,5403.0,budget line: Childcare
+F2,boomer50,3774.0,budget line: Childcare
+F2,genx,6842.0,budget line: Childcare
+F2,genz,,budget line: Childcare
+F2,millennial,8353.0,budget line: Childcare
+H1,boomer,21561.0,share x householder income
+H1,boomer50,27608.0,share x householder income
+H1,genx,22164.0,share x householder income
+H1,genz,32236.0,share x householder income
+H1,millennial,23210.0,share x householder income
+H2,boomer,1932.0,"down payment, as an annual payment over 30 years at 6%"
+H2,boomer50,1709.0,"down payment, as an annual payment over 30 years at 6%"
+H2,genx,2394.0,"down payment, as an annual payment over 30 years at 6%"
+H2,genz,3108.0,"down payment, as an annual payment over 30 years at 6%"
+H2,millennial,3034.0,"down payment, as an annual payment over 30 years at 6%"
+H3,boomer,20769.0,budget line: Housing
+H3,boomer50,21237.0,budget line: Housing
+H3,genx,21782.0,budget line: Housing
+H3,genz,,budget line: Housing
+H3,millennial,24206.0,budget line: Housing
+H6,boomer,16617.0,share x householder income
+H6,boomer50,,share x householder income
+H6,genx,18976.0,share x householder income
+H6,genz,24183.0,share x householder income
+H6,millennial,21575.0,share x householder income
+H8,boomer,19324.0,"price, as an annual payment over 30 years at 6%"
+H8,boomer50,17089.0,"price, as an annual payment over 30 years at 6%"
+H8,genx,23940.0,"price, as an annual payment over 30 years at 6%"
+H8,genz,31083.0,"price, as an annual payment over 30 years at 6%"
+H8,millennial,30345.0,"price, as an annual payment over 30 years at 6%"
+L2,boomer,43742.0,share x millennials' householder income
+L2,boomer50,44218.0,share x millennials' householder income
+L2,genx,41897.0,share x millennials' householder income
+L2,genz,46850.0,share x millennials' householder income
+L2,millennial,40228.0,share x millennials' householder income
+M1,boomer,2731.0,budget line: Health coverage
+M1,boomer50,1969.0,budget line: Health coverage
+M1,genx,4328.0,budget line: Health coverage
+M1,genz,,budget line: Health coverage
+M1,millennial,7229.0,budget line: Health coverage
+M2,boomer,,"death rate x DOT value of a statistical life, per person"
+M2,boomer50,,"death rate x DOT value of a statistical life, per person"
+M2,genx,33858.0,"death rate x DOT value of a statistical life, per person"
+M2,genz,35764.0,"death rate x DOT value of a statistical life, per person"
+M2,millennial,34206.0,"death rate x DOT value of a statistical life, per person"
+R2,boomer,3175.0,"ownership x median owner equity, as an annual payment over 30 years at 6%"
+R2,boomer50,,"ownership x median owner equity, as an annual payment over 30 years at 6%"
+R2,genx,3344.0,"ownership x median owner equity, as an annual payment over 30 years at 6%"
+R2,genz,2904.0,"ownership x median owner equity, as an annual payment over 30 years at 6%"
+R2,millennial,2911.0,"ownership x median owner equity, as an annual payment over 30 years at 6%"
+S5,boomer,1473.0,"savings, as an annual payment over 30 years at 6%"
+S5,boomer50,,"savings, as an annual payment over 30 years at 6%"
+S5,genx,1344.0,"savings, as an annual payment over 30 years at 6%"
+S5,genz,1515.0,"savings, as an annual payment over 30 years at 6%"
+S5,millennial,1186.0,"savings, as an annual payment over 30 years at 6%"
+T1,boomer,4002.0,"commute hours x DOT value of travel time, per worker"
+T1,boomer50,3703.0,"commute hours x DOT value of travel time, per worker"
+T1,genx,4249.0,"commute hours x DOT value of travel time, per worker"
+T1,genz,4683.0,"commute hours x DOT value of travel time, per worker"
+T1,millennial,4494.0,"commute hours x DOT value of travel time, per worker"
+T3,boomer,,"hours x 52 x median childcare-worker wage (2024, in 2025 $)"
+T3,boomer50,,"hours x 52 x median childcare-worker wage (2024, in 2025 $)"
+T3,genx,,"hours x 52 x median childcare-worker wage (2024, in 2025 $)"
+T3,genz,54736.0,"hours x 52 x median childcare-worker wage (2024, in 2025 $)"
+T3,millennial,48844.0,"hours x 52 x median childcare-worker wage (2024, in 2025 $)"
+W1,boomer,53026.0,"weekly earnings x 52, 1982-84 dollars to 2025"
+W1,boomer50,53436.0,"weekly earnings x 52, 1982-84 dollars to 2025"
+W1,genx,56329.0,"weekly earnings x 52, 1982-84 dollars to 2025"
+W1,genz,64560.0,"weekly earnings x 52, 1982-84 dollars to 2025"
+W1,millennial,60192.0,"weekly earnings x 52, 1982-84 dollars to 2025"
+W2,boomer,67593.0,2025 dollars
+W2,boomer50,,2025 dollars
+W2,genx,72648.0,2025 dollars
+W2,genz,93553.0,2025 dollars
+W2,millennial,81362.0,2025 dollars
